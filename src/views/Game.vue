@@ -17,7 +17,8 @@
     </v-row>
     <v-row class="py-8">
       <v-col>
-        <div v-if="success || answerShown">
+        <div v-if="loading" />
+        <div v-else-if="success || answerShown">
           <h1 class="text-center">
             {{ pickedPainting.title }}
           </h1>
@@ -25,7 +26,7 @@
             {{ pickedPainting.author }}
           </h3>
           <v-btn
-            v-if="currentRound < settings.rounds"
+            v-if="currentRound < settings.rounds && pool.length > 0"
             class="mx-auto d-block mt-4"
             @click="loadImage"
           >
@@ -107,6 +108,20 @@ import { mapState, mapActions } from "vuex";
 import { compareTwoStrings } from "string-similarity";
 import { SIMILARITY_THRESHOLDS, IMAGE_RENDERING } from "@/utils/constants";
 import { normalizeString, createTitleHint } from "@/utils/stringHelpers";
+import { createPool, loadNextPainting } from "@/utils/paintingPool";
+
+function loadImageElement(url) {
+  return new Promise((resolve, reject) => {
+    const image = new Image();
+    image.crossOrigin = "anonymous";
+    image.onload = () => resolve(image);
+    image.onerror = () => {
+      console.error("Failed to load image:", url);
+      reject();
+    };
+    image.src = url;
+  });
+}
 
 export default {
   name: "Game",
@@ -114,13 +129,13 @@ export default {
   data: () => ({
     answerShown: false,
     context: null,
-    paintingIndex: null,
     canvas: null,
     image: null,
     percent: 0,
     height: 0,
     pickedPainting: null,
-    pickedPaintingIndexes: [],
+    pool: [],
+    loading: true,
     success: false,
     currentRound: 0,
     titleGuess: "",
@@ -135,7 +150,6 @@ export default {
       color: "",
       show: false,
     },
-    imageLoadError: false,
   }),
 
   created() {
@@ -148,17 +162,23 @@ export default {
 
     // Reset game state when component is created
     this.currentRound = 0;
-    this.pickedPaintingIndexes = [];
+    this.pool = createPool(
+      this.$store.state.paintingList.length,
+      this.settings.maxIndex
+    );
     this.success = false;
     this.answerShown = false;
     this.points = 0;
   },
 
   mounted() {
+    this.canvas = document.getElementById("Canvas");
+    this.context = this.canvas.getContext("2d");
     this.loadImage();
   },
 
   beforeDestroy() {
+    this.destroyed = true;
     this.cleanupTimers();
   },
 
@@ -287,105 +307,62 @@ export default {
       }, 1000);
     },
     loadImage() {
-      this.resetGame();
-      const canvas = document.getElementById("Canvas");
-      const context = canvas.getContext("2d");
-
-      const image = new Image();
-      image.crossOrigin = "anonymous";
-
-      image.onload = () => {
-        this.imageLoadError = false;
-        this.percent = IMAGE_RENDERING.INITIAL_PERCENT;
-
-        // Only increment round and add to history when image successfully loads
-        this.currentRound++;
-        this.addGameHistory(this.pickedPainting);
-
-        const ratio = image.width / image.height;
-        if (image.height > window.innerHeight * 0.5) {
-          image.height = window.innerHeight * 0.5;
-          image.width = image.height * ratio;
-        }
-
-        const width = image.width;
-        const height = image.height;
-
-        canvas.width = width;
-        canvas.height = height;
-
-        // Set pixelated rendering style
-        canvas.style.imageRendering = "pixelated";
-
-        // Disable image smoothing for all browsers
-        context.webkitImageSmoothingEnabled = false;
-        context.mozImageSmoothingEnabled = false;
-        context.msImageSmoothingEnabled = false;
-        context.imageSmoothingEnabled = false;
-
-        const scaledWidth = width * this.percent;
-        const scaledHeight = height * this.percent;
-
-        // Render image smaller
-        context.drawImage(image, 0, 0, scaledWidth, scaledHeight);
-
-        // Stretch the smaller image onto larger context
-        context.drawImage(
-          canvas,
-          0,
-          0,
-          scaledWidth,
-          scaledHeight,
-          0,
-          0,
-          width,
-          height
-        );
-
-        this.width = width;
-        this.height = height;
-        this.canvas = canvas;
-        this.image = image;
-        this.context = context;
-
-        this.startRender();
-      };
-
-      image.onerror = () => {
-        console.error("Failed to load image:", image.src);
-        this.imageLoadError = true;
-        // Try loading next image
-        if (this.currentRound < this.settings.rounds) {
-          this.loadImage();
-        }
-      };
-
-      image.src = this.pickPainting(this.settings.maxIndex);
-    },
-    pickPainting(maxIndex) {
-      // The difficulty pool can be larger than the catalog.
-      const poolSize = Math.min(
-        maxIndex,
-        this.$store.state.paintingList.length
-      );
-      let index = Math.floor(Math.random() * poolSize);
-
-      while (this.pickedPaintingIndexes.includes(index)) {
-        index = Math.floor(Math.random() * poolSize);
-      }
-
-      this.pickedPainting = this.$store.state.paintingList[index];
-      this.titleTip = createTitleHint(this.pickedPainting.title);
-      this.pickedPaintingIndexes.push(index);
-
-      return this.$store.state.paintingList[index].imageUrl;
-    },
-
-    resetGame() {
-      this.timer = this.settings.time;
+      // The round (timer and pixelation) starts only once the image is shown.
+      this.cleanupTimers();
+      this.loading = true;
       this.success = false;
       this.answerShown = false;
+      this.timer = this.settings.time;
+
+      this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+
+      const paintingList = this.$store.state.paintingList;
+      // Once the player has left the game, stop loading images.
+      loadNextPainting(this.pool, (index) =>
+        this.destroyed
+          ? Promise.reject()
+          : loadImageElement(paintingList[index].imageUrl)
+      ).then((next) => {
+        if (this.destroyed) return;
+        if (!next) {
+          this.$router.push({ name: "GameEnd" });
+          return;
+        }
+        this.startRound(paintingList[next.index], next.image);
+      });
+    },
+    startRound(painting, image) {
+      const { canvas, context } = this;
+      this.pickedPainting = painting;
+      this.titleTip = createTitleHint(painting.title);
+      this.percent = IMAGE_RENDERING.INITIAL_PERCENT;
+      this.currentRound++;
+      this.addGameHistory(painting);
+
+      const ratio = image.width / image.height;
+      if (image.height > window.innerHeight * 0.5) {
+        image.height = window.innerHeight * 0.5;
+        image.width = image.height * ratio;
+      }
+
+      canvas.width = this.width = image.width;
+      canvas.height = this.height = image.height;
+
+      // Set pixelated rendering style
+      canvas.style.imageRendering = "pixelated";
+
+      // Disable image smoothing for all browsers
+      context.webkitImageSmoothingEnabled = false;
+      context.mozImageSmoothingEnabled = false;
+      context.msImageSmoothingEnabled = false;
+      context.imageSmoothingEnabled = false;
+
+      this.image = image;
+
+      this.renderImage(this.percent);
+      this.loading = false;
       this.startTimer();
+      this.startRender();
     },
 
     startTimer() {

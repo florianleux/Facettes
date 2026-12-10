@@ -24,7 +24,7 @@ export default new Vuex.Store({
       },
       hard: {
         rounds: 20,
-        maxIndex: 230,
+        maxIndex: paintingList.length,
         time: 30,
       },
       custom: {
