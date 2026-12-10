@@ -23,7 +23,7 @@
     "TIME_UP": "Oh non, temps écoulé !"
   },
   "GAME_END": {
-    "SCORE": "Votre score est de {score} {score, plural, =0{point} =1{point} other{points}} !",
+    "SCORE": "Votre score est de {score} {points} !",
     "NEW_GAME": "Nouvelle partie !",
     "GALLERY": "Galerie de votre partie"
   }

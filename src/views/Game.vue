@@ -137,6 +137,8 @@ export default {
     pool: [],
     loading: true,
     success: false,
+    // Set on the first valid answer, before the 700 ms reveal sets success.
+    roundWon: false,
     currentRound: 0,
     titleGuess: "",
     width: 0,
@@ -183,7 +185,7 @@ export default {
   },
 
   computed: {
-    ...mapState(["playerScore", "gameHistory"]),
+    ...mapState(["playerScore"]),
     timerInterval() {
       return Math.floor(this.settings.time / IMAGE_RENDERING.TIMER_DIVISIONS);
     },
@@ -193,7 +195,7 @@ export default {
   },
 
   methods: {
-    ...mapActions(["incrementScore", "setRoundPoints", "addGameHistory"]),
+    ...mapActions(["scoreRound", "addGameHistory"]),
 
     cleanupTimers() {
       if (this.renderTimer) {
@@ -250,6 +252,8 @@ export default {
       );
     },
     submit() {
+      if (this.roundWon) return;
+
       const normalizedGuess = normalizeString(this.titleGuess);
       const normalizedTitle = normalizeString(this.pickedPainting.title);
       const score = compareTwoStrings(normalizedGuess, normalizedTitle);
@@ -262,23 +266,18 @@ export default {
         : SIMILARITY_THRESHOLDS.EXACT_MATCH;
 
       if (score > exactMatchThreshold) {
+        this.roundWon = true;
+        this.cleanupTimers(); // the clock stops on a valid answer
         this.validationMessage.text = this.$t("VALIDATION.SUCCESS");
         this.validationMessage.color = "success";
 
         this.points = Math.floor(1 / this.percent / 5) + 1;
+        const round = {
+          roundIndex: this.currentRound - 1,
+          points: this.points,
+        };
 
-        setTimeout(() => {
-          if (
-            this.currentRound > 0 &&
-            this.currentRound <= this.gameHistory.length
-          ) {
-            this.setRoundPoints({
-              roundIndex: this.currentRound - 1,
-              points: this.points,
-            });
-          }
-          this.incrementScore(this.points);
-        }, 600);
+        setTimeout(() => this.scoreRound(round), 600);
 
         setTimeout(() => {
           this.points = 0;
@@ -311,6 +310,7 @@ export default {
       this.cleanupTimers();
       this.loading = true;
       this.success = false;
+      this.roundWon = false;
       this.answerShown = false;
       this.timer = this.settings.time;
 
