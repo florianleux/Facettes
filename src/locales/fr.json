@@ -18,6 +18,7 @@
   },
   "GAME": {
     "NEXT": "Suivant",
+    "GUESS": "Titre du tableau",
     "SUMMARY": "Bilan de la partie",
     "SOLUTION": "Solution",
     "TIME_UP": "Oh non, temps écoulé !"

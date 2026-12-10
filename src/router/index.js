@@ -1,36 +1,32 @@
-import Vue from "vue";
-import VueRouter from "vue-router";
+import { state } from "../store/index.js";
 
-Vue.use(VueRouter);
+const home = { name: "Home" };
 
-const routes = [
+export const routes = [
   {
     path: "/",
     name: "Home",
-    component: () => import(/* webpackChunkName: "home" */ "../views/Home.vue"),
-  },
-  {
-    path: "/game",
-    name: "Game",
-    component: () => import(/* webpackChunkName: "game" */ "../views/Game.vue"),
-  },
-  {
-    path: "/game-end",
-    name: "GameEnd",
-    component: () =>
-      import(/* webpackChunkName: "game-end" */ "../views/GameEnd.vue"),
+    component: () => import("../views/Home.vue"),
   },
   {
     path: "/start",
     name: "GameChoice",
-    component: () =>
-      import(/* webpackChunkName: "game-choice" */ "../views/GameChoice.vue"),
+    component: () => import("../views/GameChoice.vue"),
+  },
+  {
+    path: "/game",
+    name: "Game",
+    component: () => import("../views/Game.vue"),
+    // Only a game just chosen: none runs after a page refresh, and going
+    // back to an ended game would restart it on the old score.
+    beforeEnter: () =>
+      (state.gameStarted && state.gameHistory.length === 0) || home,
+  },
+  {
+    path: "/game-end",
+    name: "GameEnd",
+    component: () => import("../views/GameEnd.vue"),
+    beforeEnter: () =>
+      (state.gameStarted && state.gameHistory.length > 0) || home,
   },
 ];
-
-const router = new VueRouter({
-  mode: "history",
-  routes,
-});
-
-export default router;

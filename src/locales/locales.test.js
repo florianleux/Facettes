@@ -1,21 +1,14 @@
-import { test } from "node:test";
+import { test } from "vitest";
 import assert from "node:assert/strict";
-import { createRequire } from "node:module";
+import app from "../i18n.js";
 
-// The app's own vue-i18n 8, not a lookalike: its plural syntax is what breaks.
-const require = createRequire(import.meta.url);
-const Vue = require("vue");
-const VueI18n = require("vue-i18n");
-Vue.use(VueI18n);
-
-const i18n = new VueI18n({
-  messages: { fr: require("./fr.json"), en: require("./en.json") },
-});
+// The app's own vue-i18n, not a lookalike: its plural syntax is what breaks.
+const i18n = app.global;
 
 const endSentence = (locale, score) => {
-  i18n.locale = locale;
+  i18n.locale.value = locale;
   // Same call as GameEnd.vue.
-  return i18n.t("GAME_END.SCORE", { score, points: i18n.tc("POINTS", score) });
+  return i18n.t("GAME_END.SCORE", { score, points: i18n.t("POINTS", score) });
 };
 
 test("the end sentence agrees with the score in French", () => {

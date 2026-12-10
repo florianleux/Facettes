@@ -7,12 +7,6 @@ export const SIMILARITY_THRESHOLDS = {
   MINIMUM_GUESS_LENGTH: 5,
 };
 
-// Title hint configuration
-export const TITLE_HINT = {
-  CHARACTER_REVEAL_PROBABILITY: 0.35,
-  PRESERVED_CHARACTERS: [" ", ",", "!", ":", "'"],
-};
-
 // Image rendering configuration
 export const IMAGE_RENDERING = {
   INITIAL_PERCENT: 0.01,
@@ -23,6 +17,3 @@ export const IMAGE_RENDERING = {
   THRESHOLD: 0.1,
   TIMER_DIVISIONS: 11,
 };
-
-// Pixel hint probability for title masking
-export const PIXEL_HINT_PROB = 0.65;

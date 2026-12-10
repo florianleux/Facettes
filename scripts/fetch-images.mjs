@@ -8,6 +8,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { normalizeString } from "../src/utils/stringHelpers.js";
 
 const CATALOG = new URL("../src/data/paintings.json", import.meta.url);
 const OUT_DIR = new URL("../public/paintings/", import.meta.url);
@@ -20,9 +21,8 @@ const NOT_BY = ["P1877", "P1774", "P1780"];
 const force = process.argv.includes("--force");
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-// Same as normalizeString in src/utils/stringHelpers.js (not imported: Node would warn on that bundler-only module).
-const normalize = (text) =>
-  text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+// The game's normalizeString, plus punctuation stripped for title matching.
+const normalize = (text) => normalizeString(text).replace(/[^a-z0-9]+/g, " ").trim();
 
 // curl rather than fetch: it honours HTTP(S)_PROXY. Wikimedia answers bursts
 // with 429, so wait and retry.

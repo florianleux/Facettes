@@ -18,6 +18,7 @@
   },
   "GAME": {
     "NEXT": "Next",
+    "GUESS": "Painting title",
     "SUMMARY": "Game Summary",
     "SOLUTION": "Solution",
     "TIME_UP": "Oh no, time's up!"

@@ -30,13 +30,14 @@ I came up with, designed and built the game on my own.
 
 ## Stack
 
-Vue 2 · Vuex · Vuetify · vue-i18n · string-similarity
+Vite · Vue 3 · vue-router · vue-i18n
 
 ## Lancer en local / Run locally
 
 ```bash
 npm install
-npm run serve    # http://localhost:8080
+npm run dev      # http://localhost:5173
+npm test         # images + tests (Vitest)
 ```
 
 ## Images des tableaux / Painting images
