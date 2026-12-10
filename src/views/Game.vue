@@ -363,10 +363,15 @@ export default {
       image.src = this.pickPainting(this.settings.maxIndex);
     },
     pickPainting(maxIndex) {
-      let index = Math.floor(Math.random() * maxIndex);
+      // The difficulty pool can be larger than the catalog.
+      const poolSize = Math.min(
+        maxIndex,
+        this.$store.state.paintingList.length
+      );
+      let index = Math.floor(Math.random() * poolSize);
 
       while (this.pickedPaintingIndexes.includes(index)) {
-        index = Math.floor(Math.random() * maxIndex);
+        index = Math.floor(Math.random() * poolSize);
       }
 
       this.pickedPainting = this.$store.state.paintingList[index];
