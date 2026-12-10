@@ -1,17 +1,8 @@
-import Vue from "vue";
-import "./plugins/axios";
+import { createApp } from "vue";
+import { createRouter, createWebHistory } from "vue-router";
 import App from "./App.vue";
-import router from "./router";
-import store from "./store";
-import vuetify from "./plugins/vuetify";
-import i18n from "./i18n";
+import { routes } from "./router/index.js";
+import i18n from "./i18n.js";
 
-Vue.config.productionTip = false;
-
-new Vue({
-  router,
-  store,
-  vuetify,
-  i18n,
-  render: (h) => h(App),
-}).$mount("#app");
+const router = createRouter({ history: createWebHistory(), routes });
+createApp(App).use(router).use(i18n).mount("#app");

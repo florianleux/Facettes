@@ -1,465 +1,321 @@
 <template>
-  <v-container>
-    <v-row>
-      <div class="mt-16 mb-4 mx-auto main">
-        <canvas id="Canvas"></canvas>
-        <div
-          class="timer"
-          :class="{
-            'animate__animated animate__infinite animate__heartBeat': timer > 0,
-          }"
-        >
-          <template v-if="!success && timer > 0">
-            {{ timer }}
-          </template>
-        </div>
+  <div class="game">
+    <div class="board">
+      <canvas ref="canvas"></canvas>
+      <div class="timer" :class="{ beating: timer > 0 }">
+        <template v-if="!success && timer > 0">{{ timer }}</template>
       </div>
-    </v-row>
-    <v-row class="py-8">
-      <v-col>
-        <div v-if="loading" />
-        <div v-else-if="success || answerShown">
-          <h1 class="text-center">
-            {{ pickedPainting.title }}
-          </h1>
-          <h3 class="text-center">
-            {{ pickedPainting.author }}
-          </h3>
-          <v-btn
-            v-if="currentRound < settings.rounds && pool.length > 0"
-            class="mx-auto d-block mt-4"
-            @click="loadImage"
-          >
-            {{ $t("GAME.NEXT") }}
-          </v-btn>
-          <v-btn
-            v-else
-            class="mx-auto d-block mt-4"
-            @click="$router.push({ name: 'GameEnd' })"
-          >
-            {{ $t("GAME.SUMMARY") }}
-          </v-btn>
-        </div>
-        <v-form
-          autocomplete="off"
-          v-else-if="timer > 0"
-          class="game-form mx-auto"
-          @enter.prevent.stop="submit"
-          @submit.prevent.stop="submit"
+    </div>
+
+    <div class="panel">
+      <div v-if="loading" />
+      <div v-else-if="success || answerShown">
+        <h1>{{ pickedPainting.title }}</h1>
+        <h3>{{ pickedPainting.author }}</h3>
+        <button
+          v-if="currentRound < settings.rounds && pool.length > 0"
+          class="btn"
+          @click="loadNextRound"
         >
-          <h1 class="mb-6 text-center">
-            {{ titleTip }}
-          </h1>
-
-          <v-text-field
-            solo
-            hide-details
-            @enter.stop="submit"
-            v-model="titleGuess"
-            class="guess-input mx-auto d-block"
-          />
-
-          <v-snackbar
+          {{ $t("GAME.NEXT") }}
+        </button>
+        <RouterLink v-else :to="{ name: 'GameEnd' }" class="btn">
+          {{ $t("GAME.SUMMARY") }}
+        </RouterLink>
+      </div>
+      <form
+        v-else-if="timer > 0"
+        autocomplete="off"
+        class="game-form"
+        @submit.prevent="submit"
+      >
+        <h1 class="title-hint">{{ titleTip }}</h1>
+        <input
+          v-model="titleGuess"
+          class="guess-input"
+          :aria-label="$t('GAME.GUESS')"
+        />
+        <div role="status">
+          <div
+            v-if="validation.show"
             class="snackbar"
-            v-model="validationMessage.show"
-            absolute
-            :color="validationMessage.color"
-            timeout="1300"
+            :class="validation.color"
           >
-            <div class="text-center">{{ validationMessage.text }}</div>
-          </v-snackbar>
-        </v-form>
-        <div v-else>
-          <v-icon class="d-block mx-auto text-center" color="error" large>
-            far fa-frown
-          </v-icon>
-          <div class="error--text main-font d-block mx-auto text-center">
-            {{ $t("GAME.TIME_UP") }}
+            {{ validation.text }}
           </div>
-          <v-btn
-            class="mt-6 mx-auto d-block text-center"
-            @click.stop="
-              answerShown = true;
-              renderImage(1);
-            "
-          >
-            {{ $t("GAME.SOLUTION") }}
-          </v-btn>
         </div>
-      </v-col>
-    </v-row>
+      </form>
+      <div v-else class="time-up">
+        <svg class="frown" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <circle cx="8.5" cy="9.5" r="1.5" class="filled" />
+          <circle cx="15.5" cy="9.5" r="1.5" class="filled" />
+          <path d="M8 17a5 5 0 0 1 8 0" />
+        </svg>
+        <div class="main-font">{{ $t("GAME.TIME_UP") }}</div>
+        <button class="btn" @click="showAnswer">
+          {{ $t("GAME.SOLUTION") }}
+        </button>
+      </div>
+    </div>
 
     <div class="rounds">
-      <div class="text">Round</div>
+      <div>Round</div>
       <div class="value">{{ currentRound }}/{{ settings.rounds }}</div>
     </div>
     <div class="score">
-      <div v-if="points > 0" class="points animate__animated animate__fadeInUp">
-        + {{ points }}
-      </div>
-      <div class="value">{{ playerScore }}</div>
-      <div class="text">{{ $tc("POINTS", playerScore) }}</div>
+      <div v-if="points > 0" class="points">+ {{ points }}</div>
+      <div class="value">{{ state.playerScore }}</div>
+      <div class="text">{{ $t("POINTS", state.playerScore) }}</div>
     </div>
-  </v-container>
+  </div>
 </template>
 
-<script>
-import { mapState, mapActions } from "vuex";
-import { compareTwoStrings } from "string-similarity";
-import { SIMILARITY_THRESHOLDS, IMAGE_RENDERING } from "@/utils/constants";
-import { normalizeString, createTitleHint } from "@/utils/stringHelpers";
-import { createPool, loadNextPainting } from "@/utils/paintingPool";
+<script setup>
+import { ref, reactive, computed, onMounted, onBeforeUnmount } from "vue";
+import { useRouter } from "vue-router";
+import { useI18n } from "vue-i18n";
+import {
+  state,
+  paintingList,
+  DIFFICULTIES,
+  scoreRound,
+  addGameHistory,
+} from "../store/index.js";
+import { IMAGE_RENDERING } from "../utils/constants.js";
+import { createTitleHint } from "../utils/stringHelpers.js";
+import { checkAnswer, roundPoints, nextPercent } from "../utils/rules.js";
+import { createPool, loadNextPainting } from "../utils/paintingPool.js";
+
+const VALIDATION_COLORS = { SUCCESS: "success", CLOSE: "warning", WRONG: "error" };
+
+const router = useRouter();
+const { t } = useI18n();
+
+const settings = DIFFICULTIES[state.difficulty];
+const stepDelay =
+  Math.floor(settings.time / IMAGE_RENDERING.TIMER_DIVISIONS) * 1000;
+const pool = createPool(paintingList.length, settings.maxIndex);
+
+const canvas = ref(null);
+const loading = ref(true);
+const success = ref(false);
+const answerShown = ref(false);
+// Each round adds its painting to the history as it starts.
+const currentRound = computed(() => state.gameHistory.length);
+const pickedPainting = ref(null);
+const titleTip = ref("");
+const titleGuess = ref("");
+const timer = ref(0);
+const points = ref(0);
+const validation = reactive({ text: "", color: "", show: false });
+
+let image = null;
+let width = 0;
+let height = 0;
+let percent = 0;
+// Set on the first valid answer, before the 700 ms reveal sets success.
+let roundWon = false;
+let renderTimer = null;
+let countdownTimer = null;
+let validationTimer = null;
+let unmounted = false;
 
 function loadImageElement(url) {
   return new Promise((resolve, reject) => {
-    const image = new Image();
-    image.crossOrigin = "anonymous";
-    image.onload = () => resolve(image);
-    image.onerror = () => {
+    const element = new Image();
+    element.onload = () => resolve(element);
+    element.onerror = () => {
       console.error("Failed to load image:", url);
       reject();
     };
-    image.src = url;
+    element.src = url;
   });
 }
 
-export default {
-  name: "Game",
+function cleanupTimers() {
+  clearTimeout(renderTimer);
+  clearTimeout(countdownTimer);
+}
 
-  data: () => ({
-    answerShown: false,
-    context: null,
-    canvas: null,
-    image: null,
-    percent: 0,
-    height: 0,
-    pickedPainting: null,
-    pool: [],
-    loading: true,
-    success: false,
-    // Set on the first valid answer, before the 700 ms reveal sets success.
-    roundWon: false,
-    currentRound: 0,
-    titleGuess: "",
-    width: 0,
-    timer: 0,
-    points: 0,
-    titleTip: null,
-    renderTimer: null,
-    countdownTimer: null,
-    validationMessage: {
-      text: "",
-      color: "",
-      show: false,
-    },
-  }),
+// One small drawing per step; CSS stretches it to the display size, pixelated.
+function render(sharpness) {
+  const element = canvas.value;
+  if (!element) return;
+  element.width = Math.max(1, Math.round(width * sharpness));
+  element.height = Math.max(1, Math.round(height * sharpness));
+  element.getContext("2d").drawImage(image, 0, 0, element.width, element.height);
+}
 
-  created() {
-    // Check if game was properly started (not a page refresh)
-    if (!this.$store.state.gameStarted) {
-      // User refreshed on /game or navigated directly - redirect to home
-      this.$router.replace({ name: "Home" });
+function startRender() {
+  clearTimeout(renderTimer);
+  if (percent < 1 && timer.value > 0) {
+    renderTimer = setTimeout(() => {
+      percent = nextPercent(percent);
+      render(percent);
+      if (percent < 0.99 && timer.value > 0) startRender();
+    }, stepDelay);
+  }
+}
+
+function startTimer() {
+  clearTimeout(countdownTimer);
+  if (timer.value > 0 && !success.value) {
+    countdownTimer = setTimeout(() => {
+      timer.value--;
+      startTimer();
+    }, 1000);
+  }
+}
+
+function showValidation(verdict) {
+  validation.text = t(`VALIDATION.${verdict}`);
+  validation.color = VALIDATION_COLORS[verdict];
+  validation.show = true;
+  clearTimeout(validationTimer);
+  validationTimer = setTimeout(() => (validation.show = false), 1300);
+}
+
+function submit() {
+  if (roundWon) return;
+
+  const verdict = checkAnswer(titleGuess.value, pickedPainting.value.title);
+  showValidation(verdict);
+
+  if (verdict === "SUCCESS") {
+    roundWon = true;
+    cleanupTimers(); // the clock stops on a valid answer
+    points.value = roundPoints(percent);
+    const round = { roundIndex: currentRound.value - 1, points: points.value };
+
+    setTimeout(() => scoreRound(round), 600);
+    setTimeout(() => {
+      points.value = 0;
+      percent = 1;
+      render(1);
+      success.value = true;
+    }, 700);
+  }
+
+  setTimeout(() => {
+    titleGuess.value = "";
+  }, 1000);
+}
+
+function showAnswer() {
+  answerShown.value = true;
+  render(1);
+}
+
+function loadNextRound() {
+  // The round (timer and pixelation) starts only once the image is shown.
+  cleanupTimers();
+  loading.value = true;
+  success.value = false;
+  roundWon = false;
+  answerShown.value = false;
+  timer.value = settings.time;
+
+  const element = canvas.value;
+  element.getContext("2d").clearRect(0, 0, element.width, element.height);
+
+  // Once the player has left the game, stop loading images.
+  loadNextPainting(pool, (index) =>
+    unmounted
+      ? Promise.reject()
+      : loadImageElement(paintingList[index].imageUrl)
+  ).then((next) => {
+    if (unmounted) return;
+    if (!next) {
+      router.push({ name: "GameEnd" });
       return;
     }
+    startRound(paintingList[next.index], next.image);
+  });
+}
 
-    // Reset game state when component is created
-    this.currentRound = 0;
-    this.pool = createPool(
-      this.$store.state.paintingList.length,
-      this.settings.maxIndex
-    );
-    this.success = false;
-    this.answerShown = false;
-    this.points = 0;
-  },
+function startRound(painting, loadedImage) {
+  pickedPainting.value = painting;
+  titleTip.value = createTitleHint(painting.title);
+  percent = IMAGE_RENDERING.INITIAL_PERCENT;
+  addGameHistory(painting);
 
-  mounted() {
-    this.canvas = document.getElementById("Canvas");
-    this.context = this.canvas.getContext("2d");
-    this.loadImage();
-  },
+  image = loadedImage;
+  width = image.naturalWidth;
+  height = image.naturalHeight;
+  const maxHeight = window.innerHeight * 0.5;
+  if (height > maxHeight) {
+    width *= maxHeight / height;
+    height = maxHeight;
+  }
+  width = Math.floor(width);
+  height = Math.floor(height);
+  canvas.value.style.width = `${width}px`;
+  canvas.value.style.height = `${height}px`;
 
-  beforeDestroy() {
-    this.destroyed = true;
-    this.cleanupTimers();
-  },
+  render(percent);
+  loading.value = false;
+  startTimer();
+  startRender();
+}
 
-  computed: {
-    ...mapState(["playerScore"]),
-    timerInterval() {
-      return Math.floor(this.settings.time / IMAGE_RENDERING.TIMER_DIVISIONS);
-    },
-    settings() {
-      return this.$store.state.settings[this.$store.state.difficulty];
-    },
-  },
+onMounted(loadNextRound);
 
-  methods: {
-    ...mapActions(["scoreRound", "addGameHistory"]),
-
-    cleanupTimers() {
-      if (this.renderTimer) {
-        clearTimeout(this.renderTimer);
-        this.renderTimer = null;
-      }
-      if (this.countdownTimer) {
-        clearTimeout(this.countdownTimer);
-        this.countdownTimer = null;
-      }
-    },
-    startRender() {
-      if (this.renderTimer) clearTimeout(this.renderTimer);
-
-      if (this.percent < 1 && this.timer > 0) {
-        this.renderTimer = setTimeout(() => {
-          if (this.percent <= IMAGE_RENDERING.MAX_RENDER_PERCENT) {
-            this.percent +=
-              this.percent > IMAGE_RENDERING.THRESHOLD
-                ? IMAGE_RENDERING.LARGE_INCREMENT
-                : IMAGE_RENDERING.SMALL_INCREMENT;
-          } else {
-            this.percent = IMAGE_RENDERING.FINAL_PERCENT;
-          }
-
-          this.renderImage(this.percent);
-
-          if (this.percent < 0.99 && this.timer > 0) {
-            this.startRender();
-          }
-        }, this.timerInterval * 1000);
-      }
-    },
-    renderImage(percent) {
-      this.context.drawImage(
-        this.image,
-        0,
-        0,
-        this.width * percent,
-        this.height * percent
-      );
-
-      // Stretch the smaller imagex onto larger context.
-      this.context.drawImage(
-        this.canvas,
-        0,
-        0,
-        this.width * percent,
-        this.height * percent,
-        0,
-        0,
-        this.width,
-        this.height
-      );
-    },
-    submit() {
-      if (this.roundWon) return;
-
-      const normalizedGuess = normalizeString(this.titleGuess);
-      const normalizedTitle = normalizeString(this.pickedPainting.title);
-      const score = compareTwoStrings(normalizedGuess, normalizedTitle);
-
-      const isLongTitle =
-        this.pickedPainting.title.length >
-        SIMILARITY_THRESHOLDS.LONG_TITLE_LENGTH;
-      const exactMatchThreshold = isLongTitle
-        ? SIMILARITY_THRESHOLDS.PARTIAL_MATCH_ADJUSTMENT
-        : SIMILARITY_THRESHOLDS.EXACT_MATCH;
-
-      if (score > exactMatchThreshold) {
-        this.roundWon = true;
-        this.cleanupTimers(); // the clock stops on a valid answer
-        this.validationMessage.text = this.$t("VALIDATION.SUCCESS");
-        this.validationMessage.color = "success";
-
-        this.points = Math.floor(1 / this.percent / 5) + 1;
-        const round = {
-          roundIndex: this.currentRound - 1,
-          points: this.points,
-        };
-
-        setTimeout(() => this.scoreRound(round), 600);
-
-        setTimeout(() => {
-          this.points = 0;
-        }, 700);
-
-        setTimeout(() => {
-          this.renderImage(1);
-          this.percent = 1;
-          this.success = true;
-        }, 700);
-      } else if (
-        score > SIMILARITY_THRESHOLDS.CLOSE_MATCH ||
-        (normalizedTitle.includes(normalizedGuess) &&
-          this.titleGuess.length > SIMILARITY_THRESHOLDS.MINIMUM_GUESS_LENGTH)
-      ) {
-        this.validationMessage.text = this.$t("VALIDATION.CLOSE");
-        this.validationMessage.color = "warning";
-      } else {
-        this.validationMessage.text = this.$t("VALIDATION.WRONG");
-        this.validationMessage.color = "error";
-      }
-
-      this.validationMessage.show = true;
-      setTimeout(() => {
-        this.titleGuess = "";
-      }, 1000);
-    },
-    loadImage() {
-      // The round (timer and pixelation) starts only once the image is shown.
-      this.cleanupTimers();
-      this.loading = true;
-      this.success = false;
-      this.roundWon = false;
-      this.answerShown = false;
-      this.timer = this.settings.time;
-
-      this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
-
-      const paintingList = this.$store.state.paintingList;
-      // Once the player has left the game, stop loading images.
-      loadNextPainting(this.pool, (index) =>
-        this.destroyed
-          ? Promise.reject()
-          : loadImageElement(paintingList[index].imageUrl)
-      ).then((next) => {
-        if (this.destroyed) return;
-        if (!next) {
-          this.$router.push({ name: "GameEnd" });
-          return;
-        }
-        this.startRound(paintingList[next.index], next.image);
-      });
-    },
-    startRound(painting, image) {
-      const { canvas, context } = this;
-      this.pickedPainting = painting;
-      this.titleTip = createTitleHint(painting.title);
-      this.percent = IMAGE_RENDERING.INITIAL_PERCENT;
-      this.currentRound++;
-      this.addGameHistory(painting);
-
-      const ratio = image.width / image.height;
-      if (image.height > window.innerHeight * 0.5) {
-        image.height = window.innerHeight * 0.5;
-        image.width = image.height * ratio;
-      }
-
-      canvas.width = this.width = image.width;
-      canvas.height = this.height = image.height;
-
-      // Set pixelated rendering style
-      canvas.style.imageRendering = "pixelated";
-
-      // Disable image smoothing for all browsers
-      context.webkitImageSmoothingEnabled = false;
-      context.mozImageSmoothingEnabled = false;
-      context.msImageSmoothingEnabled = false;
-      context.imageSmoothingEnabled = false;
-
-      this.image = image;
-
-      this.renderImage(this.percent);
-      this.loading = false;
-      this.startTimer();
-      this.startRender();
-    },
-
-    startTimer() {
-      if (this.countdownTimer) clearTimeout(this.countdownTimer);
-
-      if (this.timer > 0 && !this.success) {
-        this.countdownTimer = setTimeout(() => {
-          this.timer--;
-          this.startTimer();
-        }, 1000);
-      }
-    },
-  },
-};
+onBeforeUnmount(() => {
+  unmounted = true;
+  cleanupTimers();
+  clearTimeout(validationTimer);
+});
 </script>
 
-<style scoped lang="scss">
+<style scoped>
+.game {
+  padding: 12px;
+}
+
+.board {
+  position: relative;
+  width: fit-content;
+  margin: 64px auto 16px;
+}
+
 canvas {
-  //border: 20px #808080 groove;
+  display: block;
   border-radius: 5px;
-  box-shadow: 0px 7px 30px 0px #000000cf;
+  box-shadow: 0 7px 30px 0 #000000cf;
   background: black;
+  image-rendering: pixelated;
 }
 
-.game-form {
-  position: relative;
-}
-
-.snackbar {
-  bottom: -70px;
-  right: 0;
-  left: 0;
-  width: 100%;
+.timer {
+  position: absolute;
+  top: -10px;
+  right: -70px;
+  width: 50px;
   font-family: Made;
-  * {
-    text-align: center;
-  }
-}
-
-.main {
-  position: relative;
-
-  .timer {
-    font-family: Made;
-    font-size: 40px;
-    text-align: center;
-    position: absolute;
-    right: -70px;
-    display: block;
-    width: 50px;
-    top: -10px;
-    text-align: center;
-  }
-}
-
-.rounds {
-  margin-right: 10px;
-  transform: rotate(8deg);
+  font-size: 40px;
   text-align: center;
-  font-family: Made;
-  position: fixed;
-  right: 15px;
-  bottom: 110px;
+}
 
-  .value {
-    line-height: 1;
-    font-size: 25px;
+.beating {
+  animation: heart-beat 1.3s ease-in-out infinite;
+}
+
+@keyframes heart-beat {
+  0%,
+  28%,
+  70% {
+    transform: scale(1);
+  }
+  14%,
+  42% {
+    transform: scale(1.3);
   }
 }
 
-.score {
-  margin-top: 15px;
-  transform: rotate(8deg);
+.panel {
+  padding: 44px 12px;
   text-align: center;
-  font-family: Made;
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-
-  .points {
-    white-space: nowrap;
-    position: absolute;
-    left: -60px;
-    bottom: 50px;
-    font-size: 30px;
-  }
-
-  .value {
-    font-weight: bold;
-    font-size: 75px;
-    line-height: 0.8;
-  }
-
-  .text {
-    text-align: center;
-    line-height: 1;
-  }
 }
 
 h1 {
@@ -472,18 +328,136 @@ h3 {
   font-size: 20px;
 }
 
-.title-tip {
-  font-family: Made;
-  word-spacing: 15px;
-  letter-spacing: 5px;
-  font-size: 15px;
+.panel .btn {
+  margin-top: 16px;
+}
+
+.time-up .btn {
+  margin-top: 24px;
+}
+
+.game-form {
+  position: relative;
+}
+
+.title-hint {
+  margin-bottom: 24px;
 }
 
 .guess-input {
-  ::v-deep input {
-    text-align: center;
-  }
+  display: block;
+  width: 100%;
   max-width: 500px;
+  height: 48px;
+  margin: 0 auto;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 4px;
+  background: white;
+  box-shadow: var(--shadow-raised);
+  font-size: 16px;
+  text-align: center;
+}
+
+.snackbar {
+  position: absolute;
+  right: 0;
+  bottom: -70px;
+  left: 0;
+  width: fit-content;
+  min-width: min(344px, 100%);
+  margin: 0 auto;
+  padding: 14px 16px;
+  border-radius: 4px;
+  box-shadow: 0 3px 5px -1px rgba(0, 0, 0, 0.2),
+    0 6px 10px 0 rgba(0, 0, 0, 0.14), 0 1px 18px 0 rgba(0, 0, 0, 0.12);
+  color: white;
+  font-family: Made;
+  font-size: 0.875rem;
+}
+
+.success {
+  background: #4caf50;
+}
+.warning {
+  background: #fb8c00;
+}
+.error {
+  background: var(--error);
+}
+
+.frown {
+  display: block;
+  width: 36px;
+  height: 36px;
+  margin: 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.frown .filled {
+  fill: currentColor;
+  stroke: none;
+}
+
+.frown,
+.time-up .main-font {
+  color: var(--error);
+}
+
+.rounds {
+  position: fixed;
+  right: 15px;
+  bottom: 110px;
+  margin-right: 10px;
+  transform: rotate(8deg);
+  font-family: Made;
+  text-align: center;
+}
+
+.rounds .value {
+  font-size: 25px;
+  line-height: 1;
+}
+
+.score {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  margin-top: 15px;
+  transform: rotate(8deg);
+  font-family: Made;
+  text-align: center;
+}
+
+.score .points {
+  position: absolute;
+  bottom: 50px;
+  left: -60px;
+  font-size: 30px;
+  white-space: nowrap;
+  animation: fade-in-up 1s;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 100%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.score .value {
+  font-size: 75px;
+  font-weight: bold;
+  line-height: 0.8;
+}
+
+.score .text {
+  line-height: 1;
 }
 </style>
-++
