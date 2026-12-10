@@ -2,7 +2,14 @@
   <v-container class="px-2 mx-12">
     <v-row class="my-4">
       <v-col cols="12">
-        <h1>{{ $t("GAME_END.SCORE", { score: playerScore }) }}</h1>
+        <h1>
+          {{
+            $t("GAME_END.SCORE", {
+              score: playerScore,
+              points: $tc("POINTS", playerScore),
+            })
+          }}
+        </h1>
       </v-col>
     </v-row>
     <v-row>

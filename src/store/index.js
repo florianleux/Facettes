@@ -1,6 +1,7 @@
 import Vue from "vue";
 import Vuex from "vuex";
 import paintingList from "@/data/paintings.json";
+import mutations from "./mutations";
 
 Vue.use(Vuex);
 
@@ -34,43 +35,16 @@ export default new Vuex.Store({
       },
     },
   },
-  mutations: {
-    INCREMENT_SCORE: (state, value) => {
-      state.playerScore += value;
-    },
-    SET_DIFFICULTY: (state, value) => {
-      state.difficulty = value;
-      state.playerScore = 0;
-      state.gameHistory = [];
-      state.gameStarted = true; // Mark game as started
-    },
-    SET_ROUND_POINTS: (state, { roundIndex, points }) => {
-      if (state.gameHistory[roundIndex]) {
-        state.gameHistory[roundIndex].points = points;
-      }
-    },
-    ADD_GAME_HISTORY: (state, painting) => {
-      state.gameHistory.push(painting);
-    },
-    RESET_GAME_HISTORY: (state) => {
-      state.gameHistory = [];
-    },
-  },
+  mutations,
   actions: {
-    incrementScore({ commit }, value) {
-      commit("INCREMENT_SCORE", value);
-    },
     setDifficulty({ commit }, value) {
       commit("SET_DIFFICULTY", value);
     },
-    setRoundPoints({ commit }, payload) {
-      commit("SET_ROUND_POINTS", payload);
+    scoreRound({ commit }, payload) {
+      commit("SCORE_ROUND", payload);
     },
     addGameHistory({ commit }, painting) {
       commit("ADD_GAME_HISTORY", painting);
-    },
-    resetGameHistory({ commit }) {
-      commit("RESET_GAME_HISTORY");
     },
   },
   modules: {},

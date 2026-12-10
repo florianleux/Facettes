@@ -1,5 +1,5 @@
 {
-  "POINTS": "point | point | points",
+  "POINTS": "points | point | points",
   "HOME": {
     "NEW_GAME": "New Game"
   },
@@ -23,7 +23,7 @@
     "TIME_UP": "Oh no, time's up!"
   },
   "GAME_END": {
-    "SCORE": "Your score is {score} {score, plural, =0{point} =1{point} other{points}}!",
+    "SCORE": "Your score is {score} {points}!",
     "NEW_GAME": "New Game!",
     "GALLERY": "Your Game Gallery"
   }
