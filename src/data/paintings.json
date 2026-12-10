@@ -10,7 +10,7 @@
   {
     "id": 2199752,
     "title": "La Naissance de Vénus",
-    "author": "Sandro Boticelli",
+    "author": "Sandro Botticelli",
     "imageUrl": "/paintings/2199752.webp",
     "popularity": 6.6,
     "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
@@ -18,7 +18,7 @@
   {
     "id": 2199753,
     "title": "La nuit étoilée",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/2199753.webp",
     "popularity": 6.6,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
@@ -74,7 +74,7 @@
   {
     "id": 2199762,
     "title": "Le Voyageur contemplant une mer de nuages",
-    "author": "Caspar David Fiedrich",
+    "author": "Caspar David Friedrich",
     "imageUrl": "/paintings/2199762.webp",
     "popularity": 6.5191472879404,
     "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
@@ -138,7 +138,7 @@
   {
     "id": 2209791,
     "title": "Terrasse du café le soir",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/2209791.webp",
     "popularity": 6.5191472879404,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_(Yorck).jpg"
@@ -154,7 +154,7 @@
   {
     "id": 204706,
     "title": "Le Déjeuner sur l'herbe",
-    "author": "Edouard Manet",
+    "author": "Édouard Manet",
     "imageUrl": "/paintings/204706.webp",
     "popularity": 5.91350300563827,
     "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg"
@@ -170,7 +170,7 @@
   {
     "id": 66051,
     "title": "Olympia",
-    "author": "Edouard Manet",
+    "author": "Édouard Manet",
     "imageUrl": "/paintings/66051.webp",
     "popularity": 5.89715386763674,
     "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg"
@@ -178,7 +178,7 @@
   {
     "id": 6876051,
     "title": "Les Ménines",
-    "author": "Diego Velasquez",
+    "author": "Diego Vélasquez",
     "imageUrl": "/paintings/6876051.webp",
     "popularity": 5.89715386763674,
     "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg"
@@ -242,7 +242,7 @@
   {
     "id": 69885,
     "title": "Nuit étoilée sur le Rhône",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/69885.webp",
     "popularity": 5.51342874616498,
     "source": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg"
@@ -282,7 +282,7 @@
   {
     "id": 2087870,
     "title": "Les Tournesols",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/2087870.webp",
     "popularity": 5.44241771052179,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg"
@@ -338,7 +338,7 @@
   {
     "id": 66056,
     "title": "Emile Zola",
-    "author": "Edouard Manet",
+    "author": "Édouard Manet",
     "imageUrl": "/paintings/66056.webp",
     "popularity": 5.32787616878958,
     "source": "https://commons.wikimedia.org/wiki/File:Édouard_Manet_-_Emile_Zola.jpg"
@@ -378,7 +378,7 @@
   {
     "id": 211384,
     "title": "La Chambre de Van Gogh à Arles",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211384.webp",
     "popularity": 5.18738580584075,
     "source": "https://commons.wikimedia.org/wiki/File:La_Chambre_à_Arles,_by_Vincent_van_Gogh,_from_C2RMF.jpg"
@@ -386,7 +386,7 @@
   {
     "id": 211368,
     "title": "La Vierge du chancelier Rolin",
-    "author": "Jan Van Eyck",
+    "author": "Jan van Eyck",
     "imageUrl": "/paintings/211368.webp",
     "popularity": 5.14749447681345,
     "source": "https://commons.wikimedia.org/wiki/File:The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_(Louvre).webp"
@@ -425,8 +425,8 @@
   },
   {
     "id": 211414,
-    "title": "Autoportrait",
-    "author": "Vincent Van Gogh",
+    "title": "Autoportrait à l'oreille bandée",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211414.webp",
     "popularity": 5.07517381523383,
     "source": "https://commons.wikimedia.org/wiki/File:Self-Portrait_with_a_Bandaged_Ear_-_Vincent_van_Gogh.jpg"
@@ -522,7 +522,7 @@
   {
     "id": 201453,
     "title": "Un atelier aux Batignolles",
-    "author": "Ignace Henri Jean Théodore Fantin-Latour",
+    "author": "Henri Fantin-Latour",
     "imageUrl": "/paintings/201453.webp",
     "popularity": 4.86753445045558,
     "source": "https://commons.wikimedia.org/wiki/File:Henri_Fantin-Latour_-_A_Studio_at_Les_Batignolles_-_Google_Art_Project.jpg"
@@ -562,7 +562,7 @@
   {
     "id": 240613,
     "title": "Le Joueur de fifre",
-    "author": "Edouard Manet",
+    "author": "Édouard Manet",
     "imageUrl": "/paintings/240613.webp",
     "popularity": 4.83628190695148,
     "source": "https://commons.wikimedia.org/wiki/File:Manet,_Edouard_-_Young_Flautist,_or_The_Fifer,_1866_(2).jpg"
@@ -570,7 +570,7 @@
   {
     "id": 202236,
     "title": "Bataille d'Austerlitz, 2 décembre 1805",
-    "author": "François Pascal Simon Gérard",
+    "author": "François Gérard",
     "imageUrl": "/paintings/202236.webp",
     "popularity": 4.83628190695148,
     "source": "https://commons.wikimedia.org/wiki/File:La_bataille_d'Austerlitz._2_decembre_1805_(François_Gérard).jpg"
@@ -602,7 +602,7 @@
   {
     "id": 210900,
     "title": "La Bataille San Romano : la contre attaque de Micheletto da Cotignola",
-    "author": "Uccello",
+    "author": "Paolo Uccello",
     "imageUrl": "/paintings/210900.webp",
     "popularity": 4.80402104473326,
     "source": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_—_The_Decisive_Attack_of_Micheletto_Attendolo_at_San_Romano.jpg"
@@ -610,7 +610,7 @@
   {
     "id": 228258,
     "title": "La Méridienne dit aussi La Sieste",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/228258.webp",
     "popularity": 4.80402104473326,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_siesta_(after_Millet)_-_Google_Art_Project.jpg"
@@ -690,14 +690,14 @@
   {
     "id": 205615,
     "title": "Louis XVI donnant ses instructions au capitaine de vaisseau La Pérouse",
-    "author": "Nicolas André Monsiau",
+    "author": "Nicolas-André Monsiau",
     "imageUrl": "/paintings/205615.webp",
     "popularity": 4.65396035015752,
     "source": "https://commons.wikimedia.org/wiki/File:Monsiau_-_La_Perouse.jpg"
   },
   {
     "id": 197128,
-    "title": "Naissance de Vénus",
+    "title": "Naissance de Vénus (1863)",
     "author": "Alexandre Cabanel",
     "imageUrl": "/paintings/197128.webp",
     "popularity": 4.62497281328427,
@@ -706,7 +706,7 @@
   {
     "id": 228248,
     "title": "L'Église d'Auvers-sur-Oise",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/228248.webp",
     "popularity": 4.62497281328427,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise,_View_from_the_Chevet_-_Google_Art_Project.jpg"
@@ -730,7 +730,7 @@
   {
     "id": 70878,
     "title": "Marie-Antoinette de Lorraine-Habsbourg, reine de France et ses enfants",
-    "author": "Louise-Elisabeth Vigée Le Brun",
+    "author": "Élisabeth Vigée Le Brun",
     "imageUrl": "/paintings/70878.webp",
     "popularity": 4.60517018598809,
     "source": "https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vigée-Lebrun_-_Marie-Antoinette_de_Lorraine-Habsbourg,_reine_de_France_et_ses_enfants_-_Google_Art_Project.jpg"
@@ -802,7 +802,7 @@
   {
     "id": 212164,
     "title": "Arrangement en gris et noir n° 1, ou la mère de l'artiste",
-    "author": "James Abbott Mac Neil Whistler",
+    "author": "James Abbott McNeill Whistler",
     "imageUrl": "/paintings/212164.webp",
     "popularity": 4.56434819146784,
     "source": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"
@@ -810,7 +810,7 @@
   {
     "id": 204231,
     "title": "Bataille de la Moskowa, le 7 septembre 1812",
-    "author": "Louis François Lejeune",
+    "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204231.webp",
     "popularity": 4.55387689160054,
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Borodino.jpg"
@@ -826,7 +826,7 @@
   {
     "id": 211519,
     "title": "L'Annonciation",
-    "author": "Rogier Van der Weyden",
+    "author": "Rogier van der Weyden",
     "imageUrl": "/paintings/211519.webp",
     "popularity": 4.54329478227,
     "source": "https://commons.wikimedia.org/wiki/File:Rogier_van_der_Weyden_-_Annunciation_Triptych_-_WGA25590.jpg"
@@ -850,7 +850,7 @@
   {
     "id": 201422,
     "title": "Hommage à Delacroix",
-    "author": "Ignace Henri Jean Théodore Fantin-Latour",
+    "author": "Henri Fantin-Latour",
     "imageUrl": "/paintings/201422.webp",
     "popularity": 4.52178857704904,
     "source": "https://commons.wikimedia.org/wiki/File:Hommage_à_Delacroix_-_Henri_Fantin-Latour.jpg"
@@ -874,7 +874,7 @@
   {
     "id": 87423,
     "title": "L'Atelier de Bazille, 9 rue de la Condamine à Paris",
-    "author": "Jean Frédéric Bazille",
+    "author": "Frédéric Bazille",
     "imageUrl": "/paintings/87423.webp",
     "popularity": 4.51085950651685,
     "source": "https://commons.wikimedia.org/wiki/File:Frédéric_Bazille_-_Bazille's_Studio_-_Google_Art_Project.jpg"
@@ -946,7 +946,7 @@
   {
     "id": 161046,
     "title": "Déclaration des droits de l'Homme et du Citoyen",
-    "author": "Jean-Jacques François Le Barbier, l'Aîné",
+    "author": "Jean-Jacques-François Le Barbier",
     "imageUrl": "/paintings/161046.webp",
     "popularity": 4.48863636973214,
     "source": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Le_Barbier_-_Déclaration_des_droits_de_l'homme_et_du_citoyen_-_P708_-_Musée_Carnavalet.jpg"
@@ -954,7 +954,7 @@
   {
     "id": 229041,
     "title": "Berthe Morisot au bouquet de violettes",
-    "author": "Edouard Manet",
+    "author": "Édouard Manet",
     "imageUrl": "/paintings/229041.webp",
     "popularity": 4.48863636973214,
     "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Berthe_Morisot_With_a_Bouquet_of_Violets_-_Google_Art_Project.jpg"
@@ -962,7 +962,7 @@
   {
     "id": 211418,
     "title": "Le Docteur Paul Gachet",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211418.webp",
     "popularity": 4.47733681447821,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg"
@@ -977,7 +977,7 @@
   },
   {
     "id": 74606,
-    "title": "Le déjeuner",
+    "title": "Le Déjeuner (1873)",
     "author": "Claude Monet",
     "imageUrl": "/paintings/74606.webp",
     "popularity": 4.46590811865458,
@@ -1018,14 +1018,14 @@
   {
     "id": 68661,
     "title": "Campagne de France, 1814",
-    "author": "Jean-Louis-Ernest Meissonier",
+    "author": "Ernest Meissonier",
     "imageUrl": "/paintings/68661.webp",
     "popularity": 4.43081679884331,
     "source": "https://commons.wikimedia.org/wiki/File:Jean-Louis-Ernest_Meissonier-Campagne_de_France.jpg"
   },
   {
     "id": 69356,
-    "title": "Le déjeuner",
+    "title": "Le Déjeuner (1739)",
     "author": "François Boucher",
     "imageUrl": "/paintings/69356.webp",
     "popularity": 4.4188406077966,
@@ -1074,7 +1074,7 @@
   {
     "id": 206446,
     "title": "Le Thé à l'anglaise servi dans le salon des Quatre-Glaces au palais du Temple à Paris en 1764",
-    "author": "Michel Barthélemy Ollivier",
+    "author": "Michel-Barthélemy Ollivier",
     "imageUrl": "/paintings/206446.webp",
     "popularity": 4.36944785246702,
     "source": "https://commons.wikimedia.org/wiki/File:Michel-Barthélémy_Ollivier_-_Afternoon_Tea_at_the_Temple_-_WGA16645.jpg"
@@ -1090,7 +1090,7 @@
   {
     "id": 204660,
     "title": "Le Balcon",
-    "author": "Edouard Manet",
+    "author": "Édouard Manet",
     "imageUrl": "/paintings/204660.webp",
     "popularity": 4.36944785246702,
     "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg"
@@ -1113,8 +1113,8 @@
   },
   {
     "id": 211407,
-    "title": "Autoportrait",
-    "author": "Vincent Van Gogh",
+    "title": "Autoportrait (1889)",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211407.webp",
     "popularity": 4.33073334028633,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg"
@@ -1137,8 +1137,8 @@
   },
   {
     "id": 65888,
-    "title": "Naissance de Vénus",
-    "author": "William Adolphe Bouguereau",
+    "title": "Naissance de Vénus (1879)",
+    "author": "William Bouguereau",
     "imageUrl": "/paintings/65888.webp",
     "popularity": 4.31748811353631,
     "source": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_The_Birth_of_Venus_(1879).jpg"
@@ -1178,7 +1178,7 @@
   {
     "id": 87814,
     "title": "Portrait de Marcel Proust",
-    "author": "Jacques Emile Blanche",
+    "author": "Jacques-Émile Blanche",
     "imageUrl": "/paintings/87814.webp",
     "popularity": 4.26267987704132,
     "source": "https://commons.wikimedia.org/wiki/File:J_E_Blanche_Marcel_Proust_01-01-2013.jpg"
@@ -1202,7 +1202,7 @@
   {
     "id": 69100,
     "title": "Atala au tombeau dit aussi Funérailles d'Atala",
-    "author": "Anne-Louis Girodet De Roussy-Trioson",
+    "author": "Anne-Louis Girodet de Roussy-Trioson",
     "imageUrl": "/paintings/69100.webp",
     "popularity": 4.24849524204936,
     "source": "https://commons.wikimedia.org/wiki/File:Atala_au_tombeau_-_Anne-Louis_Girodet_-_Musée_du_Louvre_Peintures_INV_4958,_louvre_1.jpg"
@@ -1258,7 +1258,7 @@
   {
     "id": 204775,
     "title": "Stéphane Mallarmé",
-    "author": "Edouard Manet",
+    "author": "Édouard Manet",
     "imageUrl": "/paintings/204775.webp",
     "popularity": 4.23410650459726,
     "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Stéphane_Mallarmé_-_Google_Art_Project.jpg"
@@ -1322,7 +1322,7 @@
   {
     "id": 87403,
     "title": "Réunion de famille",
-    "author": "Jean Frédéric Bazille",
+    "author": "Frédéric Bazille",
     "imageUrl": "/paintings/87403.webp",
     "popularity": 4.20469261939097,
     "source": "https://commons.wikimedia.org/wiki/File:Réunion_de_famille_-_Frédéric_Bazille_-_musée_d'Orsay_RF_2749.jpg"
@@ -1346,7 +1346,7 @@
   {
     "id": 203053,
     "title": "Charles X distribuant des récompenses aux artistes, à la fin du Salon de 1824 au Louvre",
-    "author": "François Joseph Heim",
+    "author": "François-Joseph Heim",
     "imageUrl": "/paintings/203053.webp",
     "popularity": 4.18965474202643,
     "source": "https://commons.wikimedia.org/wiki/File:Charles_X_distribuant_des_récompenses_aux_artistes_exposants_du_salon_de_1824_au_Louvre,_le_15_Janvier_1825_(by_François_Joseph_Heim).jpg"
@@ -1354,7 +1354,7 @@
   {
     "id": 205179,
     "title": "La Barricade, rue de la Mortellerie, juin 1848, dit aussi Souvenir de guerre civile",
-    "author": "Jean-Louis-Ernest Meissonier",
+    "author": "Ernest Meissonier",
     "imageUrl": "/paintings/205179.webp",
     "popularity": 4.17438726989564,
     "source": "https://commons.wikimedia.org/wiki/File:Meissonier_Barricade.jpg"
@@ -1370,7 +1370,7 @@
   {
     "id": 211398,
     "title": "Portrait d'Eugène Boch, peintre belge",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211398.webp",
     "popularity": 4.17438726989564,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Eugène_Boch_-_Google_Art_Project.jpg"
@@ -1378,7 +1378,7 @@
   {
     "id": 198798,
     "title": "Séance d'ouverture de l'Assemblée des états généraux, 5 mai 1789",
-    "author": "Louis Charles Auguste Couder",
+    "author": "Auguste Couder",
     "imageUrl": "/paintings/198798.webp",
     "popularity": 4.15888308335967,
     "source": "https://commons.wikimedia.org/wiki/File:Couder_Stati_generali.jpg"
@@ -1410,7 +1410,7 @@
   {
     "id": 69093,
     "title": "Endymion, effet de lune dit aussi Le Sommeil d'Endymion",
-    "author": "Anne-Louis Girodet De Roussy-Trioson",
+    "author": "Anne-Louis Girodet de Roussy-Trioson",
     "imageUrl": "/paintings/69093.webp",
     "popularity": 4.14313472639153,
     "source": "https://commons.wikimedia.org/wiki/File:Endymion._Effet_de_lune,_dit_aussi_Le_Sommeil_d'Endymion_-_Anne-Louis_Girodet_INV_4935_;_L_3587.jpg"
@@ -1426,7 +1426,7 @@
   {
     "id": 77178,
     "title": "Fritillaires couronne impériale dans un vase de cuivre",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/77178.webp",
     "popularity": 4.12713438504509,
     "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Imperial_Fritillaries_in_a_Copper_Vase_-_Google_Art_Project.jpg"
@@ -1498,7 +1498,7 @@
   {
     "id": 66922,
     "title": "La salle de danse à Arles",
-    "author": "Vincent Van Gogh",
+    "author": "Vincent van Gogh",
     "imageUrl": "/paintings/66922.webp",
     "popularity": 4.11087386417331,
     "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Tanzsaal_in_Arles.jpg"
@@ -1506,7 +1506,7 @@
   {
     "id": 204222,
     "title": "Bivouac de Napoléon Ier à la veille de la bataille d'Austerlitz",
-    "author": "Louis François Lejeune",
+    "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204222.webp",
     "popularity": 4.11087386417331,
     "source": "https://commons.wikimedia.org/wiki/File:Austerlitz-lejeune.jpg"
@@ -1522,7 +1522,7 @@
   {
     "id": 198727,
     "title": "Les îles d'Or, îles d'Hyères",
-    "author": "Henri Edmond Cross",
+    "author": "Henri-Edmond Cross",
     "imageUrl": "/paintings/198727.webp",
     "popularity": 4.0943445622221,
     "source": "https://commons.wikimedia.org/wiki/File:Les_Îles_d'Or,_par_Henri-Edmond_Cross.jpg"
@@ -1546,7 +1546,7 @@
   {
     "id": 197001,
     "title": "La chute des damnés",
-    "author": "Dieric Bouts, le Vieux",
+    "author": "Thierry Bouts",
     "imageUrl": "/paintings/197001.webp",
     "popularity": 4.0943445622221,
     "source": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts_-_Hell_-_WGA02967.jpg"
@@ -1562,7 +1562,7 @@
   {
     "id": 198513,
     "title": "Installation du Conseil d'Etat au palais du Petit-Luxembourg, le 25 décembre 1799",
-    "author": "Louis Charles Auguste Couder",
+    "author": "Auguste Couder",
     "imageUrl": "/paintings/198513.webp",
     "popularity": 4.07753744390572,
     "source": "https://commons.wikimedia.org/wiki/File:Couder_-_Installation_du_Conseil_d'Etat.png"
@@ -1578,7 +1578,7 @@
   {
     "id": 202357,
     "title": "Réception des ambassadeurs du Siam par Napoléon III et l'impératrice Eugénie",
-    "author": "Jean Léon Gérôme",
+    "author": "Jean-Léon Gérôme",
     "imageUrl": "/paintings/202357.webp",
     "popularity": 4.07753744390572,
     "source": "https://commons.wikimedia.org/wiki/File:Reception_of_Siamese_Ambassadors_by_Napoleon_III_1861_Gerome.png"
@@ -1586,7 +1586,7 @@
   {
     "id": 204921,
     "title": "Vue du château de Versailles prise de la place d'armes en 1722",
-    "author": "Pierre Denis Martin",
+    "author": "Pierre-Denis Martin",
     "imageUrl": "/paintings/204921.webp",
     "popularity": 4.07753744390572,
     "source": "https://commons.wikimedia.org/wiki/File:Pierre-Denis_Martin_-_View_of_Versailles_-_WGA14152.jpg"
@@ -1626,7 +1626,7 @@
   {
     "id": 204212,
     "title": "La Bataille de Marengo, 14 juin 1800",
-    "author": "Louis François Lejeune",
+    "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204212.webp",
     "popularity": 4.06044301054642,
     "source": "https://commons.wikimedia.org/wiki/File:Lejeune_-_Bataille_de_Marengo.jpg"
@@ -1682,7 +1682,7 @@
   {
     "id": 204218,
     "title": "La Bataille d'Aboukir, le 25 juillet 1799",
-    "author": "Louis François Lejeune",
+    "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204218.webp",
     "popularity": 4.00733318523247,
     "source": "https://commons.wikimedia.org/wiki/File:Bataille_d'Aboukir,_25_juillet_1799.jpg"

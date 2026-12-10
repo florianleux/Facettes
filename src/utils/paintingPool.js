@@ -2,13 +2,13 @@
  * Shuffles the painting indexes of a difficulty once, at the start of a game
  * (Fisher-Yates). The pool never exceeds the catalog.
  * @param {number} catalogLength - Number of paintings in the catalog
- * @param {number} maxIndex - Size of the difficulty pool
+ * @param {number} poolSize - Size of the difficulty pool
  * @param {function} random - Returns a number in [0, 1)
  * @returns {Array<number>} - Shuffled painting indexes
  */
-export function createPool(catalogLength, maxIndex, random = Math.random) {
+export function createPool(catalogLength, poolSize, random = Math.random) {
   const pool = Array.from(
-    { length: Math.min(maxIndex, catalogLength) },
+    { length: Math.min(poolSize, catalogLength) },
     (_, index) => index
   );
 
@@ -34,5 +34,17 @@ export function loadNextPainting(pool, tryLoad) {
   return tryLoad(index).then(
     (image) => ({ index, image }),
     () => loadNextPainting(pool, tryLoad)
+  );
+}
+
+/**
+ * Most popular paintings first, ties broken by id, so difficulty pools never
+ * depend on the catalog file order. Returns a new array.
+ * @param {Array<{id: number, popularity: number}>} paintings
+ * @returns {Array<Object>}
+ */
+export function rankByPopularity(paintings) {
+  return [...paintings].sort(
+    (a, b) => b.popularity - a.popularity || a.id - b.id
   );
 }

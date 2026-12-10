@@ -1,6 +1,6 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
-import { createPool, loadNextPainting } from "./paintingPool.js";
+import { createPool, loadNextPainting, rankByPopularity } from "./paintingPool.js";
 
 const sorted = (list) => [...list].sort((a, b) => a - b);
 
@@ -58,4 +58,18 @@ test("the game ends cleanly when every remaining image fails", async () => {
 
   assert.equal(await loadNextPainting(pool, loader([0, 1, 2])), null);
   assert.deepEqual(pool, []);
+});
+
+test("paintings are ranked by popularity, ties by id, whatever the input order", () => {
+  const catalog = [
+    { id: 3, popularity: 4 },
+    { id: 1, popularity: 6 },
+    { id: 4, popularity: 5 },
+    { id: 2, popularity: 5 },
+  ];
+
+  const ids = (list) => list.map(({ id }) => id);
+  assert.deepEqual(ids(rankByPopularity(catalog)), [1, 2, 4, 3]);
+  assert.deepEqual(ids(rankByPopularity([...catalog].reverse())), [1, 2, 4, 3]);
+  assert.deepEqual(ids(catalog), [3, 1, 4, 2]);
 });

@@ -95,7 +95,7 @@ const { t } = useI18n();
 const settings = DIFFICULTIES[state.difficulty];
 const stepDelay =
   Math.floor(settings.time / IMAGE_RENDERING.TIMER_DIVISIONS) * 1000;
-const pool = createPool(paintingList.length, settings.maxIndex);
+const pool = createPool(paintingList.length, settings.poolSize);
 
 const canvas = ref(null);
 const loading = ref(true);
