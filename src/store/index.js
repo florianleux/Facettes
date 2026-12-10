@@ -1,13 +1,15 @@
 import { reactive } from "vue";
-import paintingList from "../data/paintings.json";
+import catalog from "../data/paintings.json";
 import mutations from "./mutations.js";
+import { rankByPopularity } from "../utils/paintingPool.js";
 
-export { paintingList };
+// A difficulty plays the first `poolSize` paintings of this list.
+export const paintingList = rankByPopularity(catalog);
 
 export const DIFFICULTIES = {
-  easy: { rounds: 10, maxIndex: 40, time: 30 },
-  medium: { rounds: 15, maxIndex: 80, time: 30 },
-  hard: { rounds: 20, maxIndex: paintingList.length, time: 30 },
+  easy: { rounds: 10, poolSize: 40, time: 30 },
+  medium: { rounds: 15, poolSize: 80, time: 30 },
+  hard: { rounds: 20, poolSize: paintingList.length, time: 30 },
 };
 
 export const state = reactive({
