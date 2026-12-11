@@ -3,6 +3,7 @@ import {
   PIXELATION,
   SCORING,
   TITLE_HINT,
+  TIMER,
 } from "./constants.js";
 import { normalizeString, compareTwoStrings } from "./stringHelpers.js";
 
@@ -31,6 +32,36 @@ export function checkAnswer(guess, title) {
     return "CLOSE";
   }
   return "WRONG";
+}
+
+/**
+ * What a press on Enter does: an empty field skips the round.
+ * @param {string} guess - What the player typed
+ * @param {string} title - The painting title
+ * @returns {"SKIP"|"SUCCESS"|"CLOSE"|"WRONG"}
+ */
+export function judgeGuess(guess, title) {
+  return guess.trim() === "" ? "SKIP" : checkAnswer(guess, title);
+}
+
+/**
+ * What stays in the field after a guess: cleared after "no", kept otherwise
+ * (after "almost", the player fixes it).
+ * @param {"SUCCESS"|"CLOSE"|"WRONG"} verdict
+ * @param {string} guess - What the player typed
+ * @returns {string}
+ */
+export function guessAfter(verdict, guess) {
+  return verdict === "WRONG" ? "" : guess;
+}
+
+/**
+ * The timer beats and changes color only in the last seconds.
+ * @param {number} secondsLeft - Seconds left on the clock
+ * @returns {boolean}
+ */
+export function isTimerUrgent(secondsLeft) {
+  return secondsLeft <= TIMER.URGENT_SECONDS;
 }
 
 /**

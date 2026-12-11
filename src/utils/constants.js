@@ -25,3 +25,8 @@ export const TITLE_HINT = {
   HIDDEN_UNTIL: 0.1, // no letter shows before this share of the round
   REVEALED_AT_END: 0.75, // share of the letters shown when time is up
 };
+
+// Timer: it beats and turns red only in the last seconds of the round.
+export const TIMER = {
+  URGENT_SECONDS: 5,
+};

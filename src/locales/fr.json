@@ -20,8 +20,9 @@
     "NEXT": "Suivant",
     "GUESS": "Titre du tableau",
     "SUMMARY": "Bilan de la partie",
-    "SOLUTION": "Solution",
-    "TIME_UP": "Oh non, temps écoulé !"
+    "TIME_UP": "Oh non, temps écoulé !",
+    "SKIP": "Passer",
+    "ROUND": "Manche"
   },
   "GAME_END": {
     "SCORE": "Votre score est de {score} {points} !",
