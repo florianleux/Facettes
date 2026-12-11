@@ -124,6 +124,41 @@ export function roundScore(titleSecondsLeft, painterSecondsLeft) {
   return 0;
 }
 
+/**
+ * How a round ended, for the end screen: its result, its points and the
+ * seconds the answer took (the painter's, for the painter alone; the whole
+ * round time, when it is up).
+ * @param {number} time - The round time, in seconds
+ * @param {number} secondsLeft - Seconds left when the round ended: 0 when time is up
+ * @param {boolean} titleFound
+ * @param {number|null} painterSecondsLeft - Seconds left when the painter was first given
+ * @returns {{result: "FOUND"|"PAINTER"|"SKIPPED"|"MISSED", points: number, seconds: number}}
+ */
+export function roundOutcome(time, secondsLeft, titleFound, painterSecondsLeft) {
+  const painterOnly = !titleFound && painterSecondsLeft !== null;
+  const result = titleFound
+    ? "FOUND"
+    : painterOnly
+      ? "PAINTER"
+      : secondsLeft === 0
+        ? "MISSED"
+        : "SKIPPED";
+  return {
+    result,
+    points: roundScore(titleFound ? secondsLeft : null, painterSecondsLeft),
+    seconds: time - (painterOnly ? painterSecondsLeft : secondsLeft),
+  };
+}
+
+/**
+ * The best score a difficulty allows: every title found at once.
+ * @param {{rounds: number, time: number}} settings - A difficulty
+ * @returns {number}
+ */
+export function maxScore({ rounds, time }) {
+  return rounds * roundPoints(time);
+}
+
 // One step per pixel size, from PIXELATION.START_SIZE down to 1 px.
 export const PIXELATION_STEPS = Math.log2(PIXELATION.START_SIZE) + 1;
 

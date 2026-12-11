@@ -2,7 +2,13 @@ import { test, beforeEach } from "vitest";
 import assert from "node:assert/strict";
 import { createRouter, createMemoryHistory } from "vue-router";
 import { routes } from "./index.js";
-import { state, setDifficulty, addGameHistory, paintingList } from "../store/index.js";
+import {
+  state,
+  setDifficulty,
+  addGameHistory,
+  scoreRound,
+  paintingList,
+} from "../store/index.js";
 
 const openAt = async (path) => {
   const router = createRouter({ history: createMemoryHistory(), routes });
@@ -25,11 +31,15 @@ test("a started game opens", async () => {
   assert.equal(await openAt("/game"), "Game");
 });
 
-test("the game end needs at least one round played", async () => {
+test("the game end needs at least one round played, and every round ended", async () => {
   setDifficulty("easy");
   assert.equal(await openAt("/game-end"), "Home");
 
+  // Back from a replayed game, its first round still running.
   addGameHistory(paintingList[0]);
+  assert.equal(await openAt("/game-end"), "Home");
+
+  scoreRound({ roundIndex: 0, result: "SKIPPED", points: 0, seconds: 4 });
   assert.equal(await openAt("/game-end"), "GameEnd");
 });
 

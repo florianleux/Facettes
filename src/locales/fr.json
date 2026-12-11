@@ -30,8 +30,17 @@
     "ROUND": "Manche"
   },
   "GAME_END": {
-    "SCORE": "Ton score est de {score} {points} !",
-    "NEW_GAME": "Nouvelle partie !",
-    "GALLERY": "Galerie de ta partie"
+    "SCORE": "Ton score est de {score} {points} sur {max} !",
+    "RECORD": "Record ({difficulty}) : {score} {points}",
+    "NEW_RECORD": "Nouveau record !",
+    "REPLAY": "Rejouer",
+    "HOME": "Accueil",
+    "SECONDS": "{seconds} s",
+    "RESULT": {
+      "FOUND": "Trouvé",
+      "PAINTER": "Peintre seul",
+      "SKIPPED": "Passé",
+      "MISSED": "Raté"
+    }
   }
 }
