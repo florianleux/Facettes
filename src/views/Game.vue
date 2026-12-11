@@ -1,13 +1,27 @@
 <template>
   <div class="game">
-    <div class="board">
-      <canvas ref="canvas"></canvas>
+    <!-- Round, clock and score in one compact bar, above the painting. -->
+    <div class="top-bar main-font">
+      <div class="rounds">
+        <div>{{ $t("GAME.ROUND") }}</div>
+        <div class="value">{{ currentRound }}/{{ settings.rounds }}</div>
+      </div>
       <div
         class="timer"
         :class="{ urgent: !roundOver && isTimerUrgent(timer) }"
       >
         <template v-if="!roundOver">{{ timer }}</template>
       </div>
+      <div class="score">
+        <div v-if="points > 0" class="points">+ {{ points }}</div>
+        <div class="value">{{ state.playerScore }}</div>
+        <div>{{ $t("POINTS", state.playerScore) }}</div>
+      </div>
+    </div>
+
+    <!-- Takes the height left: the painting is fitted into it. -->
+    <div ref="board" class="board">
+      <canvas ref="canvas"></canvas>
     </div>
 
     <div class="panel">
@@ -61,26 +75,20 @@
             {{ validation.text }}
           </div>
         </div>
-        <input
-          ref="guessInput"
-          v-model="titleGuess"
-          class="guess-input"
-          :aria-label="$t('GAME.GUESS')"
-        />
-        <button type="button" class="btn" @click="showAnswer">
-          {{ $t("GAME.SKIP") }}
-        </button>
+        <!-- One row: the field and the button stay above the keyboard. -->
+        <div class="guess-row">
+          <input
+            ref="guessInput"
+            v-model="titleGuess"
+            class="guess-input"
+            enterkeyhint="send"
+            :aria-label="$t('GAME.GUESS')"
+          />
+          <button type="button" class="btn" @click="showAnswer">
+            {{ $t("GAME.SKIP") }}
+          </button>
+        </div>
       </form>
-    </div>
-
-    <div class="rounds">
-      <div>{{ $t("GAME.ROUND") }}</div>
-      <div class="value">{{ currentRound }}/{{ settings.rounds }}</div>
-    </div>
-    <div class="score">
-      <div v-if="points > 0" class="points">+ {{ points }}</div>
-      <div class="value">{{ state.playerScore }}</div>
-      <div class="text">{{ $t("POINTS", state.playerScore) }}</div>
     </div>
   </div>
 </template>
@@ -119,6 +127,7 @@ import {
   revealedRatio,
 } from "../utils/rules.js";
 import { createPool, loadNextPainting } from "../utils/paintingPool.js";
+import { fitSize } from "../utils/layout.js";
 
 const VALIDATION_COLORS = {
   SUCCESS: "success",
@@ -133,6 +142,7 @@ const { t } = useI18n();
 const settings = DIFFICULTIES[state.difficulty];
 const pool = createPool(paintingList.length, settings.poolSize);
 
+const board = ref(null);
 const canvas = ref(null);
 const loading = ref(true);
 // Won, skipped or time up: the solution shows.
@@ -154,6 +164,7 @@ const points = ref(0);
 const validation = reactive({ text: "", color: "", show: false, count: 0 });
 
 let image = null;
+// Display size of the painting.
 let width = 0;
 let height = 0;
 // Letters of the hint are revealed at each pixelation step.
@@ -194,11 +205,47 @@ function render(size) {
   element.getContext("2d").drawImage(image, 0, 0, element.width, element.height);
 }
 
+// The painting fits the board, in width and in height, in proportion.
+// Returns false when its size is unchanged.
+function fitCanvas() {
+  const fitted = fitSize(
+    image.naturalWidth,
+    image.naturalHeight,
+    board.value.clientWidth,
+    board.value.clientHeight
+  );
+  if (fitted.width === width && fitted.height === height) return false;
+  ({ width, height } = fitted);
+  canvas.value.style.width = `${width}px`;
+  canvas.value.style.height = `${height}px`;
+  return true;
+}
+
+// The board changes size with the window, the keyboard and the panel below:
+// the painting is fitted again, at the same step.
+const boardObserver = new ResizeObserver(() => {
+  if (!image || loading.value || !fitCanvas()) return;
+  render(roundOver.value ? 1 : pixelSize(step, height));
+});
+
+// The visual viewport shrinks when the virtual keyboard opens, the layout
+// viewport does not (iOS): the game screen takes the visible height only.
+// Times the zoom, so a pinch zoom does not shrink it. Back to the top, as
+// Safari may have scrolled down to show the field above the keyboard.
+function updateViewportHeight() {
+  const { height: visibleHeight, scale } = window.visualViewport;
+  document.documentElement.style.setProperty(
+    "--viewport-height",
+    `${visibleHeight * scale}px`
+  );
+  window.scrollTo(0, 0);
+}
+
 // The painting and the hint change together, at each pixelation step.
 // The last step, before time is up, shows the end setting of the hint.
 function showStep(next) {
   step = next;
-  render(pixelSize(step));
+  render(pixelSize(step, height));
   titleTip.value = titleHint(
     pickedPainting.value.title,
     revealOrder,
@@ -313,17 +360,7 @@ function startRound(painting, loadedImage) {
   addGameHistory(painting);
 
   image = loadedImage;
-  width = image.naturalWidth;
-  height = image.naturalHeight;
-  const maxHeight = window.innerHeight * 0.5;
-  if (height > maxHeight) {
-    width *= maxHeight / height;
-    height = maxHeight;
-  }
-  width = Math.floor(width);
-  height = Math.floor(height);
-  canvas.value.style.width = `${width}px`;
-  canvas.value.style.height = `${height}px`;
+  fitCanvas();
 
   showStep(0);
   loading.value = false;
@@ -333,23 +370,62 @@ function startRound(painting, loadedImage) {
   nextTick(() => guessInput.value?.focus());
 }
 
-onMounted(loadNextRound);
+onMounted(() => {
+  updateViewportHeight();
+  window.visualViewport.addEventListener("resize", updateViewportHeight);
+  boardObserver.observe(board.value);
+  loadNextRound();
+});
 
 onBeforeUnmount(() => {
   unmounted = true;
   cleanupTimers();
+  boardObserver.disconnect();
+  window.visualViewport.removeEventListener("resize", updateViewportHeight);
+  document.documentElement.style.removeProperty("--viewport-height");
 });
 </script>
 
 <style scoped>
+/* A column as high as main: the board takes what the bar and panel leave. */
 .game {
-  padding: 12px;
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  min-height: 0;
+  padding: 8px 12px 0;
 }
 
-.board {
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1;
+}
+
+.rounds,
+.score {
   position: relative;
-  width: fit-content;
-  margin: 24px auto 16px;
+  min-width: 70px;
+}
+
+.top-bar .value {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* Its margins, not padding, so its client size is the room for the painting. */
+.board {
+  display: flex;
+  flex: 1 1 0;
+  justify-content: center;
+  align-items: center;
+  min-height: 0;
+  margin: 8px 8px 16px;
 }
 
 canvas {
@@ -361,13 +437,8 @@ canvas {
 }
 
 .timer {
-  position: absolute;
-  top: -10px;
-  right: -70px;
-  width: 50px;
-  font-family: Made;
+  min-height: 40px;
   font-size: 40px;
-  text-align: center;
 }
 
 .urgent {
@@ -388,7 +459,7 @@ canvas {
 }
 
 .panel {
-  padding: 16px 12px 44px;
+  padding: 0 0 16px;
   text-align: center;
 }
 
@@ -402,7 +473,7 @@ h3 {
   font-size: 20px;
 }
 
-.panel .btn {
+.panel > div > .btn {
   margin-top: 16px;
 }
 
@@ -431,12 +502,18 @@ h3 {
   text-align: center;
 }
 
-.guess-input {
-  display: block;
-  width: 100%;
-  max-width: 500px;
-  height: 48px;
+.guess-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  max-width: 600px;
   margin: 0 auto;
+}
+
+.guess-input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
   padding: 0 12px;
   border: 0;
   border-radius: 4px;
@@ -499,35 +576,11 @@ h3 {
   color: var(--error);
 }
 
-.rounds {
-  position: fixed;
-  right: 15px;
-  bottom: 110px;
-  margin-right: 10px;
-  transform: rotate(8deg);
-  font-family: Made;
-  text-align: center;
-}
-
-.rounds .value {
-  font-size: 25px;
-  line-height: 1;
-}
-
-.score {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  margin-top: 15px;
-  transform: rotate(8deg);
-  font-family: Made;
-  text-align: center;
-}
-
+/* The points won fly in under the score, clear of the timer. */
 .score .points {
   position: absolute;
-  bottom: 50px;
-  left: -60px;
+  top: 100%;
+  right: 0;
   font-size: 30px;
   white-space: nowrap;
   animation: fade-in-up 1s;
@@ -544,13 +597,23 @@ h3 {
   }
 }
 
-.score .value {
-  font-size: 75px;
-  font-weight: bold;
-  line-height: 0.8;
-}
-
-.score .text {
-  line-height: 1;
+/* Low screens (a phone, keyboard open, or turned): smaller texts. */
+@media (max-height: 600px) {
+  h1 {
+    font-size: 22px;
+  }
+  .timer {
+    min-height: 30px;
+    font-size: 30px;
+  }
+  .validation {
+    min-height: 36px;
+    margin-bottom: 4px;
+  }
+  .panel > div > .btn,
+  .time-up {
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
 }
 </style>

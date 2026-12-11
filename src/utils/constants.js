@@ -9,8 +9,11 @@ export const SIMILARITY_THRESHOLDS = {
 
 // Pixelation: the size of a "pixel" halves at each step, down to 1 px
 // (64, 32, 16, 8, 4, 2, 1). The steps are evenly spread over the round.
+// The sizes are for a painting shown REFERENCE_HEIGHT px high, and scale with
+// the painting's display height: a phone shows as many "pixels" across.
 export const PIXELATION = {
   START_SIZE: 64, // must be a power of 2
+  REFERENCE_HEIGHT: 400,
 };
 
 // Scoring: the one place that sets the points for a right answer.

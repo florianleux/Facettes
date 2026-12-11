@@ -11,7 +11,7 @@ import {
   PIXELATION_STEPS,
   revealedRatio,
 } from "./rules.js";
-import { TITLE_HINT } from "./constants.js";
+import { TITLE_HINT, PIXELATION } from "./constants.js";
 import {
   normalizeString,
   compareTwoStrings,
@@ -79,6 +79,21 @@ test("the pixel size halves at each step, from 64 px to sharp (1 px)", () => {
   for (let step = 0; step < PIXELATION_STEPS; step++) sizes.push(pixelSize(step));
 
   assert.deepEqual(sizes, [64, 32, 16, 8, 4, 2, 1]);
+});
+
+test("a painting shown smaller (a phone) gets as many pixels across, and ends sharp", () => {
+  const height = PIXELATION.REFERENCE_HEIGHT / 2;
+  const sizes = [];
+  for (let step = 0; step < PIXELATION_STEPS; step++) sizes.push(pixelSize(step, height));
+
+  assert.deepEqual(sizes, [32, 16, 8, 4, 2, 1, 1]);
+});
+
+test("a painting shown larger keeps its pixels in proportion, and ends sharp", () => {
+  const height = PIXELATION.REFERENCE_HEIGHT * 1.5;
+
+  assert.equal(pixelSize(0, height), 96);
+  assert.equal(pixelSize(PIXELATION_STEPS - 1, height), 1);
 });
 
 test("titles are compared without case, accents or spaces", () => {
