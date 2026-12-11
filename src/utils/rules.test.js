@@ -6,6 +6,7 @@ import {
   guessAfter,
   isTimerUrgent,
   roundPoints,
+  roundScore,
   pixelSize,
   PIXELATION_STEPS,
   revealedRatio,
@@ -108,16 +109,81 @@ test("at the end of the round, the set share of letters is revealed", () => {
   assert.equal(revealedRatio(2), TITLE_HINT.REVEALED_AT_END);
 });
 
+const joconde = {
+  title: "La Joconde",
+  alternativeTitles: ["Mona Lisa", "Portrait de Lisa Gherardini"],
+  author: "Léonard de Vinci",
+};
+
 test("Enter on an empty field skips the round", () => {
-  assert.equal(judgeGuess("", "La Joconde"), "SKIP");
-  assert.equal(judgeGuess("   ", "La Joconde"), "SKIP");
-  assert.equal(judgeGuess("la joconde", "La Joconde"), "SUCCESS");
-  assert.equal(judgeGuess("radeau", "La Joconde"), "WRONG");
+  assert.equal(judgeGuess("", joconde), "SKIP");
+  assert.equal(judgeGuess("   ", joconde), "SKIP");
+  assert.equal(judgeGuess("la joconde", joconde), "SUCCESS");
+  assert.equal(judgeGuess("radeau", joconde), "WRONG");
 });
 
-test("the guess is kept after 'almost' and cleared after 'no'", () => {
+test("an alternative title is accepted like the official one", () => {
+  assert.equal(judgeGuess("Mona Lisa", joconde), "SUCCESS");
+  // Same tolerance: case, accents and small typos.
+  assert.equal(judgeGuess("MONA LIZA", joconde), "SUCCESS");
+  assert.equal(judgeGuess("portrait de", joconde), "CLOSE");
+  // A painting without alternative titles still works.
+  assert.equal(judgeGuess("olympia", { title: "Olympia", author: "Édouard Manet" }), "SUCCESS");
+});
+
+test("the painter's full name or last name is recognized", () => {
+  assert.equal(judgeGuess("Léonard de Vinci", joconde), "PAINTER");
+  assert.equal(judgeGuess("de vinci", joconde), "PAINTER");
+  assert.equal(judgeGuess("vinci", joconde), "PAINTER");
+  assert.equal(judgeGuess("leonard de vinchi", joconde), "PAINTER");
+  const starryNight = { title: "La nuit étoilée", author: "Vincent van Gogh" };
+  assert.equal(judgeGuess("Van Gogh", starryNight), "PAINTER");
+  assert.equal(judgeGuess("gogh", starryNight), "PAINTER");
+  assert.equal(judgeGuess("michel ange", { title: "La Création d'Adam", author: "Michel-Ange" }), "PAINTER");
+  // The first name alone is not the painter.
+  assert.equal(judgeGuess("vincent", starryNight), "WRONG");
+  // Another painter is just wrong.
+  assert.equal(judgeGuess("monet", starryNight), "WRONG");
+});
+
+test("each part of a hyphenated last name is the painter", () => {
+  const painting = { title: "Au Moulin Rouge", author: "Henri de Toulouse-Lautrec" };
+  assert.equal(judgeGuess("lautrec", painting), "PAINTER");
+  assert.equal(judgeGuess("toulouse lautrec", painting), "PAINTER");
+  // A one-word name is not split: "Ange" is not Michel-Ange.
+  assert.equal(judgeGuess("ange", { title: "La Création d'Adam", author: "Michel-Ange" }), "WRONG");
+});
+
+test("an epithet after a comma is not a painter's name", () => {
+  const painting = { title: "Le Bal", author: "Jean-Baptiste Charpentier, le Vieux" };
+  assert.equal(judgeGuess("charpentier", painting), "PAINTER");
+  assert.equal(judgeGuess("vieux", painting), "WRONG");
+});
+
+test("the title wins over the painter when both match", () => {
+  const selfPortrait = { title: "Rembrandt", author: "Rembrandt" };
+  assert.equal(judgeGuess("rembrandt", selfPortrait), "SUCCESS");
+});
+
+test("the guess is kept after 'almost', cleared after 'no' or the painter", () => {
   assert.equal(guessAfter("CLOSE", "la nuit"), "la nuit");
   assert.equal(guessAfter("WRONG", "radeau"), "");
+  assert.equal(guessAfter("PAINTER", "van gogh"), "");
+});
+
+test("the title found scores its own points, never added to the painter's", () => {
+  // Painter at 25 s left, then title at 20 s left: the title's points only.
+  assert.equal(roundScore(20, 25), roundPoints(20));
+  assert.equal(roundScore(20, null), roundPoints(20));
+});
+
+test("the painter alone scores half the points of the moment it was given", () => {
+  // Painter given at 24 s left (80 points), then skip or time up.
+  assert.equal(roundScore(null, 24), 40);
+  // Rounded to a whole number of points.
+  assert.equal(roundScore(null, 1), 2);
+  // Nothing found, nothing scored.
+  assert.equal(roundScore(null, null), 0);
 });
 
 test("the timer is urgent only in the last 5 seconds", () => {

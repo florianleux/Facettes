@@ -15,8 +15,11 @@ export const PIXELATION = {
 
 // Scoring: the one place that sets the points for a right answer.
 // Each second left is worth the same: 100 points with 30 s left.
+// The painter alone (title not found) keeps this share of the points of the
+// moment it was given.
 export const SCORING = {
   POINTS_PER_SECOND: 10 / 3,
+  PAINTER_SHARE: 0.5,
 };
 
 // Title hint: the one place that sets how fast letters are revealed.

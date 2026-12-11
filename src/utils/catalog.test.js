@@ -66,3 +66,39 @@ test("titles differing only by punctuation are the same title", () => {
     "2 Le déjeuner sur l’herbe.: same title as 1 Le Déjeuner sur l'herbe",
   ]);
 });
+
+test("alternative titles must be a list of non-empty titles", () => {
+  const catalog = [
+    { ...painting(1, "La Joconde", "Léonard de Vinci"), alternativeTitles: ["Mona Lisa"] },
+    { ...painting(2, "Le Cri", "Edvard Munch"), alternativeTitles: "The Scream" },
+    { ...painting(3, "Le Baiser", "Gustav Klimt"), alternativeTitles: ["The Kiss", " ", 42] },
+  ];
+
+  assert.deepEqual(catalogProblems(catalog, allImagesExist), [
+    "2 Le Cri: alternative titles are not a list of titles",
+    "3 Le Baiser: alternative titles are not a list of titles",
+  ]);
+});
+
+test("an alternative title that accepts another painting's title is reported", () => {
+  const catalog = [
+    { ...painting(1, "Le Déjeuner sur l'herbe", "Édouard Manet"), alternativeTitles: ["Le Bain"] },
+    painting(2, "Le Bain turc", "Jean-Auguste-Dominique Ingres"),
+  ];
+
+  assert.deepEqual(catalogProblems(catalog, allImagesExist), [
+    "1 Le Déjeuner sur l'herbe: alternative title Le Bain accepts 2 Le Bain turc",
+  ]);
+});
+
+test("two paintings accepting the same alternative title are reported", () => {
+  const catalog = [
+    { ...painting(1, "La nuit étoilée", "Vincent van Gogh"), alternativeTitles: ["Starry Night"] },
+    { ...painting(2, "Nuit étoilée sur le Rhône", "Vincent van Gogh"), alternativeTitles: ["Starry Night"] },
+  ];
+
+  assert.deepEqual(catalogProblems(catalog, allImagesExist), [
+    "1 La nuit étoilée: alternative title Starry Night accepts 2 Nuit étoilée sur le Rhône",
+    "2 Nuit étoilée sur le Rhône: alternative title Starry Night accepts 1 La nuit étoilée",
+  ]);
+});
