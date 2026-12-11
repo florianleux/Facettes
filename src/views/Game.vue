@@ -71,7 +71,9 @@
             {{ validation.text }}
           </div>
         </div>
-        <!-- One row: the field and the button stay above the keyboard. -->
+        <!-- One row: the field and the button stay above the keyboard.
+             The title list joins the field after two letters: before, the
+             browser would show all of it (arrow, double click). -->
         <div class="guess-row">
           <input
             ref="guessInput"
@@ -79,7 +81,7 @@
             class="guess-input"
             enterkeyhint="send"
             :autocomplete="settings.suggestions ? 'on' : 'off'"
-            list="catalog-titles"
+            :list="titleGuess.trim().length >= 2 ? 'catalog-titles' : undefined"
             :aria-label="$t('GAME.GUESS')"
           />
           <button type="button" class="btn" @click="showAnswer">
