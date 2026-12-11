@@ -1,7 +1,13 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
-import { checkAnswer, roundPoints, nextPercent, revealedRatio } from "./rules.js";
-import { IMAGE_RENDERING, TITLE_HINT } from "./constants.js";
+import {
+  checkAnswer,
+  roundPoints,
+  pixelSize,
+  PIXELATION_STEPS,
+  revealedRatio,
+} from "./rules.js";
+import { TITLE_HINT } from "./constants.js";
 import {
   normalizeString,
   compareTwoStrings,
@@ -46,30 +52,29 @@ test("a title over 30 characters accepts a looser match", () => {
   assert.equal(checkAnswer(guess, longTitle), "SUCCESS");
 });
 
-test("points shrink as the painting gets sharper", () => {
+test("each second left is worth the same points, up to 100 for 30 s", () => {
   const points = [];
-  let percent = IMAGE_RENDERING.INITIAL_PERCENT;
-  for (let step = 0; step < 13; step++) {
-    points.push(roundPoints(percent));
-    percent = nextPercent(percent);
+  for (let secondsLeft = 30; secondsLeft >= 1; secondsLeft--) {
+    points.push(roundPoints(secondsLeft));
   }
 
-  assert.deepEqual(points, [21, 11, 7, 6, 5, 4, 3, 3, 3, 3, 2, 1, 1]);
+  assert.equal(points[0], 100);
+  assert.equal(roundPoints(15), 50);
+  // Rounding makes each second worth 3 or 4 points, never more, never less.
+  for (let i = 1; i < points.length; i++) {
+    assert.ok([3, 4].includes(points[i - 1] - points[i]));
+  }
 });
 
-test("the painting goes from 1% to fully sharp", () => {
-  const steps = [];
-  let percent = IMAGE_RENDERING.INITIAL_PERCENT;
-  while (percent < 1) {
-    percent = nextPercent(percent);
-    steps.push(Math.round(percent * 100));
-  }
+test("an answer in the last second still scores", () => {
+  assert.equal(roundPoints(1), 3);
+});
 
-  assert.deepEqual(
-    steps,
-    [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 21, 31, 41, 51, 61, 71, 81, 100]
-  );
-  assert.equal(roundPoints(1), 1);
+test("the pixel size halves at each step, from 64 px to sharp (1 px)", () => {
+  const sizes = [];
+  for (let step = 0; step < PIXELATION_STEPS; step++) sizes.push(pixelSize(step));
+
+  assert.deepEqual(sizes, [64, 32, 16, 8, 4, 2, 1]);
 });
 
 test("titles are compared without case, accents or spaces", () => {

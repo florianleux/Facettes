@@ -7,15 +7,16 @@ export const SIMILARITY_THRESHOLDS = {
   MINIMUM_GUESS_LENGTH: 5,
 };
 
-// Image rendering configuration
-export const IMAGE_RENDERING = {
-  INITIAL_PERCENT: 0.01,
-  MAX_RENDER_PERCENT: 0.8,
-  FINAL_PERCENT: 1,
-  SMALL_INCREMENT: 0.01,
-  LARGE_INCREMENT: 0.1,
-  THRESHOLD: 0.1,
-  TIMER_DIVISIONS: 11,
+// Pixelation: the size of a "pixel" halves at each step, down to 1 px
+// (64, 32, 16, 8, 4, 2, 1). The steps are evenly spread over the round.
+export const PIXELATION = {
+  START_SIZE: 64, // must be a power of 2
+};
+
+// Scoring: the one place that sets the points for a right answer.
+// Each second left is worth the same: 100 points with 30 s left.
+export const SCORING = {
+  POINTS_PER_SECOND: 10 / 3,
 };
 
 // Title hint: the one place that sets how fast letters are revealed.

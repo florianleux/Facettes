@@ -91,7 +91,6 @@ import {
   scoreRound,
   addGameHistory,
 } from "../store/index.js";
-import { IMAGE_RENDERING } from "../utils/constants.js";
 import {
   HIDDEN_LETTER,
   isLetter,
@@ -101,7 +100,8 @@ import {
 import {
   checkAnswer,
   roundPoints,
-  nextPercent,
+  pixelSize,
+  PIXELATION_STEPS,
   revealedRatio,
 } from "../utils/rules.js";
 import { createPool, loadNextPainting } from "../utils/paintingPool.js";
@@ -112,11 +112,7 @@ const router = useRouter();
 const { t } = useI18n();
 
 const settings = DIFFICULTIES[state.difficulty];
-const stepDelay =
-  Math.floor(settings.time / IMAGE_RENDERING.TIMER_DIVISIONS) * 1000;
 const pool = createPool(paintingList.length, settings.poolSize);
-// Pixelation steps that fire before time is up: the last one shows the end hint.
-const hintSteps = Math.ceil((settings.time * 1000) / stepDelay) - 1;
 
 const canvas = ref(null);
 const loading = ref(true);
@@ -138,13 +134,12 @@ const validation = reactive({ text: "", color: "", show: false });
 let image = null;
 let width = 0;
 let height = 0;
-let percent = 0;
 // Letters of the hint are revealed at each pixelation step.
 let revealOrder = [];
-let renderStep = 0;
+let step = 0;
 // Set on the first valid answer, before the 700 ms reveal sets success.
 let roundWon = false;
-let renderTimer = null;
+let stepTimer = null;
 let countdownTimer = null;
 let validationTimer = null;
 let unmounted = false;
@@ -162,39 +157,38 @@ function loadImageElement(url) {
 }
 
 function cleanupTimers() {
-  clearTimeout(renderTimer);
+  clearTimeout(stepTimer);
   clearTimeout(countdownTimer);
 }
 
 // One small drawing per step; CSS stretches it to the display size, pixelated.
-function render(sharpness) {
+// `size` is the size of a "pixel" in display pixels: 1 draws the painting sharp.
+function render(size) {
   const element = canvas.value;
   if (!element) return;
-  element.width = Math.max(1, Math.round(width * sharpness));
-  element.height = Math.max(1, Math.round(height * sharpness));
+  element.width = Math.max(1, Math.round(width / size));
+  element.height = Math.max(1, Math.round(height / size));
   element.getContext("2d").drawImage(image, 0, 0, element.width, element.height);
 }
 
-function showHint() {
-  const elapsed = renderStep / hintSteps;
+// The painting and the hint change together, at each pixelation step.
+// The last step, before time is up, shows the end setting of the hint.
+function showStep(next) {
+  step = next;
+  render(pixelSize(step));
   titleTip.value = titleHint(
     pickedPainting.value.title,
     revealOrder,
-    revealedRatio(elapsed)
+    revealedRatio(step / (PIXELATION_STEPS - 1))
   );
 }
 
-function startRender() {
-  clearTimeout(renderTimer);
-  if (percent < 1 && timer.value > 0) {
-    renderTimer = setTimeout(() => {
-      percent = nextPercent(percent);
-      render(percent);
-      renderStep++;
-      showHint();
-      if (percent < 0.99 && timer.value > 0) startRender();
-    }, stepDelay);
-  }
+// Pixelation steps are evenly spread over the round: the last one is sharp.
+function startPixelation() {
+  stepTimer = setTimeout(() => {
+    showStep(step + 1);
+    if (step < PIXELATION_STEPS - 1) startPixelation();
+  }, (settings.time * 1000) / PIXELATION_STEPS);
 }
 
 function startTimer() {
@@ -224,13 +218,12 @@ function submit() {
   if (verdict === "SUCCESS") {
     roundWon = true;
     cleanupTimers(); // the clock stops on a valid answer
-    points.value = roundPoints(percent);
+    points.value = roundPoints(timer.value);
     const round = { roundIndex: currentRound.value - 1, points: points.value };
 
     setTimeout(() => scoreRound(round), 600);
     setTimeout(() => {
       points.value = 0;
-      percent = 1;
       render(1);
       success.value = true;
     }, 700);
@@ -276,9 +269,6 @@ function loadNextRound() {
 function startRound(painting, loadedImage) {
   pickedPainting.value = painting;
   revealOrder = letterRevealOrder(painting.title);
-  renderStep = 0;
-  showHint();
-  percent = IMAGE_RENDERING.INITIAL_PERCENT;
   addGameHistory(painting);
 
   image = loadedImage;
@@ -294,10 +284,10 @@ function startRound(painting, loadedImage) {
   canvas.value.style.width = `${width}px`;
   canvas.value.style.height = `${height}px`;
 
-  render(percent);
+  showStep(0);
   loading.value = false;
   startTimer();
-  startRender();
+  startPixelation();
 }
 
 onMounted(loadNextRound);
