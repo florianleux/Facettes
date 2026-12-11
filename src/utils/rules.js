@@ -1,6 +1,7 @@
 import {
   SIMILARITY_THRESHOLDS,
-  IMAGE_RENDERING,
+  PIXELATION,
+  SCORING,
   TITLE_HINT,
 } from "./constants.js";
 import { normalizeString, compareTwoStrings } from "./stringHelpers.js";
@@ -33,29 +34,24 @@ export function checkAnswer(guess, title) {
 }
 
 /**
- * Points for a right answer: the blurrier the painting, the more points.
- * @param {number} percent - Current sharpness, from 0.01 to 1
+ * Points for a right answer: the same for each second left.
+ * @param {number} secondsLeft - Seconds left on the clock, from 1 to the round time
  * @returns {number}
  */
-export function roundPoints(percent) {
-  return Math.floor(1 / percent / 5) + 1;
+export function roundPoints(secondsLeft) {
+  return Math.round(secondsLeft * SCORING.POINTS_PER_SECOND);
 }
 
+// One step per pixel size, from PIXELATION.START_SIZE down to 1 px.
+export const PIXELATION_STEPS = Math.log2(PIXELATION.START_SIZE) + 1;
+
 /**
- * Next sharpness step: +1% up to 10%, then +10%, then fully sharp past 80%.
- * @param {number} percent - Current sharpness
- * @returns {number}
+ * Size of a "pixel" at a step: it halves at each step, down to 1 px.
+ * @param {number} step - From 0 to PIXELATION_STEPS - 1
+ * @returns {number} - In display pixels
  */
-export function nextPercent(percent) {
-  if (percent > IMAGE_RENDERING.MAX_RENDER_PERCENT) {
-    return IMAGE_RENDERING.FINAL_PERCENT;
-  }
-  return (
-    percent +
-    (percent > IMAGE_RENDERING.THRESHOLD
-      ? IMAGE_RENDERING.LARGE_INCREMENT
-      : IMAGE_RENDERING.SMALL_INCREMENT)
-  );
+export function pixelSize(step) {
+  return PIXELATION.START_SIZE / 2 ** step;
 }
 
 /**
