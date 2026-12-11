@@ -113,14 +113,19 @@ import {
   judgeGuess,
   guessAfter,
   isTimerUrgent,
-  roundPoints,
+  roundScore,
   pixelSize,
   PIXELATION_STEPS,
   revealedRatio,
 } from "../utils/rules.js";
 import { createPool, loadNextPainting } from "../utils/paintingPool.js";
 
-const VALIDATION_COLORS = { SUCCESS: "success", CLOSE: "warning", WRONG: "error" };
+const VALIDATION_COLORS = {
+  SUCCESS: "success",
+  PAINTER: "info",
+  CLOSE: "warning",
+  WRONG: "error",
+};
 
 const router = useRouter();
 const { t } = useI18n();
@@ -156,6 +161,8 @@ let revealOrder = [];
 let step = 0;
 // Set on the first valid answer, before the 700 ms reveal ends the round.
 let roundWon = false;
+// Seconds left when the painter was first given, null until then.
+let painterSecondsLeft = null;
 let stepTimer = null;
 let countdownTimer = null;
 let unmounted = false;
@@ -219,7 +226,9 @@ function startTimer() {
 
 // The message stays until the next guess, so the player can read it.
 function showValidation(verdict) {
-  validation.text = t(`VALIDATION.${verdict}`);
+  validation.text = t(`VALIDATION.${verdict}`, {
+    painter: pickedPainting.value.author,
+  });
   validation.color = VALIDATION_COLORS[verdict];
   validation.show = true;
   validation.count++;
@@ -228,18 +237,20 @@ function showValidation(verdict) {
 function submit() {
   if (roundWon) return;
 
-  const verdict = judgeGuess(titleGuess.value, pickedPainting.value.title);
+  const verdict = judgeGuess(titleGuess.value, pickedPainting.value);
   if (verdict === "SKIP") {
     showAnswer();
     return;
   }
+  // The round goes on: the painter's points count only if the title is not found.
+  if (verdict === "PAINTER") painterSecondsLeft ??= timer.value;
   showValidation(verdict);
   titleGuess.value = guessAfter(verdict, titleGuess.value);
 
   if (verdict === "SUCCESS") {
     roundWon = true;
     cleanupTimers(); // the clock stops on a valid answer
-    points.value = roundPoints(timer.value);
+    points.value = roundScore(timer.value, painterSecondsLeft);
     const round = { roundIndex: currentRound.value - 1, points: points.value };
 
     setTimeout(() => scoreRound(round), 600);
@@ -251,12 +262,20 @@ function submit() {
   }
 }
 
-// Skip, or time up: the round scores nothing and the painting shows sharp.
+// Skip, or time up: the painting shows sharp. The round scores only the
+// painter's share, if the painter was given.
 function showAnswer() {
   if (roundWon) return;
   cleanupTimers();
   roundOver.value = true;
   render(1);
+
+  const kept = roundScore(null, painterSecondsLeft);
+  if (kept > 0) {
+    points.value = kept;
+    scoreRound({ roundIndex: currentRound.value - 1, points: kept });
+    setTimeout(() => (points.value = 0), 700);
+  }
 }
 
 function loadNextRound() {
@@ -264,6 +283,7 @@ function loadNextRound() {
   cleanupTimers();
   loading.value = true;
   roundWon = false;
+  painterSecondsLeft = null;
   roundOver.value = false;
   titleGuess.value = "";
   validation.show = false;
@@ -448,6 +468,9 @@ h3 {
 
 .success {
   background: #4caf50;
+}
+.info {
+  background: #2196f3;
 }
 .warning {
   background: #fb8c00;

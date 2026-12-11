@@ -7,11 +7,14 @@ import en from "./en.json";
 // The app's own vue-i18n, not a lookalike: its plural syntax is what breaks.
 const i18n = app.global;
 
-const endSentence = (locale, score) => {
+const messageIn = (locale, key, values) => {
   i18n.locale.value = locale;
-  // Same call as GameEnd.vue.
-  return i18n.t("GAME_END.SCORE", { score, points: i18n.t("POINTS", score) });
+  return i18n.t(key, values);
 };
+
+// Same call as GameEnd.vue.
+const endSentence = (locale, score) =>
+  messageIn(locale, "GAME_END.SCORE", { score, points: messageIn(locale, "POINTS", score) });
 
 test("the end sentence agrees with the score in French", () => {
   assert.equal(endSentence("fr", 0), "Votre score est de 0 point !");
@@ -23,6 +26,14 @@ test("the end sentence agrees with the score in English", () => {
   assert.equal(endSentence("en", 0), "Your score is 0 points!");
   assert.equal(endSentence("en", 1), "Your score is 1 point!");
   assert.equal(endSentence("en", 12), "Your score is 12 points!");
+});
+
+test("the painter message names the painter, apostrophes included", () => {
+  // Same call as Game.vue.
+  const painterMessage = (locale) =>
+    messageIn(locale, "VALIDATION.PAINTER", { painter: "Claude Monet" });
+  assert.equal(painterMessage("fr"), "C'est bien Claude Monet ! Et le titre ?");
+  assert.equal(painterMessage("en"), "Yes, it's Claude Monet! And the title?");
 });
 
 // Every key path of a messages object, e.g. "GAME.NEXT".

@@ -7,6 +7,10 @@ import {
 } from "./constants.js";
 import { normalizeString, compareTwoStrings } from "./stringHelpers.js";
 
+// Case and accents aside: 1 for the same text, 0 for nothing in common.
+const similarity = (guess, name) =>
+  compareTwoStrings(normalizeString(guess), normalizeString(name));
+
 /**
  * Judges a guess against a painting title.
  * @param {string} guess - What the player typed
@@ -14,9 +18,7 @@ import { normalizeString, compareTwoStrings } from "./stringHelpers.js";
  * @returns {"SUCCESS"|"CLOSE"|"WRONG"} - Also the VALIDATION message key
  */
 export function checkAnswer(guess, title) {
-  const normalizedGuess = normalizeString(guess);
-  const normalizedTitle = normalizeString(title);
-  const score = compareTwoStrings(normalizedGuess, normalizedTitle);
+  const score = similarity(guess, title);
 
   const successThreshold =
     title.length > SIMILARITY_THRESHOLDS.LONG_TITLE_LENGTH
@@ -26,7 +28,7 @@ export function checkAnswer(guess, title) {
   if (score > successThreshold) return "SUCCESS";
   if (
     score > SIMILARITY_THRESHOLDS.CLOSE_MATCH ||
-    (normalizedTitle.includes(normalizedGuess) &&
+    (normalizeString(title).includes(normalizeString(guess)) &&
       guess.length > SIMILARITY_THRESHOLDS.MINIMUM_GUESS_LENGTH)
   ) {
     return "CLOSE";
@@ -35,24 +37,58 @@ export function checkAnswer(guess, title) {
 }
 
 /**
- * What a press on Enter does: an empty field skips the round.
- * @param {string} guess - What the player typed
- * @param {string} title - The painting title
- * @returns {"SKIP"|"SUCCESS"|"CLOSE"|"WRONG"}
+ * The names a painter is known by: the full name, each last part of it
+ * ("Vincent van Gogh", "van Gogh", "Gogh") and each part of a hyphenated last
+ * name ("Toulouse", "Lautrec"), except for a one-word name ("Michel-Ange").
+ * An epithet after a comma ("Jean-Baptiste Charpentier, le Vieux") is left out.
+ * ponytail: a family name in the middle ("Girodet" in "Anne-Louis Girodet de
+ * Roussy-Trioson") is not recognized; add a painter-names field to the catalog
+ * if players miss it.
+ * @param {string} author
+ * @returns {Array<string>}
  */
-export function judgeGuess(guess, title) {
-  return guess.trim() === "" ? "SKIP" : checkAnswer(guess, title);
+function painterNames(author) {
+  const words = author.split(",")[0].trim().split(/\s+/);
+  const lastNameParts = words.length > 1 ? words.at(-1).split("-") : [];
+  return [
+    ...words.map((_, index) => words.slice(index).join(" ")),
+    ...lastNameParts,
+  ];
+}
+
+function isPainter(guess, author) {
+  return painterNames(author).some(
+    (name) => similarity(guess, name) > SIMILARITY_THRESHOLDS.EXACT_MATCH
+  );
 }
 
 /**
- * What stays in the field after a guess: cleared after "no", kept otherwise
- * (after "almost", the player fixes it).
- * @param {"SUCCESS"|"CLOSE"|"WRONG"} verdict
+ * What a press on Enter does: an empty field skips the round. The official
+ * title and the alternative ones are judged alike; the painter's name comes
+ * after a right title but before an "almost".
+ * @param {string} guess - What the player typed
+ * @param {{title: string, alternativeTitles?: Array<string>, author: string}} painting
+ * @returns {"SKIP"|"SUCCESS"|"PAINTER"|"CLOSE"|"WRONG"}
+ */
+export function judgeGuess(guess, { title, alternativeTitles = [], author }) {
+  if (guess.trim() === "") return "SKIP";
+  const verdicts = [title, ...alternativeTitles].map((name) =>
+    checkAnswer(guess, name)
+  );
+  if (verdicts.includes("SUCCESS")) return "SUCCESS";
+  if (isPainter(guess, author)) return "PAINTER";
+  return verdicts.includes("CLOSE") ? "CLOSE" : "WRONG";
+}
+
+/**
+ * What stays in the field after a guess: kept after "almost" (the player fixes
+ * it) and a success, cleared otherwise (after the painter, the title is next).
+ * @param {"SUCCESS"|"PAINTER"|"CLOSE"|"WRONG"} verdict
  * @param {string} guess - What the player typed
  * @returns {string}
  */
 export function guessAfter(verdict, guess) {
-  return verdict === "WRONG" ? "" : guess;
+  return verdict === "CLOSE" || verdict === "SUCCESS" ? guess : "";
 }
 
 /**
@@ -71,6 +107,21 @@ export function isTimerUrgent(secondsLeft) {
  */
 export function roundPoints(secondsLeft) {
   return Math.round(secondsLeft * SCORING.POINTS_PER_SECOND);
+}
+
+/**
+ * Points of a round: the title's points when it was found, else a share of the
+ * points of the moment the painter was given, else none. Never both.
+ * @param {number|null} titleSecondsLeft - Seconds left when the title was found
+ * @param {number|null} painterSecondsLeft - Seconds left when the painter was first given
+ * @returns {number}
+ */
+export function roundScore(titleSecondsLeft, painterSecondsLeft) {
+  if (titleSecondsLeft !== null) return roundPoints(titleSecondsLeft);
+  if (painterSecondsLeft !== null) {
+    return Math.round(roundPoints(painterSecondsLeft) * SCORING.PAINTER_SHARE);
+  }
+  return 0;
 }
 
 // One step per pixel size, from PIXELATION.START_SIZE down to 1 px.

@@ -13,6 +13,7 @@
   },
   "VALIDATION": {
     "SUCCESS": "Bravo !",
+    "PAINTER": "C'est bien {painter} ! Et le titre ?",
     "CLOSE": "Presque...",
     "WRONG": "Non !"
   },
