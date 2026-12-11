@@ -9,7 +9,17 @@
     "author": "Johannes Vermeer",
     "imageUrl": "/paintings/2199751.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:Meisje_met_de_parel.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Meisje_met_de_parel.jpg",
+    "wikidata": "Q185372",
+    "year": 1665,
+    "museum": {
+      "fr": "Mauritshuis",
+      "en": "Mauritshuis"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Jeune_Fille_%C3%A0_la_perle",
+      "en": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+    }
   },
   {
     "id": 2199752,
@@ -20,7 +30,17 @@
     "author": "Sandro Botticelli",
     "imageUrl": "/paintings/2199752.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "wikidata": "Q151047",
+    "year": 1485,
+    "museum": {
+      "fr": "galerie des Offices",
+      "en": "Uffizi Gallery"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Naissance_de_V%C3%A9nus_(Botticelli)",
+      "en": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+    }
   },
   {
     "id": 2199753,
@@ -31,7 +51,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/2199753.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "wikidata": "Q1464531",
+    "year": 1888,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Nuit_%C3%A9toil%C3%A9e_(1888)",
+      "en": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne"
+    }
   },
   {
     "id": 2199754,
@@ -42,7 +72,17 @@
     "author": "Gustav Klimt",
     "imageUrl": "/paintings/2199754.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+    "wikidata": "Q698487",
+    "year": 1907,
+    "museum": {
+      "fr": "Österreichische Galerie Belvedere",
+      "en": "Belvedere"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Baiser_(Klimt)",
+      "en": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)"
+    }
   },
   {
     "id": 2199755,
@@ -55,7 +95,17 @@
     "author": "Jan van Eyck",
     "imageUrl": "/paintings/2199755.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "wikidata": "Q220859",
+    "year": 1434,
+    "museum": {
+      "fr": "National Gallery",
+      "en": "National Gallery"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_%C3%89poux_Arnolfini",
+      "en": "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+    }
   },
   {
     "id": 2199757,
@@ -68,7 +118,17 @@
     "author": "Georges Seurat",
     "imageUrl": "/paintings/2199757.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg",
+    "wikidata": "Q1044742",
+    "year": 1884,
+    "museum": {
+      "fr": "Art Institute of Chicago",
+      "en": "Art Institute of Chicago"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Un_dimanche_apr%C3%A8s-midi_%C3%A0_l'%C3%AEle_de_la_Grande_Jatte",
+      "en": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte"
+    }
   },
   {
     "id": 2199759,
@@ -80,7 +140,17 @@
     "author": "Piet Mondrian",
     "imageUrl": "/paintings/2199759.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+    "wikidata": "Q19609193",
+    "year": 1930,
+    "museum": {
+      "fr": "Kunsthaus de Zurich",
+      "en": "Kunsthaus Zürich"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Composition_II_en_rouge%2C_bleu_et_jaune",
+      "en": "https://en.wikipedia.org/wiki/Composition_with_Red%2C_Blue_and_Yellow"
+    }
   },
   {
     "id": 199751,
@@ -92,7 +162,17 @@
     "author": "Eugène Delacroix",
     "imageUrl": "/paintings/199751.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Eugène_Delacroix_-_Le_28_Juillet._La_Liberté_guidant_le_peuple.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Eugène_Delacroix_-_Le_28_Juillet._La_Liberté_guidant_le_peuple.jpg",
+    "wikidata": "Q29530",
+    "year": 1830,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Libert%C3%A9_guidant_le_peuple",
+      "en": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+    }
   },
   {
     "id": 2199761,
@@ -103,7 +183,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/2199761.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg",
+    "wikidata": "Q328523",
+    "year": 1872,
+    "museum": {
+      "fr": "musée Marmottan Monet",
+      "en": "Musée Marmottan Monet"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Impression%2C_Soleil_levant",
+      "en": "https://en.wikipedia.org/wiki/Impression%2C_Sunrise"
+    }
   },
   {
     "id": 2199762,
@@ -115,7 +205,17 @@
     "author": "Caspar David Friedrich",
     "imageUrl": "/paintings/2199762.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+    "wikidata": "Q311243",
+    "year": 1817,
+    "museum": {
+      "fr": "Kunsthalle de Hambourg",
+      "en": "Hamburger Kunsthalle"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Voyageur_contemplant_une_mer_de_nuages",
+      "en": "https://en.wikipedia.org/wiki/Wanderer_Above_the_Sea_of_Fog"
+    }
   },
   {
     "id": 2199793,
@@ -126,7 +226,17 @@
     "author": "Léonard de Vinci",
     "imageUrl": "/paintings/2199793.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+    "wikidata": "Q128910",
+    "year": null,
+    "museum": {
+      "fr": "église Santa Maria delle Grazie de Milan",
+      "en": "Santa Maria delle Grazie"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_C%C3%A8ne_(L%C3%A9onard_de_Vinci)",
+      "en": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"
+    }
   },
   {
     "id": 2199783,
@@ -137,7 +247,17 @@
     "author": "Edvard Munch",
     "imageUrl": "/paintings/2199783.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+    "wikidata": "Q471379",
+    "year": 1893,
+    "museum": {
+      "fr": "Musée national de Norvège",
+      "en": "National Museum of Art, Architecture and Design"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Cri",
+      "en": "https://en.wikipedia.org/wiki/The_Scream"
+    }
   },
   {
     "id": 2199765,
@@ -148,7 +268,17 @@
     "author": "Auguste Renoir",
     "imageUrl": "/paintings/2199765.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+    "wikidata": "Q1167907",
+    "year": 1880,
+    "museum": {
+      "fr": "Phillips Collection",
+      "en": "The Phillips Collection"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_des_canotiers",
+      "en": "https://en.wikipedia.org/wiki/Luncheon_of_the_Boating_Party"
+    }
   },
   {
     "id": 2199766,
@@ -159,7 +289,17 @@
     "author": "Henri Matisse",
     "imageUrl": "/paintings/2199766.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Danse_II,_par_Henri_Matisse.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Danse_II,_par_Henri_Matisse.jpg",
+    "wikidata": "Q21244925",
+    "year": 1910,
+    "museum": {
+      "fr": "musée de l'Ermitage",
+      "en": "Hermitage Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Danse_II",
+      "en": null
+    }
   },
   {
     "id": 2199767,
@@ -171,7 +311,17 @@
     "author": "Jean-Honoré Fragonard",
     "imageUrl": "/paintings/2199767.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Fragonard,_The_Swing.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Fragonard,_The_Swing.jpg",
+    "wikidata": "Q2629559",
+    "year": 1761,
+    "museum": {
+      "fr": "Wallace Collection",
+      "en": "Wallace Collection"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Hasards_heureux_de_l'escarpolette",
+      "en": "https://en.wikipedia.org/wiki/The_Swing_(Fragonard)"
+    }
   },
   {
     "id": 2199778,
@@ -182,7 +332,17 @@
     "author": "Michel-Ange",
     "imageUrl": "/paintings/2199778.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
+    "wikidata": "Q500242",
+    "year": 1511,
+    "museum": {
+      "fr": "musées du Vatican",
+      "en": "Vatican Museums"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Cr%C3%A9ation_d'Adam_(Michel-Ange)",
+      "en": "https://en.wikipedia.org/wiki/The_Creation_of_Adam"
+    }
   },
   {
     "id": 2199769,
@@ -190,7 +350,17 @@
     "author": "Grant Wood",
     "imageUrl": "/paintings/2199769.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+    "wikidata": "Q464782",
+    "year": 1930,
+    "museum": {
+      "fr": "Art Institute of Chicago",
+      "en": "Art Institute of Chicago"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/American_Gothic_(Wood)",
+      "en": "https://en.wikipedia.org/wiki/American_Gothic"
+    }
   },
   {
     "id": 2209791,
@@ -202,7 +372,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/2209791.webp",
     "popularity": 6.5191472879404,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_(Yorck).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_(Yorck).jpg",
+    "wikidata": "Q1025704",
+    "year": 1888,
+    "museum": {
+      "fr": "musée Kröller-Müller",
+      "en": "Kröller-Müller Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Terrasse_du_caf%C3%A9_le_soir",
+      "en": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night"
+    }
   },
   {
     "id": 198933,
@@ -215,7 +395,17 @@
     "author": "Jacques-Louis David",
     "imageUrl": "/paintings/198933.webp",
     "popularity": 6.05678401322862,
-    "source": "https://commons.wikimedia.org/wiki/File:Jacques_Louis_David_-_Le_couronnement_de_l'Empereur_et_de_l'Impératrice,_2_décembre_1804_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques_Louis_David_-_Le_couronnement_de_l'Empereur_et_de_l'Impératrice,_2_décembre_1804_-_Google_Art_Project.jpg",
+    "wikidata": "Q18683217",
+    "year": 1808,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 204706,
@@ -226,7 +416,17 @@
     "author": "Édouard Manet",
     "imageUrl": "/paintings/204706.webp",
     "popularity": 5.91350300563827,
-    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+    "wikidata": "Q152509",
+    "year": 1863,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l'herbe",
+      "en": "https://en.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l'herbe"
+    }
   },
   {
     "id": 211934,
@@ -237,7 +437,17 @@
     "author": "Paul Véronèse",
     "imageUrl": "/paintings/211934.webp",
     "popularity": 5.90263333340137,
-    "source": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Musée_du_Louvre_Peintures_INV_142_;_MR_384.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Musée_du_Louvre_Peintures_INV_142_;_MR_384.jpg",
+    "wikidata": "Q185255",
+    "year": 1562,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Noces_de_Cana_(V%C3%A9ron%C3%A8se)",
+      "en": "https://en.wikipedia.org/wiki/The_Wedding_at_Cana_(Veronese)"
+    }
   },
   {
     "id": 66051,
@@ -245,7 +455,17 @@
     "author": "Édouard Manet",
     "imageUrl": "/paintings/66051.webp",
     "popularity": 5.89715386763674,
-    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg",
+    "wikidata": "Q737062",
+    "year": 1863,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Olympia_(Manet)",
+      "en": "https://en.wikipedia.org/wiki/Olympia_(Manet)"
+    }
   },
   {
     "id": 6876051,
@@ -257,7 +477,17 @@
     "author": "Diego Vélasquez",
     "imageUrl": "/paintings/6876051.webp",
     "popularity": 5.89715386763674,
-    "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg",
+    "wikidata": "Q208758",
+    "year": 1656,
+    "museum": {
+      "fr": "musée du Prado",
+      "en": "Museo del Prado"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_M%C3%A9nines",
+      "en": "https://en.wikipedia.org/wiki/Las_Meninas"
+    }
   },
   {
     "id": 66963,
@@ -268,7 +498,17 @@
     "author": "Théodore Géricault",
     "imageUrl": "/paintings/66963.webp",
     "popularity": 5.82894561761021,
-    "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+    "wikidata": "Q212616",
+    "year": 1819,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Radeau_de_la_M%C3%A9duse",
+      "en": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+    }
   },
   {
     "id": 204450,
@@ -281,7 +521,17 @@
     "author": "Léonard de Vinci",
     "imageUrl": "/paintings/204450.webp",
     "popularity": 5.73979291217923,
-    "source": "https://commons.wikimedia.org/wiki/File:Sainte_Anne_Leonard.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte_Anne_Leonard.jpg",
+    "wikidata": "Q563727",
+    "year": 1503,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Sainte_Anne%2C_la_Vierge_et_l'Enfant_J%C3%A9sus_jouant_avec_un_agneau",
+      "en": "https://en.wikipedia.org/wiki/The_Virgin_and_Child_with_Saint_Anne_(Leonardo)"
+    }
   },
   {
     "id": 198582,
@@ -293,7 +543,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/198582.webp",
     "popularity": 5.67675380226828,
-    "source": "https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg",
+    "wikidata": "Q1167178",
+    "year": 1855,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Atelier_du_peintre",
+      "en": "https://en.wikipedia.org/wiki/The_Painter's_Studio"
+    }
   },
   {
     "id": 205495,
@@ -304,7 +564,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/205495.webp",
     "popularity": 5.65599181081985,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Gare_Saint-Lazare_-_Claude_Monet.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Gare_Saint-Lazare_-_Claude_Monet.jpg",
+    "wikidata": "Q2270028",
+    "year": 1877,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 78644,
@@ -317,7 +587,17 @@
     "author": "Jean Clouet",
     "imageUrl": "/paintings/78644.webp",
     "popularity": 5.64897423816121,
-    "source": "https://commons.wikimedia.org/wiki/File:François_Ier_Louvre.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:François_Ier_Louvre.jpg",
+    "wikidata": "Q20020084",
+    "year": 1527,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 198921,
@@ -328,7 +608,17 @@
     "author": "Jacques-Louis David",
     "imageUrl": "/paintings/198921.webp",
     "popularity": 5.63478960316925,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Musée_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Musée_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg",
+    "wikidata": "Q476458",
+    "year": 1784,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Serment_des_Horaces",
+      "en": "https://en.wikipedia.org/wiki/Oath_of_the_Horatii"
+    }
   },
   {
     "id": 1989288,
@@ -339,7 +629,17 @@
     "author": "John Everett Millais",
     "imageUrl": "/paintings/1989288.webp",
     "popularity": 5.63478960316925,
-    "source": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+    "wikidata": "Q1065493",
+    "year": 1851,
+    "museum": {
+      "fr": "National Gallery",
+      "en": "National Gallery"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Oph%C3%A9lie_(Millais)",
+      "en": "https://en.wikipedia.org/wiki/Ophelia_(Millais)"
+    }
   },
   {
     "id": 69885,
@@ -350,7 +650,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/69885.webp",
     "popularity": 5.51342874616498,
-    "source": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg",
+    "wikidata": "Q1464531",
+    "year": 1888,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Nuit_%C3%A9toil%C3%A9e_(1888)",
+      "en": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne"
+    }
   },
   {
     "id": 204000,
@@ -362,7 +672,17 @@
     "author": "Georges de La Tour",
     "imageUrl": "/paintings/204000.webp",
     "popularity": 5.44241771052179,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Tricheur_à_l'as_de_carreau_-_Georges_de_La_Tour_-_Musée_du_Louvre_Peintures_RF_1972_8.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Tricheur_à_l'as_de_carreau_-_Georges_de_La_Tour_-_Musée_du_Louvre_Peintures_RF_1972_8.jpg",
+    "wikidata": "Q1193312",
+    "year": 1635,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Tricheur_%C3%A0_l'as_de_carreau",
+      "en": "https://en.wikipedia.org/wiki/The_Card_Sharp_with_the_Ace_of_Diamonds"
+    }
   },
   {
     "id": 20870,
@@ -374,7 +694,17 @@
     "author": "Rembrandt",
     "imageUrl": "/paintings/20870.webp",
     "popularity": 5.44241771052179,
-    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+    "wikidata": "Q661378",
+    "year": 1632,
+    "museum": {
+      "fr": "Mauritshuis",
+      "en": "Mauritshuis"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Le%C3%A7on_d'anatomie_du_docteur_Tulp",
+      "en": "https://en.wikipedia.org/wiki/The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp"
+    }
   },
   {
     "id": 2890870,
@@ -385,7 +715,17 @@
     "author": "Henri Matisse",
     "imageUrl": "/paintings/2890870.webp",
     "popularity": 5.44241771052179,
-    "source": "https://commons.wikimedia.org/wiki/File:Nu_bleu_(souvenir_de_Biskra),_par_Henri_Matisse.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Nu_bleu_(souvenir_de_Biskra),_par_Henri_Matisse.jpg",
+    "wikidata": "Q882584",
+    "year": 1907,
+    "museum": {
+      "fr": "musée d'Art de Baltimore",
+      "en": "Baltimore Museum of Art"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Nu_bleu_(souvenir_de_Biskra)",
+      "en": "https://en.wikipedia.org/wiki/Blue_Nude_(Souvenir_de_Biskra)"
+    }
   },
   {
     "id": 28988870,
@@ -398,7 +738,17 @@
     "author": "Hyacinthe Rigaud",
     "imageUrl": "/paintings/28988870.webp",
     "popularity": 5.44241771052179,
-    "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+    "wikidata": "Q3399440",
+    "year": 1701,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_Louis_XIV_en_costume_de_sacre",
+      "en": "https://en.wikipedia.org/wiki/Portrait_of_Louis_XIV"
+    }
   },
   {
     "id": 2087870,
@@ -410,7 +760,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/2087870.webp",
     "popularity": 5.44241771052179,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg",
+    "wikidata": "Q21948567",
+    "year": 1888,
+    "museum": {
+      "fr": "National Gallery",
+      "en": "National Gallery"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Tournesols_(National_Gallery)",
+      "en": null
+    }
   },
   {
     "id": 203440,
@@ -421,7 +781,17 @@
     "author": "Jean-Auguste-Dominique Ingres",
     "imageUrl": "/paintings/203440.webp",
     "popularity": 5.4380793089232,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Bain_Turc,_by_Jean_Auguste_Dominique_Ingres,_from_C2RMFFXD.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Bain_Turc,_by_Jean_Auguste_Dominique_Ingres,_from_C2RMFFXD.jpg",
+    "wikidata": "Q2027662",
+    "year": 1862,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Bain_turc_(Ingres)",
+      "en": "https://en.wikipedia.org/wiki/The_Turkish_Bath"
+    }
   },
   {
     "id": 72075,
@@ -433,7 +803,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/72075.webp",
     "popularity": 5.3890717298165,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_and_Japanese_Bridge.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_and_Japanese_Bridge.jpg",
+    "wikidata": "Q3220338",
+    "year": 1899,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Bassin_aux_nymph%C3%A9as%2C_harmonie_verte",
+      "en": null
+    }
   },
   {
     "id": 72183,
@@ -444,7 +824,17 @@
     "author": "Jean-Honoré Fragonard",
     "imageUrl": "/paintings/72183.webp",
     "popularity": 5.38449506278909,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Verrou_-_Jean-Honoré_Fragonard_-_Musée_du_Louvre_Peintures_RF_1974_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Verrou_-_Jean-Honoré_Fragonard_-_Musée_du_Louvre_Peintures_RF_1974_2.jpg",
+    "wikidata": "Q3228069",
+    "year": 1777,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Verrou_(Fragonard)",
+      "en": "https://en.wikipedia.org/wiki/The_Bolt_(Fragonard)"
+    }
   },
   {
     "id": 725183,
@@ -452,7 +842,17 @@
     "author": "Gustave Caillebotte",
     "imageUrl": "/paintings/725183.webp",
     "popularity": 5.38449506278909,
-    "source": "https://commons.wikimedia.org/wiki/File:Caillebotte_Rue_de_Paris.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Caillebotte_Rue_de_Paris.jpg",
+    "wikidata": "Q1452762",
+    "year": 1877,
+    "museum": {
+      "fr": "Art Institute of Chicago",
+      "en": "Art Institute of Chicago"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Rue_de_Paris%2C_temps_de_pluie",
+      "en": "https://en.wikipedia.org/wiki/Paris_Street%3B_Rainy_Day"
+    }
   },
   {
     "id": 66023,
@@ -460,7 +860,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/66023.webp",
     "popularity": 5.34233425196481,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
+    "wikidata": "Q3231771",
+    "year": 1873,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Coquelicots",
+      "en": "https://en.wikipedia.org/wiki/The_Poppy_Field_near_Argenteuil"
+    }
   },
   {
     "id": 2199756,
@@ -472,7 +882,17 @@
     "author": "Jérôme Bosch",
     "imageUrl": "/paintings/2199756.webp",
     "popularity": 6.6,
-    "source": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg",
+    "wikidata": "Q321303",
+    "year": 1490,
+    "museum": {
+      "fr": "musée du Prado",
+      "en": "Museo del Prado"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Jardin_des_d%C3%A9lices",
+      "en": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights"
+    }
   },
   {
     "id": 66056,
@@ -480,7 +900,17 @@
     "author": "Édouard Manet",
     "imageUrl": "/paintings/66056.webp",
     "popularity": 5.32787616878958,
-    "source": "https://commons.wikimedia.org/wiki/File:Édouard_Manet_-_Emile_Zola.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Édouard_Manet_-_Emile_Zola.jpg",
+    "wikidata": "Q2529703",
+    "year": 1868,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_d'%C3%89mile_Zola",
+      "en": "https://en.wikipedia.org/wiki/Portrait_of_Emile_Zola"
+    }
   },
   {
     "id": 199716,
@@ -488,7 +918,17 @@
     "author": "Eugène Delacroix",
     "imageUrl": "/paintings/199716.webp",
     "popularity": 5.25749537202778,
-    "source": "https://commons.wikimedia.org/wiki/File:Femmes_d'Alger_dans_leur_appartement,_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_INV_3824.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Femmes_d'Alger_dans_leur_appartement,_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_INV_3824.jpg",
+    "wikidata": "Q1212737",
+    "year": 1834,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Femmes_d'Alger_dans_leur_appartement",
+      "en": "https://en.wikipedia.org/wiki/Women_of_Algiers"
+    }
   },
   {
     "id": 71844,
@@ -496,7 +936,17 @@
     "author": "Auguste Renoir",
     "imageUrl": "/paintings/71844.webp",
     "popularity": 5.23644196282995,
-    "source": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg",
+    "wikidata": "Q683274",
+    "year": 1876,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette_(Renoir)",
+      "en": "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette"
+    }
   },
   {
     "id": 204456,
@@ -504,7 +954,17 @@
     "author": "Léonard de Vinci",
     "imageUrl": "/paintings/204456.webp",
     "popularity": 5.21493575760899,
-    "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+    "wikidata": "Q12418",
+    "year": 1503,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Joconde",
+      "en": "https://en.wikipedia.org/wiki/Mona_Lisa"
+    }
   },
   {
     "id": 211087,
@@ -512,7 +972,17 @@
     "author": "Henri Testelin",
     "imageUrl": "/paintings/211087.webp",
     "popularity": 5.19295685089021,
-    "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_und_Colbert_in_der_Akademie.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_und_Colbert_in_der_Akademie.jpg",
+    "wikidata": "Q66823496",
+    "year": 1673,
+    "museum": {
+      "fr": "château de Versailles",
+      "en": "Palace of Versailles"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 211384,
@@ -520,7 +990,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211384.webp",
     "popularity": 5.18738580584075,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Chambre_à_Arles,_by_Vincent_van_Gogh,_from_C2RMF.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Chambre_à_Arles,_by_Vincent_van_Gogh,_from_C2RMF.jpg",
+    "wikidata": "Q18543956",
+    "year": 1889,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 211368,
@@ -528,7 +1008,17 @@
     "author": "Jan van Eyck",
     "imageUrl": "/paintings/211368.webp",
     "popularity": 5.14749447681345,
-    "source": "https://commons.wikimedia.org/wiki/File:The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_(Louvre).webp"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_(Louvre).webp",
+    "wikidata": "Q1516449",
+    "year": 1430,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Vierge_du_chancelier_Rolin",
+      "en": "https://en.wikipedia.org/wiki/Madonna_of_Chancellor_Rolin"
+    }
   },
   {
     "id": 209477,
@@ -536,7 +1026,17 @@
     "author": "Rembrandt",
     "imageUrl": "/paintings/209477.webp",
     "popularity": 5.10594547390058,
-    "source": "https://commons.wikimedia.org/wiki/File:Bethsabée_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Musée_du_Louvre_Peintures_MI_957.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bethsabée_au_bain_tenant_la_lettre_du_roi_David_-_Rembrandt_-_Musée_du_Louvre_Peintures_MI_957.jpg",
+    "wikidata": "Q32496",
+    "year": 1654,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bethsab%C3%A9e_au_bain_tenant_la_lettre_de_David",
+      "en": "https://en.wikipedia.org/wiki/Bathsheba_at_Her_Bath_(Rembrandt)"
+    }
   },
   {
     "id": 209877,
@@ -544,7 +1044,17 @@
     "author": "Jacques-Louis David",
     "imageUrl": "/paintings/209877.webp",
     "popularity": 5.10594547390058,
-    "source": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
+    "wikidata": "Q636537",
+    "year": 1793,
+    "museum": {
+      "fr": "musées royaux des Beaux-Arts de Belgique",
+      "en": "Royal Museums of Fine Arts of Belgium"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Marat_assassin%C3%A9",
+      "en": "https://en.wikipedia.org/wiki/The_Death_of_Marat"
+    }
   },
   {
     "id": 199604,
@@ -552,7 +1062,17 @@
     "author": "Eugène Delacroix",
     "imageUrl": "/paintings/199604.webp",
     "popularity": 5.08759633523238,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Mort_de_Sardanapale_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_2346.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Mort_de_Sardanapale_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_2346.jpg",
+    "wikidata": "Q1133821",
+    "year": 1827,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Mort_de_Sardanapale",
+      "en": "https://en.wikipedia.org/wiki/The_Death_of_Sardanapalus"
+    }
   },
   {
     "id": 205623,
@@ -560,7 +1080,17 @@
     "author": "Jean-François Millet",
     "imageUrl": "/paintings/205623.webp",
     "popularity": 5.08140436498446,
-    "source": "https://commons.wikimedia.org/wiki/File:Jean-François_Millet_-_Des_glaneuses.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-François_Millet_-_Des_glaneuses.jpg",
+    "wikidata": "Q1368055",
+    "year": 1857,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Des_glaneuses",
+      "en": "https://en.wikipedia.org/wiki/The_Gleaners"
+    }
   },
   {
     "id": 211414,
@@ -568,7 +1098,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211414.webp",
     "popularity": 5.07517381523383,
-    "source": "https://commons.wikimedia.org/wiki/File:Self-Portrait_with_a_Bandaged_Ear_-_Vincent_van_Gogh.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Self-Portrait_with_a_Bandaged_Ear_-_Vincent_van_Gogh.jpg",
+    "wikidata": "Q19363211",
+    "year": 1889,
+    "museum": {
+      "fr": "galerie Courtauld",
+      "en": "Courtauld Gallery"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Autoportrait_%C3%A0_l'oreille_band%C3%A9e",
+      "en": "https://en.wikipedia.org/wiki/Self-Portrait_with_Bandaged_Ear"
+    }
   },
   {
     "id": 205108,
@@ -576,7 +1116,17 @@
     "author": "Quentin Metsys",
     "imageUrl": "/paintings/205108.webp",
     "popularity": 5.00394630594546,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_prêteur_et_sa_femme_-_Quentin_Metsys_-_Musée_du_Louvre_Peintures_INV_1444_;_MR_821.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_prêteur_et_sa_femme_-_Quentin_Metsys_-_Musée_du_Louvre_Peintures_INV_1444_;_MR_821.jpg",
+    "wikidata": "Q2892964",
+    "year": 1514,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Pr%C3%AAteur_et_sa_Femme",
+      "en": "https://en.wikipedia.org/wiki/The_Money_Changer_and_His_Wife"
+    }
   },
   {
     "id": 198560,
@@ -584,7 +1134,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/198560.webp",
     "popularity": 4.98360662170834,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg",
+    "wikidata": "Q540488",
+    "year": 1850,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Un_enterrement_%C3%A0_Ornans",
+      "en": "https://en.wikipedia.org/wiki/A_Burial_at_Ornans"
+    }
   },
   {
     "id": 197458,
@@ -592,7 +1152,17 @@
     "author": "Le Caravage",
     "imageUrl": "/paintings/197458.webp",
     "popularity": 4.97673374242057,
-    "source": "https://commons.wikimedia.org/wiki/File:Death_of_the_Virgin-Caravaggio_(1606).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Death_of_the_Virgin-Caravaggio_(1606).jpg",
+    "wikidata": "Q597114",
+    "year": 1601,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Mort_de_la_Vierge_(Le_Caravage)",
+      "en": "https://en.wikipedia.org/wiki/Death_of_the_Virgin_(Caravaggio)"
+    }
   },
   {
     "id": 197477858,
@@ -600,7 +1170,17 @@
     "author": "Rembrandt",
     "imageUrl": "/paintings/197477858.webp",
     "popularity": 4.97673374242057,
-    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg",
+    "wikidata": "Q2267759",
+    "year": 1661,
+    "museum": {
+      "fr": "Rijksmuseum",
+      "en": "Rijksmuseum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Autoportrait_en_ap%C3%B4tre_Paul",
+      "en": "https://en.wikipedia.org/wiki/Self-Portrait_as_the_Apostle_Paul"
+    }
   },
   {
     "id": 73300,
@@ -608,7 +1188,17 @@
     "author": "Johannes Vermeer",
     "imageUrl": "/paintings/73300.webp",
     "popularity": 4.96284463025991,
-    "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+    "wikidata": "Q544315",
+    "year": 1664,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Astronome_(Vermeer)",
+      "en": "https://en.wikipedia.org/wiki/The_Astronomer"
+    }
   },
   {
     "id": 69121,
@@ -616,7 +1206,17 @@
     "author": "Jacques-Louis David",
     "imageUrl": "/paintings/69121.webp",
     "popularity": 4.96284463025991,
-    "source": "https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_(Louvre_INV_3691).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_(Louvre_INV_3691).jpg",
+    "wikidata": "Q1314013",
+    "year": 1799,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Sabines",
+      "en": "https://en.wikipedia.org/wiki/The_Intervention_of_the_Sabine_Women"
+    }
   },
   {
     "id": 212389,
@@ -624,7 +1224,17 @@
     "author": "Henri Rousseau",
     "imageUrl": "/paintings/212389.webp",
     "popularity": 4.94875989037817,
-    "source": "https://commons.wikimedia.org/wiki/File:HENRI_ROUSSEAU_-_La_Encantadora_de_Serpientes_(Museo_de_Orsay,_París,_1907._Óleo_sobre_lienzo,_169_x_189.5_cm).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:HENRI_ROUSSEAU_-_La_Encantadora_de_Serpientes_(Museo_de_Orsay,_París,_1907._Óleo_sobre_lienzo,_169_x_189.5_cm).jpg",
+    "wikidata": "Q3207251",
+    "year": 1907,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Charmeuse_de_serpents",
+      "en": "https://en.wikipedia.org/wiki/The_Snake_Charmer_(Rousseau)"
+    }
   },
   {
     "id": 86837,
@@ -632,7 +1242,17 @@
     "author": "Giuseppe Arcimboldo",
     "imageUrl": "/paintings/86837.webp",
     "popularity": 4.9416424226093,
-    "source": "https://commons.wikimedia.org/wiki/File:Arcimboldo_-_Les_saisons_-_Le_printemps_-_Sans_cadre.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Arcimboldo_-_Les_saisons_-_Le_printemps_-_Sans_cadre.jpg",
+    "wikidata": "Q18572283",
+    "year": 1573,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Printemps_(Arcimboldo)",
+      "en": null
+    }
   },
   {
     "id": 197167,
@@ -640,7 +1260,17 @@
     "author": "Gustave Caillebotte",
     "imageUrl": "/paintings/197167.webp",
     "popularity": 4.93447393313069,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg",
+    "wikidata": "Q1766454",
+    "year": 1875,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Raboteurs_de_parquet",
+      "en": "https://en.wikipedia.org/wiki/Les_raboteurs_de_parquet"
+    }
   },
   {
     "id": 212157,
@@ -648,7 +1278,17 @@
     "author": "Antoine Watteau",
     "imageUrl": "/paintings/212157.webp",
     "popularity": 4.91998092582813,
-    "source": "https://commons.wikimedia.org/wiki/File:Pierrot_-_Antoine_Watteau_-_Musée_du_Louvre_Peintures_MI_1121_-_après_restauration_2024.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pierrot_-_Antoine_Watteau_-_Musée_du_Louvre_Peintures_MI_1121_-_après_restauration_2024.jpg",
+    "wikidata": "Q3387944",
+    "year": 1718,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Pierrot_(Watteau)",
+      "en": "https://en.wikipedia.org/wiki/Pierrot_(Watteau)"
+    }
   },
   {
     "id": 211011,
@@ -656,7 +1296,17 @@
     "author": "Titien",
     "imageUrl": "/paintings/211011.webp",
     "popularity": 4.91998092582813,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Concert_champêtre,_by_Titian,_from_C2RMF_retouched.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Concert_champêtre,_by_Titian,_from_C2RMF_retouched.jpg",
+    "wikidata": "Q3686086",
+    "year": 1510,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Concert_champ%C3%AAtre_(Titien)",
+      "en": "https://en.wikipedia.org/wiki/Pastoral_Concert"
+    }
   },
   {
     "id": 201453,
@@ -664,7 +1314,17 @@
     "author": "Henri Fantin-Latour",
     "imageUrl": "/paintings/201453.webp",
     "popularity": 4.86753445045558,
-    "source": "https://commons.wikimedia.org/wiki/File:Henri_Fantin-Latour_-_A_Studio_at_Les_Batignolles_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Henri_Fantin-Latour_-_A_Studio_at_Les_Batignolles_-_Google_Art_Project.jpg",
+    "wikidata": "Q8187529",
+    "year": 1870,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Un_atelier_aux_Batignolles",
+      "en": "https://en.wikipedia.org/wiki/A_Studio_at_Les_Batignolles"
+    }
   },
   {
     "id": 211525,
@@ -672,7 +1332,17 @@
     "author": "Ilia Répine",
     "imageUrl": "/paintings/211525.webp",
     "popularity": 4.86753445045558,
-    "source": "https://commons.wikimedia.org/wiki/File:Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg",
+    "wikidata": "Q478271",
+    "year": 1890,
+    "museum": {
+      "fr": "musée russe",
+      "en": "Russian Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Cosaques_zaporogues_%C3%A9crivant_une_lettre_au_sultan_de_Turquie",
+      "en": "https://en.wikipedia.org/wiki/Reply_of_the_Zaporozhian_Cossacks"
+    }
   },
   {
     "id": 211526,
@@ -680,7 +1350,17 @@
     "author": "Jean Siméon Chardin",
     "imageUrl": "/paintings/211526.webp",
     "popularity": 4.86753445045558,
-    "source": "https://commons.wikimedia.org/wiki/File:Chardin_pastel_selfportrait.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Chardin_pastel_selfportrait.jpg",
+    "wikidata": "Q60687590",
+    "year": 1771,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 75673,
@@ -688,7 +1368,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/75673.webp",
     "popularity": 4.84418708645859,
-    "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Monets_Garten_in_Giverny.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Monets_Garten_in_Giverny.jpg",
+    "wikidata": "Q3794124",
+    "year": 1900,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Jardin_de_l'artiste_%C3%A0_Giverny",
+      "en": "https://en.wikipedia.org/wiki/The_Artist's_Garden_at_Giverny"
+    }
   },
   {
     "id": 76532,
@@ -696,7 +1386,17 @@
     "author": "Domenico Ghirlandaio",
     "imageUrl": "/paintings/76532.webp",
     "popularity": 4.84418708645859,
-    "source": "https://commons.wikimedia.org/wiki/File:Ghirlandaio,_Domenico_-_An_Old_Man_and_His_Grandson_-_Louvre_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ghirlandaio,_Domenico_-_An_Old_Man_and_His_Grandson_-_Louvre_-_Google_Art_Project.jpg",
+    "wikidata": "Q23915",
+    "year": 1490,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_d'un_vieillard_et_d'un_jeune_gar%C3%A7on",
+      "en": "https://en.wikipedia.org/wiki/An_Old_Man_and_his_Grandson"
+    }
   },
   {
     "id": 240613,
@@ -704,7 +1404,17 @@
     "author": "Édouard Manet",
     "imageUrl": "/paintings/240613.webp",
     "popularity": 4.83628190695148,
-    "source": "https://commons.wikimedia.org/wiki/File:Manet,_Edouard_-_Young_Flautist,_or_The_Fifer,_1866_(2).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Manet,_Edouard_-_Young_Flautist,_or_The_Fifer,_1866_(2).jpg",
+    "wikidata": "Q26250",
+    "year": 1866,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Fifre_(Manet)",
+      "en": "https://en.wikipedia.org/wiki/The_Fifer"
+    }
   },
   {
     "id": 202236,
@@ -712,7 +1422,17 @@
     "author": "François Gérard",
     "imageUrl": "/paintings/202236.webp",
     "popularity": 4.83628190695148,
-    "source": "https://commons.wikimedia.org/wiki/File:La_bataille_d'Austerlitz._2_decembre_1805_(François_Gérard).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_bataille_d'Austerlitz._2_decembre_1805_(François_Gérard).jpg",
+    "wikidata": "Q2887909",
+    "year": 1806,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bataille_d'Austerlitz%2C_2_d%C3%A9cembre_1805",
+      "en": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz%2C_2_December_1805_(G%C3%A9rard)"
+    }
   },
   {
     "id": 203989,
@@ -720,7 +1440,17 @@
     "author": "Georges de La Tour",
     "imageUrl": "/paintings/203989.webp",
     "popularity": 4.8283137373023,
-    "source": "https://commons.wikimedia.org/wiki/File:Saint_Joseph_charpentier_(La_Tour).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Joseph_charpentier_(La_Tour).jpg",
+    "wikidata": "Q743643",
+    "year": 1642,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Saint_Joseph_charpentier",
+      "en": "https://en.wikipedia.org/wiki/Joseph_the_Carpenter"
+    }
   },
   {
     "id": 72295,
@@ -728,7 +1458,17 @@
     "author": "Paul Gauguin",
     "imageUrl": "/paintings/72295.webp",
     "popularity": 4.82028156560504,
-    "source": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Arearea_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Arearea_-_Google_Art_Project.jpg",
+    "wikidata": "Q3622074",
+    "year": 1892,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Arearea",
+      "en": "https://en.wikipedia.org/wiki/Arearea"
+    }
   },
   {
     "id": 205610,
@@ -736,7 +1476,17 @@
     "author": "Jean-François Millet",
     "imageUrl": "/paintings/205610.webp",
     "popularity": 4.82028156560504,
-    "source": "https://commons.wikimedia.org/wiki/File:JEAN-FRANÇOIS_MILLET_-_El_Ángelus_(Museo_de_Orsay,_1857-1859._Óleo_sobre_lienzo,_55.5_x_66_cm).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:JEAN-FRANÇOIS_MILLET_-_El_Ángelus_(Museo_de_Orsay,_1857-1859._Óleo_sobre_lienzo,_55.5_x_66_cm).jpg",
+    "wikidata": "Q2571560",
+    "year": 1858,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Ang%C3%A9lus",
+      "en": "https://en.wikipedia.org/wiki/The_Angelus_(painting)"
+    }
   },
   {
     "id": 210900,
@@ -744,7 +1494,17 @@
     "author": "Paolo Uccello",
     "imageUrl": "/paintings/210900.webp",
     "popularity": 4.80402104473326,
-    "source": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_—_The_Decisive_Attack_of_Micheletto_Attendolo_at_San_Romano.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_—_The_Decisive_Attack_of_Micheletto_Attendolo_at_San_Romano.jpg",
+    "wikidata": "Q18564226",
+    "year": null,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Contre-Attaque_de_Micheletto_Attendolo_da_Cotignola",
+      "en": null
+    }
   },
   {
     "id": 228258,
@@ -752,7 +1512,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/228258.webp",
     "popularity": 4.80402104473326,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_siesta_(after_Millet)_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_siesta_(after_Millet)_-_Google_Art_Project.jpg",
+    "wikidata": "Q11826275",
+    "year": 1890,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_M%C3%A9ridienne_(Van_Gogh)",
+      "en": "https://en.wikipedia.org/wiki/The_Siesta_(Van_Gogh)"
+    }
   },
   {
     "id": 75737,
@@ -760,7 +1530,17 @@
     "author": "Edgar Degas",
     "imageUrl": "/paintings/75737.webp",
     "popularity": 4.80402104473326,
-    "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg",
+    "wikidata": "Q3821820",
+    "year": 1871,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Classe_de_danse_(Degas%2C_Paris)",
+      "en": "https://en.wikipedia.org/wiki/The_Ballet_Class_(Degas%2C_Mus%C3%A9e_d'Orsay)"
+    }
   },
   {
     "id": 119186,
@@ -768,7 +1548,17 @@
     "author": "Jean-François de Troy",
     "imageUrl": "/paintings/119186.webp",
     "popularity": 4.77068462446567,
-    "source": "https://commons.wikimedia.org/wiki/File:Jean-François_de_Troy_-_Le_Déjeuner_d’huîtres_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-François_de_Troy_-_Le_Déjeuner_d’huîtres_-_Google_Art_Project.jpg",
+    "wikidata": "Q3222518",
+    "year": 1735,
+    "museum": {
+      "fr": "musée Condé",
+      "en": "Condé Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_d'hu%C3%AEtres",
+      "en": "https://en.wikipedia.org/wiki/The_Oyster_Dinner"
+    }
   },
   {
     "id": 209482,
@@ -776,7 +1566,17 @@
     "author": "Rembrandt",
     "imageUrl": "/paintings/209482.webp",
     "popularity": 4.7361984483945,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Bœuf_écorché_-_Rembrandt_-_Musée_du_Louvre_Peintures_MI_169.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Bœuf_écorché_-_Rembrandt_-_Musée_du_Louvre_Peintures_MI_169.jpg",
+    "wikidata": "Q3646498",
+    "year": 1655,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_B%C5%93uf_%C3%A9corch%C3%A9_(Rembrandt)",
+      "en": "https://en.wikipedia.org/wiki/Slaughtered_Ox"
+    }
   },
   {
     "id": 206024,
@@ -784,7 +1584,17 @@
     "author": "Eugène Delacroix",
     "imageUrl": "/paintings/206024.webp",
     "popularity": 4.72738781871234,
-    "source": "https://commons.wikimedia.org/wiki/File:Scène_des_massacres_de_Scio,_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_INV_3823_;_C3.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Scène_des_massacres_de_Scio,_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_INV_3823_;_C3.jpg",
+    "wikidata": "Q2290433",
+    "year": 1824,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Sc%C3%A8nes_des_massacres_de_Scio",
+      "en": "https://en.wikipedia.org/wiki/The_Massacre_at_Chios"
+    }
   },
   {
     "id": 199711,
@@ -792,7 +1602,17 @@
     "author": "Eugène Delacroix",
     "imageUrl": "/paintings/199711.webp",
     "popularity": 4.70048036579242,
-    "source": "https://commons.wikimedia.org/wiki/File:Eugène_Delacroix_-_The_Barque_of_Dante.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Eugène_Delacroix_-_The_Barque_of_Dante.jpg",
+    "wikidata": "Q2354251",
+    "year": 1822,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Barque_de_Dante_(Delacroix)",
+      "en": "https://en.wikipedia.org/wiki/The_Barque_of_Dante"
+    }
   },
   {
     "id": 204471,
@@ -800,7 +1620,17 @@
     "author": "Léonard de Vinci",
     "imageUrl": "/paintings/204471.webp",
     "popularity": 4.69134788222914,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferronière_-_Google_Arts.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferronière_-_Google_Arts.jpg",
+    "wikidata": "Q656434",
+    "year": 1495,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Belle_Ferronni%C3%A8re",
+      "en": "https://en.wikipedia.org/wiki/La_Belle_Ferronni%C3%A8re"
+    }
   },
   {
     "id": 202588,
@@ -808,7 +1638,17 @@
     "author": "Antoine-Jean Gros",
     "imageUrl": "/paintings/202588.webp",
     "popularity": 4.67282883446191,
-    "source": "https://commons.wikimedia.org/wiki/File:1801_Antoine-Jean_Gros_-_Bonaparte_on_the_Bridge_at_Arcole.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:1801_Antoine-Jean_Gros_-_Bonaparte_on_the_Bridge_at_Arcole.jpg",
+    "wikidata": "Q1282978",
+    "year": 1796,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bonaparte_au_pont_d'Arcole",
+      "en": "https://en.wikipedia.org/wiki/Bonaparte_at_the_Pont_d'Arcole"
+    }
   },
   {
     "id": 72078,
@@ -816,7 +1656,17 @@
     "author": "Auguste Renoir",
     "imageUrl": "/paintings/72078.webp",
     "popularity": 4.67282883446191,
-    "source": "https://commons.wikimedia.org/wiki/File:Swing-Renoir.jpeg"
+    "source": "https://commons.wikimedia.org/wiki/File:Swing-Renoir.jpeg",
+    "wikidata": "Q1118456",
+    "year": 1876,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Balan%C3%A7oire_(Renoir)",
+      "en": "https://en.wikipedia.org/wiki/The_Swing_(Renoir)"
+    }
   },
   {
     "id": 203433,
@@ -824,7 +1674,17 @@
     "author": "Jean-Auguste-Dominique Ingres",
     "imageUrl": "/paintings/203433.webp",
     "popularity": 4.67282883446191,
-    "source": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpinçon.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpinçon.jpg",
+    "wikidata": "Q3080509",
+    "year": 1808,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Baigneuse_Valpin%C3%A7on",
+      "en": "https://en.wikipedia.org/wiki/The_Valpin%C3%A7on_Bather"
+    }
   },
   {
     "id": 205615,
@@ -832,7 +1692,17 @@
     "author": "Nicolas-André Monsiau",
     "imageUrl": "/paintings/205615.webp",
     "popularity": 4.65396035015752,
-    "source": "https://commons.wikimedia.org/wiki/File:Monsiau_-_La_Perouse.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Monsiau_-_La_Perouse.jpg",
+    "wikidata": "Q59248136",
+    "year": 1817,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": "https://en.wikipedia.org/wiki/Louis_XVI_Giving_His_Instructions_to_La_P%C3%A9rouse"
+    }
   },
   {
     "id": 197128,
@@ -840,7 +1710,17 @@
     "author": "Alexandre Cabanel",
     "imageUrl": "/paintings/197128.webp",
     "popularity": 4.62497281328427,
-    "source": "https://commons.wikimedia.org/wiki/File:Alexandre_Cabanel_-_The_Birth_of_Venus_-_Google_Art_Project_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Alexandre_Cabanel_-_The_Birth_of_Venus_-_Google_Art_Project_2.jpg",
+    "wikidata": "Q1212861",
+    "year": 1863,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Naissance_de_V%C3%A9nus_(Cabanel)",
+      "en": "https://en.wikipedia.org/wiki/The_Birth_of_Venus_(Cabanel)"
+    }
   },
   {
     "id": 228248,
@@ -848,7 +1728,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/228248.webp",
     "popularity": 4.62497281328427,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise,_View_from_the_Chevet_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise,_View_from_the_Chevet_-_Google_Art_Project.jpg",
+    "wikidata": "Q1213917",
+    "year": 1890,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'%C3%89glise_d'Auvers-sur-Oise",
+      "en": "https://en.wikipedia.org/wiki/The_Church_at_Auvers"
+    }
   },
   {
     "id": 197653,
@@ -856,7 +1746,17 @@
     "author": "Paul Cézanne",
     "imageUrl": "/paintings/197653.webp",
     "popularity": 4.61512051684126,
-    "source": "https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_Cézanne_110.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_Cézanne_110.jpg",
+    "wikidata": "Q3823217",
+    "year": 1905,
+    "museum": {
+      "fr": "Kunsthaus de Zurich",
+      "en": "Kunsthaus Zürich"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 199060,
@@ -864,7 +1764,17 @@
     "author": "Edgar Degas",
     "imageUrl": "/paintings/199060.webp",
     "popularity": 4.61512051684126,
-    "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Orchestra_at_the_Opera_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Orchestra_at_the_Opera_-_Google_Art_Project.jpg",
+    "wikidata": "Q3819661",
+    "year": 1868,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Orchestre_de_l'Op%C3%A9ra",
+      "en": "https://en.wikipedia.org/wiki/The_Orchestra_at_the_Opera"
+    }
   },
   {
     "id": 70878,
@@ -872,7 +1782,17 @@
     "author": "Élisabeth Vigée Le Brun",
     "imageUrl": "/paintings/70878.webp",
     "popularity": 4.60517018598809,
-    "source": "https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vigée-Lebrun_-_Marie-Antoinette_de_Lorraine-Habsbourg,_reine_de_France_et_ses_enfants_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vigée-Lebrun_-_Marie-Antoinette_de_Lorraine-Habsbourg,_reine_de_France_et_ses_enfants_-_Google_Art_Project.jpg",
+    "wikidata": "Q3937621",
+    "year": 1787,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Marie-Antoinette_et_ses_enfants",
+      "en": "https://en.wikipedia.org/wiki/Marie_Antoinette_and_Her_Children"
+    }
   },
   {
     "id": 86843,
@@ -880,7 +1800,17 @@
     "author": "Giuseppe Arcimboldo",
     "imageUrl": "/paintings/86843.webp",
     "popularity": 4.59511985013459,
-    "source": "https://commons.wikimedia.org/wiki/File:Arcimboldo_-_Les_saisons_-_L'hiver.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Arcimboldo_-_Les_saisons_-_L'hiver.jpg",
+    "wikidata": "Q18572291",
+    "year": 1573,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 209522,
@@ -888,7 +1818,17 @@
     "author": "Auguste Renoir",
     "imageUrl": "/paintings/209522.webp",
     "popularity": 4.59511985013459,
-    "source": "https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir_-_Country_Dance_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir_-_Country_Dance_-_Google_Art_Project.jpg",
+    "wikidata": "Q1114718",
+    "year": 1883,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Danse_%C3%A0_la_campagne",
+      "en": "https://en.wikipedia.org/wiki/Dance_in_the_Country"
+    }
   },
   {
     "id": 211846,
@@ -896,7 +1836,17 @@
     "author": "Joseph Vernet",
     "imageUrl": "/paintings/211846.webp",
     "popularity": 4.59511985013459,
-    "source": "https://commons.wikimedia.org/wiki/File:L'Intérieur_du_Port_de_Marseille.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:L'Intérieur_du_Port_de_Marseille.jpg",
+    "wikidata": "Q20020054",
+    "year": 1754,
+    "museum": {
+      "fr": "musée national de la Marine de Paris",
+      "en": "Musée national de la Marine de Paris"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Int%C3%A9rieur_du_port_de_Marseille%2C_vu_du_Pavillon_de_l'Horloge_du_Parc",
+      "en": "https://en.wikipedia.org/wiki/Interior_of_the_Port_of_Marseille"
+    }
   },
   {
     "id": 205524,
@@ -904,7 +1854,14 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/205524.webp",
     "popularity": 4.58496747867057,
-    "source": "https://commons.wikimedia.org/wiki/File:London,_the_Houses_of_Parliament,_Sunlight_Opening_in_Fog,_by_Claude_Monet.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:London,_the_Houses_of_Parliament,_Sunlight_Opening_in_Fog,_by_Claude_Monet.jpg",
+    "wikidata": "Q468623",
+    "year": null,
+    "museum": null,
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/S%C3%A9rie_des_Parlements_de_Londres",
+      "en": "https://en.wikipedia.org/wiki/Houses_of_Parliament_(Monet_series)"
+    }
   },
   {
     "id": 196528,
@@ -912,7 +1869,17 @@
     "author": "Jérôme Bosch",
     "imageUrl": "/paintings/196528.webp",
     "popularity": 4.58496747867057,
-    "source": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_011.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_011.jpg",
+    "wikidata": "Q405814",
+    "year": null,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Nef_des_fous_(Bosch)",
+      "en": "https://en.wikipedia.org/wiki/Ship_of_Fools_(painting)"
+    }
   },
   {
     "id": 210392,
@@ -920,7 +1887,17 @@
     "author": "Paul Sérusier",
     "imageUrl": "/paintings/210392.webp",
     "popularity": 4.57471097850338,
-    "source": "https://commons.wikimedia.org/wiki/File:Serusier_-_the_talisman.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Serusier_-_the_talisman.JPG",
+    "wikidata": "Q3227509",
+    "year": 1888,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Talisman%2C_l'Aven_au_Bois_d'Amour",
+      "en": "https://en.wikipedia.org/wiki/The_Talisman_(painting)"
+    }
   },
   {
     "id": 198917,
@@ -928,7 +1905,17 @@
     "author": "Jacques-Louis David",
     "imageUrl": "/paintings/198917.webp",
     "popularity": 4.57471097850338,
-    "source": "https://commons.wikimedia.org/wiki/File:David_Brutus.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:David_Brutus.jpg",
+    "wikidata": "Q2533791",
+    "year": 1789,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_licteurs_rapportent_%C3%A0_Brutus_les_corps_de_ses_fils",
+      "en": "https://en.wikipedia.org/wiki/The_Lictors_Bring_to_Brutus_the_Bodies_of_His_Sons"
+    }
   },
   {
     "id": 205471,
@@ -936,7 +1923,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/205471.webp",
     "popularity": 4.56434819146784,
-    "source": "https://commons.wikimedia.org/wiki/File:Monet_dejeunersurlherbe.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Monet_dejeunersurlherbe.jpg",
+    "wikidata": "Q1167912",
+    "year": 1865,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l'herbe_(Monet)",
+      "en": "https://en.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l'herbe_(Monet%2C_Paris)"
+    }
   },
   {
     "id": 212164,
@@ -944,7 +1941,17 @@
     "author": "James Abbott McNeill Whistler",
     "imageUrl": "/paintings/212164.webp",
     "popularity": 4.56434819146784,
-    "source": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
+    "wikidata": "Q687182",
+    "year": 1871,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Arrangement_en_gris_et_noir_n%C2%B0_1",
+      "en": "https://en.wikipedia.org/wiki/Whistler's_Mother"
+    }
   },
   {
     "id": 204231,
@@ -952,7 +1959,17 @@
     "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204231.webp",
     "popularity": 4.55387689160054,
-    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Borodino.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Borodino.jpg",
+    "wikidata": "Q131627509",
+    "year": 1822,
+    "museum": {
+      "fr": "château de Versailles",
+      "en": "Palace of Versailles"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": "https://en.wikipedia.org/wiki/The_Battle_of_Moscow_(painting)"
+    }
   },
   {
     "id": 202015,
@@ -960,7 +1977,17 @@
     "author": "Paul Gauguin",
     "imageUrl": "/paintings/202015.webp",
     "popularity": 4.55387689160054,
-    "source": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_056.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_056.jpg",
+    "wikidata": "Q930535",
+    "year": 1890,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Femmes_de_Tahiti",
+      "en": "https://en.wikipedia.org/wiki/Tahitian_Women_on_the_Beach"
+    }
   },
   {
     "id": 211519,
@@ -968,7 +1995,17 @@
     "author": "Rogier van der Weyden",
     "imageUrl": "/paintings/211519.webp",
     "popularity": 4.54329478227,
-    "source": "https://commons.wikimedia.org/wiki/File:Rogier_van_der_Weyden_-_Annunciation_Triptych_-_WGA25590.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Rogier_van_der_Weyden_-_Annunciation_Triptych_-_WGA25590.jpg",
+    "wikidata": "Q3999110",
+    "year": 1434,
+    "museum": {
+      "fr": "galerie de Savoie",
+      "en": "Galleria Sabauda"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Triptyque_de_l'Annonciation_(van_der_Weyden)",
+      "en": "https://en.wikipedia.org/wiki/Annunciation_Triptych_(van_der_Weyden)"
+    }
   },
   {
     "id": 261398,
@@ -976,7 +2013,17 @@
     "author": "Georges de La Tour",
     "imageUrl": "/paintings/261398.webp",
     "popularity": 4.53259949315326,
-    "source": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_Newlyborn_infant_-_Musée_des_Beaux-Arts_de_Rennes.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_Newlyborn_infant_-_Musée_des_Beaux-Arts_de_Rennes.jpg",
+    "wikidata": "Q8774031",
+    "year": 1645,
+    "museum": {
+      "fr": "musée des Beaux-Arts de Rennes",
+      "en": "Musée des Beaux-Arts de Rennes"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Nouveau-n%C3%A9",
+      "en": "https://en.wikipedia.org/wiki/The_Newborn_Child"
+    }
   },
   {
     "id": 72634,
@@ -984,7 +2031,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/72634.webp",
     "popularity": 4.53259949315326,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet._Haystack._End_of_the_Summer._Morning._1891._Oil_on_canvas._Louvre,_Paris,_France.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet._Haystack._End_of_the_Summer._Morning._1891._Oil_on_canvas._Louvre,_Paris,_France.jpg",
+    "wikidata": "Q17494280",
+    "year": 1891,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 201422,
@@ -992,7 +2049,17 @@
     "author": "Henri Fantin-Latour",
     "imageUrl": "/paintings/201422.webp",
     "popularity": 4.52178857704904,
-    "source": "https://commons.wikimedia.org/wiki/File:Hommage_à_Delacroix_-_Henri_Fantin-Latour.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Hommage_à_Delacroix_-_Henri_Fantin-Latour.jpg",
+    "wikidata": "Q1626128",
+    "year": 1864,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Hommage_%C3%A0_Delacroix",
+      "en": "https://en.wikipedia.org/wiki/Homage_to_Delacroix"
+    }
   },
   {
     "id": 198655,
@@ -1000,7 +2067,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/198655.webp",
     "popularity": 4.51085950651685,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Musée_Fabre.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Musée_Fabre.jpg",
+    "wikidata": "Q3642171",
+    "year": 1854,
+    "museum": {
+      "fr": "musée Fabre",
+      "en": "Musée Fabre"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bonjour_Monsieur_Courbet",
+      "en": "https://en.wikipedia.org/wiki/The_Meeting_(Courbet)"
+    }
   },
   {
     "id": 205708,
@@ -1008,7 +2085,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/205708.webp",
     "popularity": 4.51085950651685,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Cathédrale_de_Rouen._Harmonie_bleue.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Cathédrale_de_Rouen._Harmonie_bleue.jpg",
+    "wikidata": "Q3820704",
+    "year": 1893,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 87423,
@@ -1016,7 +2103,17 @@
     "author": "Frédéric Bazille",
     "imageUrl": "/paintings/87423.webp",
     "popularity": 4.51085950651685,
-    "source": "https://commons.wikimedia.org/wiki/File:Frédéric_Bazille_-_Bazille's_Studio_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Frédéric_Bazille_-_Bazille's_Studio_-_Google_Art_Project.jpg",
+    "wikidata": "Q15877622",
+    "year": 1870,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Atelier_de_Bazille",
+      "en": "https://en.wikipedia.org/wiki/Bazille's_Studio"
+    }
   },
   {
     "id": 203993,
@@ -1024,7 +2121,17 @@
     "author": "Georges de La Tour",
     "imageUrl": "/paintings/203993.webp",
     "popularity": 4.51085950651685,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Tour_-_La_Madeleine_à_la_veilleuse_dite_La_Madeleine_Terff,_vers_1642_-_1644,_RF_1949_11.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Tour_-_La_Madeleine_à_la_veilleuse_dite_La_Madeleine_Terff,_vers_1642_-_1644,_RF_1949_11.jpg",
+    "wikidata": "Q3210253",
+    "year": 1640,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Madeleine_%C3%A0_la_veilleuse",
+      "en": "https://en.wikipedia.org/wiki/Magdalene_with_the_Smoking_Flame"
+    }
   },
   {
     "id": 203973,
@@ -1032,7 +2139,17 @@
     "author": "Georges de La Tour",
     "imageUrl": "/paintings/203973.webp",
     "popularity": 4.49980967033027,
-    "source": "https://commons.wikimedia.org/wiki/File:L'adoration_des_bergers_(La_Tour).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:L'adoration_des_bergers_(La_Tour).jpg",
+    "wikidata": "Q9402747",
+    "year": 1645,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Adoration_des_bergers_(La_Tour)",
+      "en": "https://en.wikipedia.org/wiki/Adoration_of_the_Shepherds_(La_Tour)"
+    }
   },
   {
     "id": 67456,
@@ -1040,7 +2157,17 @@
     "author": "Nicolas Poussin",
     "imageUrl": "/paintings/67456.webp",
     "popularity": 4.49980967033027,
-    "source": "https://commons.wikimedia.org/wiki/File:L'Enlèvement_des_Sabines_-_Nicolas_Poussin_-_Musée_du_Louvre_Peintures_INV_7290_;_MR_2335.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:L'Enlèvement_des_Sabines_-_Nicolas_Poussin_-_Musée_du_Louvre_Peintures_INV_7290_;_MR_2335.jpg",
+    "wikidata": "Q3110586",
+    "year": 1637,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 197818,
@@ -1048,7 +2175,17 @@
     "author": "Paul Cézanne",
     "imageUrl": "/paintings/197818.webp",
     "popularity": 4.49980967033027,
-    "source": "https://commons.wikimedia.org/wiki/File:Paul_Cézanne_-_The_Cardplayer_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Cézanne_-_The_Cardplayer_-_Google_Art_Project.jpg",
+    "wikidata": "Q28797023",
+    "year": 1890,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 203958,
@@ -1056,7 +2193,17 @@
     "author": "Jacques-Louis David",
     "imageUrl": "/paintings/203958.webp",
     "popularity": 4.49980967033027,
-    "source": "https://commons.wikimedia.org/wiki/File:Bonaparte_Grand_Saint_Bernard_5th_version.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bonaparte_Grand_Saint_Bernard_5th_version.jpg",
+    "wikidata": "Q27070296",
+    "year": null,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 196762,
@@ -1064,7 +2211,17 @@
     "author": "François Bouchot",
     "imageUrl": "/paintings/196762.webp",
     "popularity": 4.48863636973214,
-    "source": "https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg",
+    "wikidata": "Q115674876",
+    "year": 1840,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": "https://en.wikipedia.org/wiki/Bonaparte_at_the_Council_of_Five_Hundred_at_Saint-Cloud"
+    }
   },
   {
     "id": 197863,
@@ -1072,7 +2229,17 @@
     "author": "Paul Cézanne",
     "imageUrl": "/paintings/197863.webp",
     "popularity": 4.48863636973214,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Table_de_cuisine,_par_Paul_Cézanne,_musée_d'Orsay,_Yorck.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Table_de_cuisine,_par_Paul_Cézanne,_musée_d'Orsay,_Yorck.jpg",
+    "wikidata": "Q3213037",
+    "year": 1888,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Table_de_cuisine",
+      "en": null
+    }
   },
   {
     "id": 239248,
@@ -1080,7 +2247,17 @@
     "author": "Katsushika Hokusai",
     "imageUrl": "/paintings/239248.webp",
     "popularity": 4.48863636973214,
-    "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "wikidata": "Q28912605",
+    "year": 1830,
+    "museum": {
+      "fr": "Metropolitan Museum of Art",
+      "en": "Metropolitan Museum of Art"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 161046,
@@ -1088,7 +2265,17 @@
     "author": "Jean-Jacques-François Le Barbier",
     "imageUrl": "/paintings/161046.webp",
     "popularity": 4.48863636973214,
-    "source": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Le_Barbier_-_Déclaration_des_droits_de_l'homme_et_du_citoyen_-_P708_-_Musée_Carnavalet.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Le_Barbier_-_Déclaration_des_droits_de_l'homme_et_du_citoyen_-_P708_-_Musée_Carnavalet.jpg",
+    "wikidata": "Q104377258",
+    "year": 1789,
+    "museum": {
+      "fr": "musée Carnavalet",
+      "en": "Musée Carnavalet"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 229041,
@@ -1096,7 +2283,17 @@
     "author": "Édouard Manet",
     "imageUrl": "/paintings/229041.webp",
     "popularity": 4.48863636973214,
-    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Berthe_Morisot_With_a_Bouquet_of_Violets_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Berthe_Morisot_With_a_Bouquet_of_Violets_-_Google_Art_Project.jpg",
+    "wikidata": "Q2899286",
+    "year": 1872,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Berthe_Morisot_au_bouquet_de_violettes",
+      "en": "https://en.wikipedia.org/wiki/Berthe_Morisot_with_a_Bouquet_of_Violets"
+    }
   },
   {
     "id": 211418,
@@ -1104,7 +2301,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211418.webp",
     "popularity": 4.47733681447821,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Dr_Paul_Gachet_-_Google_Art_Project.jpg",
+    "wikidata": "Q843044",
+    "year": 1890,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 70723,
@@ -1112,7 +2319,17 @@
     "author": "Fra Angelico",
     "imageUrl": "/paintings/70723.webp",
     "popularity": 4.47733681447821,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Couronnement_de_la_Vierge_-_Fra_Angelico_-_Musée_du_Louvre_Peintures_INV_314_;_MR_220.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Couronnement_de_la_Vierge_-_Fra_Angelico_-_Musée_du_Louvre_Peintures_INV_314_;_MR_220.jpg",
+    "wikidata": "Q1215717",
+    "year": null,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Couronnement_de_la_Vierge_(Fra_Angelico%2C_Paris)",
+      "en": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Fra_Angelico%2C_Louvre)"
+    }
   },
   {
     "id": 74606,
@@ -1120,7 +2337,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/74606.webp",
     "popularity": 4.46590811865458,
-    "source": "https://commons.wikimedia.org/wiki/File:Monet_Luncheon.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Monet_Luncheon.jpg",
+    "wikidata": "Q18922918",
+    "year": 1873,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_(Monet)",
+      "en": null
+    }
   },
   {
     "id": 67844,
@@ -1128,7 +2355,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/67844.webp",
     "popularity": 4.46590811865458,
-    "source": "https://commons.wikimedia.org/wiki/File:Femme_à_l'ombrelle_tournée_vers_la_gauche_-_Claude_Monnet_-_Musée_d'Orsay_RF_2621.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Femme_à_l'ombrelle_tournée_vers_la_gauche_-_Claude_Monnet_-_Musée_d'Orsay_RF_2621.jpg",
+    "wikidata": "Q1451508",
+    "year": 1886,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Femme_%C3%A0_l'ombrelle_tourn%C3%A9e_vers_la_gauche",
+      "en": null
+    }
   },
   {
     "id": 199635,
@@ -1136,7 +2373,17 @@
     "author": "Eugène Delacroix",
     "imageUrl": "/paintings/199635.webp",
     "popularity": 4.46590811865458,
-    "source": "https://commons.wikimedia.org/wiki/File:Autoportrait_dit_en_Ravenswood_ou_en_Hamlet.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Autoportrait_dit_en_Ravenswood_ou_en_Hamlet.jpg",
+    "wikidata": "Q19336532",
+    "year": 1821,
+    "museum": {
+      "fr": "musée national Eugène-Delacroix",
+      "en": "Eugène-Delacroix National Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 205508,
@@ -1144,7 +2391,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/205508.webp",
     "popularity": 4.44265125649032,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Hôtel_des_roches_noires._Trouville_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Hôtel_des_roches_noires._Trouville_-_Google_Art_Project.jpg",
+    "wikidata": "Q3146246",
+    "year": 1870,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Roches_Noires_(Monet)",
+      "en": null
+    }
   },
   {
     "id": 69113,
@@ -1152,7 +2409,17 @@
     "author": "Jean-Auguste-Dominique Ingres",
     "imageUrl": "/paintings/69113.webp",
     "popularity": 4.44265125649032,
-    "source": "https://commons.wikimedia.org/wiki/File:Homère_déifié,_dit_aussi_L'apothéose_d'Homère_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_Louvre_Peintures_INV_5417_;_C_196.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Homère_déifié,_dit_aussi_L'apothéose_d'Homère_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_Louvre_Peintures_INV_5417_;_C_196.jpg",
+    "wikidata": "Q3202169",
+    "year": 1827,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Apoth%C3%A9ose_d'Hom%C3%A8re",
+      "en": "https://en.wikipedia.org/wiki/The_Apotheosis_of_Homer_(Ingres)"
+    }
   },
   {
     "id": 68661,
@@ -1160,7 +2427,17 @@
     "author": "Ernest Meissonier",
     "imageUrl": "/paintings/68661.webp",
     "popularity": 4.43081679884331,
-    "source": "https://commons.wikimedia.org/wiki/File:Jean-Louis-Ernest_Meissonier-Campagne_de_France.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-Louis-Ernest_Meissonier-Campagne_de_France.jpg",
+    "wikidata": "Q14900433",
+    "year": null,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Campagne_de_France%2C_1814",
+      "en": "https://en.wikipedia.org/wiki/French_Campaign%2C_1814_(Meissonier)"
+    }
   },
   {
     "id": 69356,
@@ -1168,7 +2445,17 @@
     "author": "François Boucher",
     "imageUrl": "/paintings/69356.webp",
     "popularity": 4.4188406077966,
-    "source": "https://commons.wikimedia.org/wiki/File:François_Boucher_002.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:François_Boucher_002.jpg",
+    "wikidata": "Q11092366",
+    "year": 173,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_(Boucher)",
+      "en": null
+    }
   },
   {
     "id": 72047,
@@ -1176,7 +2463,17 @@
     "author": "Maurice Denis",
     "imageUrl": "/paintings/72047.webp",
     "popularity": 4.4188406077966,
-    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Denis_Homage_to_Cezanne_1900.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Denis_Homage_to_Cezanne_1900.jpg",
+    "wikidata": "Q3139726",
+    "year": 1900,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Hommage_%C3%A0_C%C3%A9zanne",
+      "en": "https://en.wikipedia.org/wiki/Homage_to_C%C3%A9zanne"
+    }
   },
   {
     "id": 65258,
@@ -1184,7 +2481,17 @@
     "author": "Paul Gauguin",
     "imageUrl": "/paintings/65258.webp",
     "popularity": 4.40671924726425,
-    "source": "https://commons.wikimedia.org/wiki/File:Gauguin_-_Self-Portrait_with_the_Yellow_Christ_(1890-91).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gauguin_-_Self-Portrait_with_the_Yellow_Christ_(1890-91).jpg",
+    "wikidata": "Q9162690",
+    "year": 1890,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Autoportrait_au_Christ_jaune",
+      "en": "https://en.wikipedia.org/wiki/Self-Portrait_with_the_Yellow_Christ"
+    }
   },
   {
     "id": 206140,
@@ -1192,7 +2499,17 @@
     "author": "Berthe Morisot",
     "imageUrl": "/paintings/206140.webp",
     "popularity": 4.40671924726425,
-    "source": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Le_berceau.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Le_berceau.jpg",
+    "wikidata": "Q5966403",
+    "year": 1872,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Berceau",
+      "en": "https://en.wikipedia.org/wiki/The_Cradle_(Morisot)"
+    }
   },
   {
     "id": 197991,
@@ -1200,7 +2517,17 @@
     "author": "Philippe de Champaigne",
     "imageUrl": "/paintings/197991.webp",
     "popularity": 4.39444915467244,
-    "source": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_Portrait_de_Cardinal_Richelieu_(Louvre).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_Portrait_de_Cardinal_Richelieu_(Louvre).jpg",
+    "wikidata": "Q15707397",
+    "year": 1635,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_du_cardinal_de_Richelieu_(mus%C3%A9e_du_Louvre)",
+      "en": "https://en.wikipedia.org/wiki/Portrait_of_Cardinal_Richelieu_(Champaigne%2C_Paris)"
+    }
   },
   {
     "id": 209605,
@@ -1208,7 +2535,17 @@
     "author": "Auguste Renoir",
     "imageUrl": "/paintings/209605.webp",
     "popularity": 4.39444915467244,
-    "source": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg",
+    "wikidata": "Q3808227",
+    "year": 1892,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Jeunes_Filles_au_piano",
+      "en": "https://en.wikipedia.org/wiki/Girls_at_the_Piano"
+    }
   },
   {
     "id": 206446,
@@ -1216,7 +2553,17 @@
     "author": "Michel-Barthélemy Ollivier",
     "imageUrl": "/paintings/206446.webp",
     "popularity": 4.36944785246702,
-    "source": "https://commons.wikimedia.org/wiki/File:Michel-Barthélémy_Ollivier_-_Afternoon_Tea_at_the_Temple_-_WGA16645.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Michel-Barthélémy_Ollivier_-_Afternoon_Tea_at_the_Temple_-_WGA16645.jpg",
+    "wikidata": "Q29842394",
+    "year": 1766,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Th%C3%A9_%C3%A0_l'anglaise_servi_dans_le_salon_des_Quatre-Glaces",
+      "en": null
+    }
   },
   {
     "id": 76949,
@@ -1224,7 +2571,17 @@
     "author": "Claude Lefebvre",
     "imageUrl": "/paintings/76949.webp",
     "popularity": 4.36944785246702,
-    "source": "https://commons.wikimedia.org/wiki/File:Colbert-5.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Colbert-5.jpg",
+    "wikidata": "Q65097276",
+    "year": 1666,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 204660,
@@ -1232,7 +2589,17 @@
     "author": "Édouard Manet",
     "imageUrl": "/paintings/204660.webp",
     "popularity": 4.36944785246702,
-    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg",
+    "wikidata": "Q775407",
+    "year": 1868,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Balcon_(Manet)",
+      "en": "https://en.wikipedia.org/wiki/The_Balcony_(Manet)"
+    }
   },
   {
     "id": 68687,
@@ -1240,7 +2607,17 @@
     "author": "Gustave Moreau",
     "imageUrl": "/paintings/68687.webp",
     "popularity": 4.35670882668959,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_Orpheus_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_Orpheus_-_Google_Art_Project.jpg",
+    "wikidata": "Q3356655",
+    "year": 1865,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Orph%C3%A9e_(Moreau)",
+      "en": null
+    }
   },
   {
     "id": 201752,
@@ -1248,7 +2625,17 @@
     "author": "Jean-Honoré Fragonard",
     "imageUrl": "/paintings/201752.webp",
     "popularity": 4.33073334028633,
-    "source": "https://commons.wikimedia.org/wiki/File:Portrait_d'homme,_anciennement_portrait_de_Denis_Diderot_par_Fragonard.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_d'homme,_anciennement_portrait_de_Denis_Diderot_par_Fragonard.jpg",
+    "wikidata": "Q19966446",
+    "year": 1769,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 211407,
@@ -1256,7 +2643,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211407.webp",
     "popularity": 4.33073334028633,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "wikidata": "Q3630735",
+    "year": 1889,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_l'artiste_(Van_Gogh)",
+      "en": "https://en.wikipedia.org/wiki/Self-portrait_(van_Gogh%2C_Paris)"
+    }
   },
   {
     "id": 72770,
@@ -1264,7 +2661,17 @@
     "author": "Charles-Gustave Housez",
     "imageUrl": "/paintings/72770.webp",
     "popularity": 4.31748811353631,
-    "source": "https://commons.wikimedia.org/wiki/File:Assassinat_d’Henri_IV_et_l’arrestation_de_Ravaillac_par_Charles-Gustave_Housez.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Assassinat_d’Henri_IV_et_l’arrestation_de_Ravaillac_par_Charles-Gustave_Housez.jpg",
+    "wikidata": "Q17494336",
+    "year": 1860,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 197807,
@@ -1272,7 +2679,17 @@
     "author": "Paul Cézanne",
     "imageUrl": "/paintings/197807.webp",
     "popularity": 4.31748811353631,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Golfe_de_Marseille_vu_de_l'Estaque,_par_Paul_Cézanne,_FWN_119.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Golfe_de_Marseille_vu_de_l'Estaque,_par_Paul_Cézanne,_FWN_119.jpg",
+    "wikidata": "Q3818018",
+    "year": 1878,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 65888,
@@ -1280,7 +2697,17 @@
     "author": "William Bouguereau",
     "imageUrl": "/paintings/65888.webp",
     "popularity": 4.31748811353631,
-    "source": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_The_Birth_of_Venus_(1879).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_The_Birth_of_Venus_(1879).jpg",
+    "wikidata": "Q1283024",
+    "year": 1879,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Naissance_de_V%C3%A9nus_(Bouguereau)",
+      "en": "https://en.wikipedia.org/wiki/The_Birth_of_Venus_(Bouguereau)"
+    }
   },
   {
     "id": 209486,
@@ -1288,7 +2715,17 @@
     "author": "Rembrandt",
     "imageUrl": "/paintings/209486.webp",
     "popularity": 4.29045944114839,
-    "source": "https://commons.wikimedia.org/wiki/File:Self_portrait_at_the_easel,_Rembrandt_van_Rijn,_1660,_Louvre,_Paris.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Self_portrait_at_the_easel,_Rembrandt_van_Rijn,_1660,_Louvre,_Paris.jpg",
+    "wikidata": "Q5712851",
+    "year": 1660,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Autoportrait_au_chevalet_et_%C3%A0_l'appuie-main_de_peintre",
+      "en": null
+    }
   },
   {
     "id": 209195,
@@ -1296,7 +2733,17 @@
     "author": "Enguerrand Quarton",
     "imageUrl": "/paintings/209195.webp",
     "popularity": 4.27666611901606,
-    "source": "https://commons.wikimedia.org/wiki/File:Enguerrand_Quarton,_La_Pietà_de_Villeneuve-lès-Avignon_(c._1455).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Enguerrand_Quarton,_La_Pietà_de_Villeneuve-lès-Avignon_(c._1455).jpg",
+    "wikidata": "Q521671",
+    "year": 1455,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Piet%C3%A0_de_Villeneuve-l%C3%A8s-Avignon",
+      "en": "https://en.wikipedia.org/wiki/Piet%C3%A0_of_Villeneuve-l%C3%A8s-Avignon"
+    }
   },
   {
     "id": 198525,
@@ -1304,7 +2751,17 @@
     "author": "Thomas Couture",
     "imageUrl": "/paintings/198525.webp",
     "popularity": 4.27666611901606,
-    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Couture_-_Les_Romains_de_la_décadence_-_Musée_d'Orsay.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Couture_-_Les_Romains_de_la_décadence_-_Musée_d'Orsay.jpg",
+    "wikidata": "Q636001",
+    "year": 1847,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Romains_de_la_d%C3%A9cadence",
+      "en": "https://en.wikipedia.org/wiki/The_Romans_in_their_Decadence"
+    }
   },
   {
     "id": 209526,
@@ -1312,7 +2769,17 @@
     "author": "Auguste Renoir",
     "imageUrl": "/paintings/209526.webp",
     "popularity": 4.27666611901606,
-    "source": "https://commons.wikimedia.org/wiki/File:Danse_à_la_ville_(Pierre-Auguste_Renoir)-WUS07474_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Danse_à_la_ville_(Pierre-Auguste_Renoir)-WUS07474_(cropped).jpg",
+    "wikidata": "Q3633456",
+    "year": 1883,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Danse_%C3%A0_la_ville",
+      "en": "https://en.wikipedia.org/wiki/Dance_in_the_City"
+    }
   },
   {
     "id": 87814,
@@ -1320,7 +2787,17 @@
     "author": "Jacques-Émile Blanche",
     "imageUrl": "/paintings/87814.webp",
     "popularity": 4.26267987704132,
-    "source": "https://commons.wikimedia.org/wiki/File:J_E_Blanche_Marcel_Proust_01-01-2013.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:J_E_Blanche_Marcel_Proust_01-01-2013.jpg",
+    "wikidata": "Q17495292",
+    "year": 1892,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_Marcel_Proust",
+      "en": null
+    }
   },
   {
     "id": 203478,
@@ -1328,7 +2805,17 @@
     "author": "Jean-Auguste-Dominique Ingres",
     "imageUrl": "/paintings/203478.webp",
     "popularity": 4.26267987704132,
-    "source": "https://commons.wikimedia.org/wiki/File:Musée_Ingres-Bourdelle_-_Roger_délivrant_Angélique,_1841,_Ingres,_Joconde06070001441.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Musée_Ingres-Bourdelle_-_Roger_délivrant_Angélique,_1841,_Ingres,_Joconde06070001441.jpg",
+    "wikidata": "Q61028242",
+    "year": 1841,
+    "museum": {
+      "fr": "musée Ingres-Bourdelle",
+      "en": "Museum Ingres Bourdelle"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 201616,
@@ -1336,7 +2823,17 @@
     "author": "Jean Fouquet",
     "imageUrl": "/paintings/201616.webp",
     "popularity": 4.26267987704132,
-    "source": "https://commons.wikimedia.org/wiki/File:KarlVII.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:KarlVII.jpg",
+    "wikidata": "Q3399420",
+    "year": 1444,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_Charles_VII",
+      "en": null
+    }
   },
   {
     "id": 69100,
@@ -1344,7 +2841,17 @@
     "author": "Anne-Louis Girodet de Roussy-Trioson",
     "imageUrl": "/paintings/69100.webp",
     "popularity": 4.24849524204936,
-    "source": "https://commons.wikimedia.org/wiki/File:Atala_au_tombeau_-_Anne-Louis_Girodet_-_Musée_du_Louvre_Peintures_INV_4958,_louvre_1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Atala_au_tombeau_-_Anne-Louis_Girodet_-_Musée_du_Louvre_Peintures_INV_4958,_louvre_1.jpg",
+    "wikidata": "Q9401827",
+    "year": 1808,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Atala_au_tombeau",
+      "en": "https://en.wikipedia.org/wiki/The_Burial_of_Atala"
+    }
   },
   {
     "id": 66035,
@@ -1352,7 +2859,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/66035.webp",
     "popularity": 4.24849524204936,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_024.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_024.jpg",
+    "wikidata": "Q2734892",
+    "year": 1866,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Femmes_au_jardin_(Monet)",
+      "en": "https://en.wikipedia.org/wiki/Women_in_the_Garden"
+    }
   },
   {
     "id": 198045,
@@ -1360,7 +2877,17 @@
     "author": "Jean-Baptiste Charpentier, le Vieux",
     "imageUrl": "/paintings/198045.webp",
     "popularity": 4.24849524204936,
-    "source": "https://commons.wikimedia.org/wiki/File:The_Duke_of_Penthièvre_with_his_son_Lamballe_(detail)_by_Jean-Baptiste_Charpentier_le_Vieux.png"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Duke_of_Penthièvre_with_his_son_Lamballe_(detail)_by_Jean-Baptiste_Charpentier_le_Vieux.png",
+    "wikidata": "Q61070284",
+    "year": 1768,
+    "museum": {
+      "fr": "château de Versailles",
+      "en": "Palace of Versailles"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 242928,
@@ -1368,7 +2895,17 @@
     "author": "Titien",
     "imageUrl": "/paintings/242928.webp",
     "popularity": 4.24849524204936,
-    "source": "https://commons.wikimedia.org/wiki/File:Tizian_079.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Tizian_079.jpg",
+    "wikidata": "Q1848811",
+    "year": 1520,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Homme_au_gant",
+      "en": "https://en.wikipedia.org/wiki/Man_with_a_Glove"
+    }
   },
   {
     "id": 66713,
@@ -1376,7 +2913,17 @@
     "author": "François-Louis Dejuinne",
     "imageUrl": "/paintings/66713.webp",
     "popularity": 4.24849524204936,
-    "source": "https://commons.wikimedia.org/wiki/File:François-Louis_Dejuinne_(1786-1844)_-_Clovis_roi_des_Francs_(465-511).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:François-Louis_Dejuinne_(1786-1844)_-_Clovis_roi_des_Francs_(465-511).jpg",
+    "wikidata": "Q65097259",
+    "year": 1837,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 113676,
@@ -1384,7 +2931,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/113676.webp",
     "popularity": 4.24849524204936,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_014.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_014.jpg",
+    "wikidata": "Q2561558",
+    "year": 1854,
+    "museum": {
+      "fr": "musée d'Arts de Nantes",
+      "en": "Nantes Museum of Arts"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Cribleuses_de_bl%C3%A9",
+      "en": "https://en.wikipedia.org/wiki/The_Wheat_Sifters"
+    }
   },
   {
     "id": 72355,
@@ -1392,7 +2949,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/72355.webp",
     "popularity": 4.23410650459726,
-    "source": "https://commons.wikimedia.org/wiki/File:Origin-of-the-World.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Origin-of-the-World.jpg",
+    "wikidata": "Q334138",
+    "year": 1866,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Origine_du_monde",
+      "en": "https://en.wikipedia.org/wiki/L'Origine_du_monde"
+    }
   },
   {
     "id": 204775,
@@ -1400,7 +2967,17 @@
     "author": "Édouard Manet",
     "imageUrl": "/paintings/204775.webp",
     "popularity": 4.23410650459726,
-    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Stéphane_Mallarmé_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Stéphane_Mallarmé_-_Google_Art_Project.jpg",
+    "wikidata": "Q1551926",
+    "year": 1876,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_St%C3%A9phane_Mallarm%C3%A9_(Manet)",
+      "en": "https://en.wikipedia.org/wiki/Portrait_of_St%C3%A9phane_Mallarm%C3%A9"
+    }
   },
   {
     "id": 204876,
@@ -1408,7 +2985,17 @@
     "author": "Andrea Mantegna",
     "imageUrl": "/paintings/204876.webp",
     "popularity": 4.23410650459726,
-    "source": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_088.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_088.jpg",
+    "wikidata": "Q18565594",
+    "year": null,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 205209,
@@ -1416,7 +3003,17 @@
     "author": "Charles Meynier",
     "imageUrl": "/paintings/205209.webp",
     "popularity": 4.23410650459726,
-    "source": "https://commons.wikimedia.org/wiki/File:Charles_Meynier_-_Entrée_de_Napoléon_à_Berlin._27_octobre_1806.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Meynier_-_Entrée_de_Napoléon_à_Berlin._27_octobre_1806.jpg",
+    "wikidata": "Q65097256",
+    "year": 1810,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Entr%C3%A9e_de_Napol%C3%A9on_%C3%A0_Berlin%2C_27_octobre_1806",
+      "en": "https://en.wikipedia.org/wiki/Entry_of_Napoleon_into_Berlin"
+    }
   },
   {
     "id": 160583,
@@ -1424,7 +3021,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/160583.webp",
     "popularity": 4.21950770517611,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Young_Ladies_by_the_River_Seine_-_WGA05467.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Young_Ladies_by_the_River_Seine_-_WGA05467.jpg",
+    "wikidata": "Q1293985",
+    "year": 1857,
+    "museum": {
+      "fr": "musée des Beaux-Arts de la ville de Paris",
+      "en": "Musée des Beaux-Arts de la ville de Paris"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Demoiselles_des_bords_de_la_Seine_(%C3%A9t%C3%A9)",
+      "en": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)"
+    }
   },
   {
     "id": 204912,
@@ -1432,7 +3039,17 @@
     "author": "Carlo Maratta",
     "imageUrl": "/paintings/204912.webp",
     "popularity": 4.21950770517611,
-    "source": "https://commons.wikimedia.org/wiki/File:Andre-Le-Nostre1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Andre-Le-Nostre1.jpg",
+    "wikidata": "Q65097333",
+    "year": null,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 205098,
@@ -1440,7 +3057,14 @@
     "author": "Jean-Baptiste Mauzaisse",
     "imageUrl": "/paintings/205098.webp",
     "popularity": 4.21950770517611,
-    "source": "https://commons.wikimedia.org/wiki/File:Valmy_battle.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Valmy_battle.jpg",
+    "wikidata": null,
+    "year": null,
+    "museum": null,
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 210545,
@@ -1448,7 +3072,17 @@
     "author": "Alfred Sisley",
     "imageUrl": "/paintings/210545.webp",
     "popularity": 4.21950770517611,
-    "source": "https://commons.wikimedia.org/wiki/File:Alfred_Sisley_052.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Alfred_Sisley_052.jpg",
+    "wikidata": "Q3875097",
+    "year": 1875,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Neige_%C3%A0_Louveciennes",
+      "en": null
+    }
   },
   {
     "id": 243264,
@@ -1456,7 +3090,17 @@
     "author": "Jean-Baptiste Mauzaisse",
     "imageUrl": "/paintings/243264.webp",
     "popularity": 4.20469261939097,
-    "source": "https://commons.wikimedia.org/wiki/File:Napoleon_mauzaisse-1833.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Napoleon_mauzaisse-1833.jpg",
+    "wikidata": "Q108927331",
+    "year": 1832,
+    "museum": {
+      "fr": "musée national de Malmaison et Bois-Préau",
+      "en": "Musée national de Malmaison et Bois-Préau"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 87403,
@@ -1464,7 +3108,17 @@
     "author": "Frédéric Bazille",
     "imageUrl": "/paintings/87403.webp",
     "popularity": 4.20469261939097,
-    "source": "https://commons.wikimedia.org/wiki/File:Réunion_de_famille_-_Frédéric_Bazille_-_musée_d'Orsay_RF_2749.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Réunion_de_famille_-_Frédéric_Bazille_-_musée_d'Orsay_RF_2749.jpg",
+    "wikidata": "Q325981",
+    "year": 1867,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/R%C3%A9union_de_famille_(Bazille)",
+      "en": "https://en.wikipedia.org/wiki/The_Family_Reunion_(painting)"
+    }
   },
   {
     "id": 204076,
@@ -1472,7 +3126,17 @@
     "author": "Charles Le Brun",
     "imageUrl": "/paintings/204076.webp",
     "popularity": 4.20469261939097,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_chancelier_Séguier_-_Charles_Le_Brun_-_Musée_du_Louvre_Peintures_RF_1942_3.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_chancelier_Séguier_-_Charles_Le_Brun_-_Musée_du_Louvre_Peintures_RF_1942_3.jpg",
+    "wikidata": "Q3220986",
+    "year": 1660,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Chancelier_S%C3%A9guier",
+      "en": null
+    }
   },
   {
     "id": 205607,
@@ -1480,7 +3144,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/205607.webp",
     "popularity": 4.18965474202643,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Blue_Water_Lilies_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Blue_Water_Lilies_-_Google_Art_Project.jpg",
+    "wikidata": "Q17494554",
+    "year": 1916,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 203053,
@@ -1488,7 +3162,17 @@
     "author": "François-Joseph Heim",
     "imageUrl": "/paintings/203053.webp",
     "popularity": 4.18965474202643,
-    "source": "https://commons.wikimedia.org/wiki/File:Charles_X_distribuant_des_récompenses_aux_artistes_exposants_du_salon_de_1824_au_Louvre,_le_15_Janvier_1825_(by_François_Joseph_Heim).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_X_distribuant_des_récompenses_aux_artistes_exposants_du_salon_de_1824_au_Louvre,_le_15_Janvier_1825_(by_François_Joseph_Heim).jpg",
+    "wikidata": "Q19961568",
+    "year": 1827,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": "https://en.wikipedia.org/wiki/Charles_X_Distributing_Awards_to_Artists"
+    }
   },
   {
     "id": 205179,
@@ -1496,7 +3180,17 @@
     "author": "Ernest Meissonier",
     "imageUrl": "/paintings/205179.webp",
     "popularity": 4.17438726989564,
-    "source": "https://commons.wikimedia.org/wiki/File:Meissonier_Barricade.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Meissonier_Barricade.jpg",
+    "wikidata": "Q19016922",
+    "year": 1850,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 77969,
@@ -1504,7 +3198,17 @@
     "author": "François Boucher",
     "imageUrl": "/paintings/77969.webp",
     "popularity": 4.17438726989564,
-    "source": "https://commons.wikimedia.org/wiki/File:L'Odalisque_-_François_Boucher_-_Musée_du_Louvre_Peintures_RF_2140_-_version_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:L'Odalisque_-_François_Boucher_-_Musée_du_Louvre_Peintures_RF_2140_-_version_2.jpg",
+    "wikidata": "Q18783512",
+    "year": null,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Odalisque",
+      "en": "https://en.wikipedia.org/wiki/The_Brunette_Odalisque"
+    }
   },
   {
     "id": 211398,
@@ -1512,7 +3216,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/211398.webp",
     "popularity": 4.17438726989564,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Eugène_Boch_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Eugène_Boch_-_Google_Art_Project.jpg",
+    "wikidata": "Q3399385",
+    "year": 1888,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_d'Eug%C3%A8ne_Boch",
+      "en": null
+    }
   },
   {
     "id": 198798,
@@ -1520,7 +3234,17 @@
     "author": "Auguste Couder",
     "imageUrl": "/paintings/198798.webp",
     "popularity": 4.15888308335967,
-    "source": "https://commons.wikimedia.org/wiki/File:Couder_Stati_generali.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Couder_Stati_generali.jpg",
+    "wikidata": "Q59248212",
+    "year": 1839,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 206301,
@@ -1528,7 +3252,17 @@
     "author": "Jean Nocret",
     "imageUrl": "/paintings/206301.webp",
     "popularity": 4.15888308335967,
-    "source": "https://commons.wikimedia.org/wiki/File:Jean_Nocret_-_Louis_XIV_et_la_famille_royale_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jean_Nocret_-_Louis_XIV_et_la_famille_royale_-_Google_Art_Project.jpg",
+    "wikidata": "Q18683325",
+    "year": 1670,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 74915,
@@ -1536,7 +3270,17 @@
     "author": "Jean-Auguste-Dominique Ingres",
     "imageUrl": "/paintings/74915.webp",
     "popularity": 4.15888308335967,
-    "source": "https://commons.wikimedia.org/wiki/File:Ingres_coronation_charles_vii.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ingres_coronation_charles_vii.jpg",
+    "wikidata": "Q6456889",
+    "year": 1854,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc_au_sacre_du_roi_Charles_VII",
+      "en": "https://en.wikipedia.org/wiki/Joan_of_Arc_at_the_Coronation_of_Charles_VII"
+    }
   },
   {
     "id": 67840,
@@ -1544,7 +3288,17 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/67840.webp",
     "popularity": 4.14313472639153,
-    "source": "https://commons.wikimedia.org/wiki/File:Femme_à_l'ombrelle_tournée_vers_la_droite_-_Claude_Monnet_-_Musée_d'Orsay_RF_2620.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Femme_à_l'ombrelle_tournée_vers_la_droite_-_Claude_Monnet_-_Musée_d'Orsay_RF_2620.jpg",
+    "wikidata": "Q2385427",
+    "year": 1886,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Femme_%C3%A0_l'ombrelle_tourn%C3%A9e_vers_la_droite",
+      "en": null
+    }
   },
   {
     "id": 69093,
@@ -1552,7 +3306,17 @@
     "author": "Anne-Louis Girodet de Roussy-Trioson",
     "imageUrl": "/paintings/69093.webp",
     "popularity": 4.14313472639153,
-    "source": "https://commons.wikimedia.org/wiki/File:Endymion._Effet_de_lune,_dit_aussi_Le_Sommeil_d'Endymion_-_Anne-Louis_Girodet_INV_4935_;_L_3587.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Endymion._Effet_de_lune,_dit_aussi_Le_Sommeil_d'Endymion_-_Anne-Louis_Girodet_INV_4935_;_L_3587.jpg",
+    "wikidata": "Q19753132",
+    "year": 1791,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Sommeil_d'Endymion",
+      "en": null
+    }
   },
   {
     "id": 202893,
@@ -1560,7 +3324,17 @@
     "author": "Antoine-Jean Gros",
     "imageUrl": "/paintings/202893.webp",
     "popularity": 4.14313472639153,
-    "source": "https://commons.wikimedia.org/wiki/File:Baron_Antoine-Jean_Gros-Battle_Pyramids_1810.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Baron_Antoine-Jean_Gros-Battle_Pyramids_1810.jpg",
+    "wikidata": "Q130633519",
+    "year": 1810,
+    "museum": {
+      "fr": "château de Versailles",
+      "en": "Palace of Versailles"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bonaparte_haranguant_l'arm%C3%A9e_avant_la_bataille_des_Pyramides",
+      "en": "https://en.wikipedia.org/wiki/The_Battle_of_the_Pyramids_(painting)"
+    }
   },
   {
     "id": 77178,
@@ -1568,7 +3342,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/77178.webp",
     "popularity": 4.12713438504509,
-    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Imperial_Fritillaries_in_a_Copper_Vase_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Imperial_Fritillaries_in_a_Copper_Vase_-_Google_Art_Project.jpg",
+    "wikidata": "Q3753366",
+    "year": 1887,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Fritillaires%2C_couronne_imp%C3%A9riale_dans_un_vase_de_cuivre",
+      "en": "https://en.wikipedia.org/wiki/Imperial_Fritillaries_in_a_Copper_Vase"
+    }
   },
   {
     "id": 77449,
@@ -1576,7 +3360,17 @@
     "author": "Raphaël",
     "imageUrl": "/paintings/77449.webp",
     "popularity": 4.12713438504509,
-    "source": "https://commons.wikimedia.org/wiki/File:Baldassare_Castiglione,_by_Raffaello_Sanzio,_from_C2RMF_retouched.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Baldassare_Castiglione,_by_Raffaello_Sanzio,_from_C2RMF_retouched.jpg",
+    "wikidata": "Q546977",
+    "year": 1515,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_Baldassare_Castiglione",
+      "en": "https://en.wikipedia.org/wiki/Portrait_of_Baldassare_Castiglione"
+    }
   },
   {
     "id": 210053,
@@ -1584,7 +3378,17 @@
     "author": "Pierre Paul Rubens",
     "imageUrl": "/paintings/210053.webp",
     "popularity": 4.12713438504509,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Débarquement_de_la_reine_à_Marseille,_le_3_novembre_1600_-_Pierre_Paul_Rubens_-_Musée_du_Louvre_Peintures_INV_1774_;_MR_965.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Débarquement_de_la_reine_à_Marseille,_le_3_novembre_1600_-_Pierre_Paul_Rubens_-_Musée_du_Louvre_Peintures_INV_1774_;_MR_965.jpg",
+    "wikidata": "Q2843410",
+    "year": 1622,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9barquement_de_la_reine_%C3%A0_Marseille%2C_le_3_novembre_1600",
+      "en": "https://en.wikipedia.org/wiki/The_Arrival_of_Marie_de_Medici_at_Marseille"
+    }
   },
   {
     "id": 87061,
@@ -1592,7 +3396,17 @@
     "author": "Louis-Félix Amiel",
     "imageUrl": "/paintings/87061.webp",
     "popularity": 4.12713438504509,
-    "source": "https://commons.wikimedia.org/wiki/File:Louis-Félix_Amiel-Philippe_II_dit_Philippe-Auguste_Roi_de_France_(1165-1223).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Louis-Félix_Amiel-Philippe_II_dit_Philippe-Auguste_Roi_de_France_(1165-1223).jpg",
+    "wikidata": "Q65097489",
+    "year": 1837,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 204652,
@@ -1600,7 +3414,17 @@
     "author": "Louis Le Nain",
     "imageUrl": "/paintings/204652.webp",
     "popularity": 4.12713438504509,
-    "source": "https://commons.wikimedia.org/wiki/File:Le_Nain_-_Repas_de_paysans_(1642).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Nain_-_Repas_de_paysans_(1642).jpg",
+    "wikidata": "Q29847347",
+    "year": 1642,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 75100,
@@ -1608,7 +3432,17 @@
     "author": "Théodore Géricault",
     "imageUrl": "/paintings/75100.webp",
     "popularity": 4.11087386417331,
-    "source": "https://commons.wikimedia.org/wiki/File:An_Officer_of_the_Imperial_Horse_Guards_Charging_-_Géricault_(Louvre_INV_4885).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:An_Officer_of_the_Imperial_Horse_Guards_Charging_-_Géricault_(Louvre_INV_4885).jpg",
+    "wikidata": "Q3349704",
+    "year": 1812,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Officier_de_chasseurs_%C3%A0_cheval_de_la_garde_imp%C3%A9riale_chargeant",
+      "en": "https://en.wikipedia.org/wiki/The_Charging_Chasseur"
+    }
   },
   {
     "id": 196724,
@@ -1616,7 +3450,17 @@
     "author": "François Boucher",
     "imageUrl": "/paintings/196724.webp",
     "popularity": 4.11087386417331,
-    "source": "https://commons.wikimedia.org/wiki/File:Diane_sortant_du_bain_-_François_Boucher_-_Musée_du_Louvre_Peintures_INV_2712.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Diane_sortant_du_bain_-_François_Boucher_-_Musée_du_Louvre_Peintures_INV_2712.jpg",
+    "wikidata": "Q3556817",
+    "year": 1742,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Diane_sortant_du_bain",
+      "en": "https://en.wikipedia.org/wiki/Diana_Bathing_(Boucher)"
+    }
   },
   {
     "id": 199073,
@@ -1624,7 +3468,17 @@
     "author": "Jean-Baptiste Debret",
     "imageUrl": "/paintings/199073.webp",
     "popularity": 4.11087386417331,
-    "source": "https://commons.wikimedia.org/wiki/File:Debret_-_Premiere_distribution_des_decorations_de_la_Legion_d'honneur.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Debret_-_Premiere_distribution_des_decorations_de_la_Legion_d'honneur.jpg",
+    "wikidata": "Q90330594",
+    "year": 1812,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 223959,
@@ -1632,7 +3486,17 @@
     "author": "Jean-Auguste-Dominique Ingres",
     "imageUrl": "/paintings/223959.webp",
     "popularity": 4.11087386417331,
-    "source": "https://commons.wikimedia.org/wiki/File:(Nantes)_Portrait_de_Madame_de_Senonnes_par_Ingres_-_Musée_d'Arts_de_Nantes.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:(Nantes)_Portrait_de_Madame_de_Senonnes_par_Ingres_-_Musée_d'Arts_de_Nantes.jpg",
+    "wikidata": "Q3292681",
+    "year": 1814,
+    "museum": {
+      "fr": "musée d'Arts de Nantes",
+      "en": "Nantes Museum of Arts"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_madame_de_Senonnes",
+      "en": "https://en.wikipedia.org/wiki/Portrait_of_Madame_de_Senonnes"
+    }
   },
   {
     "id": 66922,
@@ -1640,7 +3504,17 @@
     "author": "Vincent van Gogh",
     "imageUrl": "/paintings/66922.webp",
     "popularity": 4.11087386417331,
-    "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Tanzsaal_in_Arles.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Tanzsaal_in_Arles.jpg",
+    "wikidata": "Q9332868",
+    "year": 1888,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Salle_de_danse_%C3%A0_Arles",
+      "en": null
+    }
   },
   {
     "id": 204222,
@@ -1648,7 +3522,17 @@
     "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204222.webp",
     "popularity": 4.11087386417331,
-    "source": "https://commons.wikimedia.org/wiki/File:Austerlitz-lejeune.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Austerlitz-lejeune.jpg",
+    "wikidata": "Q15730349",
+    "year": 1808,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 71966,
@@ -1656,7 +3540,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/71966.webp",
     "popularity": 4.0943445622221,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_031.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_031.jpg",
+    "wikidata": "Q12901580",
+    "year": 1848,
+    "museum": {
+      "fr": "palais des Beaux-Arts de Lille",
+      "en": "Palais des Beaux-Arts de Lille"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Apr%C3%A8s-d%C3%AEn%C3%A9e_%C3%A0_Ornans",
+      "en": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans"
+    }
   },
   {
     "id": 198727,
@@ -1664,7 +3558,17 @@
     "author": "Henri-Edmond Cross",
     "imageUrl": "/paintings/198727.webp",
     "popularity": 4.0943445622221,
-    "source": "https://commons.wikimedia.org/wiki/File:Les_Îles_d'Or,_par_Henri-Edmond_Cross.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Les_Îles_d'Or,_par_Henri-Edmond_Cross.jpg",
+    "wikidata": "Q17493728",
+    "year": 1891,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_%C3%8Eles_d'Or",
+      "en": null
+    }
   },
   {
     "id": 210543,
@@ -1672,7 +3576,17 @@
     "author": "Charles de Steuben",
     "imageUrl": "/paintings/210543.webp",
     "popularity": 4.0943445622221,
-    "source": "https://commons.wikimedia.org/wiki/File:Steuben_-_Bataille_de_Poitiers.png"
+    "source": "https://commons.wikimedia.org/wiki/File:Steuben_-_Bataille_de_Poitiers.png",
+    "wikidata": "Q2889628",
+    "year": 1837,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(Steuben)",
+      "en": null
+    }
   },
   {
     "id": 75702,
@@ -1680,7 +3594,17 @@
     "author": "Edgar Degas",
     "imageUrl": "/paintings/75702.webp",
     "popularity": 4.0943445622221,
-    "source": "https://commons.wikimedia.org/wiki/File:Edgar_Germain_Hilaire_Degas_040.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Edgar_Germain_Hilaire_Degas_040.jpg",
+    "wikidata": "Q3663927",
+    "year": 1866,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9fil%C3%A9",
+      "en": null
+    }
   },
   {
     "id": 197001,
@@ -1688,7 +3612,17 @@
     "author": "Thierry Bouts",
     "imageUrl": "/paintings/197001.webp",
     "popularity": 4.0943445622221,
-    "source": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts_-_Hell_-_WGA02967.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts_-_Hell_-_WGA02967.jpg",
+    "wikidata": "Q18399815",
+    "year": 1450,
+    "museum": {
+      "fr": "palais des Beaux-Arts de Lille",
+      "en": "Palais des Beaux-Arts de Lille"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Chute_des_damn%C3%A9s",
+      "en": "https://en.wikipedia.org/wiki/The_Fall_of_the_Damned_(Bouts)"
+    }
   },
   {
     "id": 204085,
@@ -1696,7 +3630,17 @@
     "author": "Charles Le Brun",
     "imageUrl": "/paintings/204085.webp",
     "popularity": 4.0943445622221,
-    "source": "https://commons.wikimedia.org/wiki/File:Charles_Le_Brun_-_Les_reines_de_Perse_aux_pieds_d'Alexandre_dit_aussi_la_tente_de_Darius_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Le_Brun_-_Les_reines_de_Perse_aux_pieds_d'Alexandre_dit_aussi_la_tente_de_Darius_-_Google_Art_Project.jpg",
+    "wikidata": "Q18683143",
+    "year": null,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Les_Reines_de_Perse_aux_pieds_d'Alexandre",
+      "en": null
+    }
   },
   {
     "id": 198513,
@@ -1704,7 +3648,14 @@
     "author": "Auguste Couder",
     "imageUrl": "/paintings/198513.webp",
     "popularity": 4.07753744390572,
-    "source": "https://commons.wikimedia.org/wiki/File:Couder_-_Installation_du_Conseil_d'Etat.png"
+    "source": "https://commons.wikimedia.org/wiki/File:Couder_-_Installation_du_Conseil_d'Etat.png",
+    "wikidata": null,
+    "year": null,
+    "museum": null,
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 68665,
@@ -1712,7 +3663,17 @@
     "author": "Félix Vallotton",
     "imageUrl": "/paintings/68665.webp",
     "popularity": 4.07753744390572,
-    "source": "https://commons.wikimedia.org/wiki/File:Félix_Vallotton_-_The_Ball_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Félix_Vallotton_-_The_Ball_-_Google_Art_Project.jpg",
+    "wikidata": "Q17492718",
+    "year": 1899,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Ballon_(Vallotton)",
+      "en": null
+    }
   },
   {
     "id": 202357,
@@ -1720,7 +3681,17 @@
     "author": "Jean-Léon Gérôme",
     "imageUrl": "/paintings/202357.webp",
     "popularity": 4.07753744390572,
-    "source": "https://commons.wikimedia.org/wiki/File:Reception_of_Siamese_Ambassadors_by_Napoleon_III_1861_Gerome.png"
+    "source": "https://commons.wikimedia.org/wiki/File:Reception_of_Siamese_Ambassadors_by_Napoleon_III_1861_Gerome.png",
+    "wikidata": "Q65097985",
+    "year": 1864,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/R%C3%A9ception_des_ambassadeurs_siamois_par_l'Empereur_Napol%C3%A9on_III_au_palais_de_Fontainebleau%2C_27_juin_1861",
+      "en": null
+    }
   },
   {
     "id": 204921,
@@ -1728,7 +3699,14 @@
     "author": "Pierre-Denis Martin",
     "imageUrl": "/paintings/204921.webp",
     "popularity": 4.07753744390572,
-    "source": "https://commons.wikimedia.org/wiki/File:Pierre-Denis_Martin_-_View_of_Versailles_-_WGA14152.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre-Denis_Martin_-_View_of_Versailles_-_WGA14152.jpg",
+    "wikidata": null,
+    "year": null,
+    "museum": null,
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 208813,
@@ -1736,7 +3714,17 @@
     "author": "Nicolas Poussin",
     "imageUrl": "/paintings/208813.webp",
     "popularity": 4.06044301054642,
-    "source": "https://commons.wikimedia.org/wiki/File:La_Peste_d'Asdod_-_Nicolas_Poussin_-_Musée_du_Louvre_Peintures_INV_7276_;_MR_2312.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:La_Peste_d'Asdod_-_Nicolas_Poussin_-_Musée_du_Louvre_Peintures_INV_7276_;_MR_2312.jpg",
+    "wikidata": "Q3900760",
+    "year": 1630,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Peste_d'Asdod",
+      "en": "https://en.wikipedia.org/wiki/Plague_of_Ashdod_(Poussin)"
+    }
   },
   {
     "id": 211252,
@@ -1744,7 +3732,17 @@
     "author": "Henri de Toulouse-Lautrec",
     "imageUrl": "/paintings/211252.webp",
     "popularity": 4.06044301054642,
-    "source": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_Panneaux_pour_la_baraque_de_la_Goulue,_à_la_Foire_du_Trône_à_Paris_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_Panneaux_pour_la_baraque_de_la_Goulue,_à_la_Foire_du_Trône_à_Paris_-_Google_Art_Project.jpg",
+    "wikidata": "Q64491271",
+    "year": 1895,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/La_Danse_au_Moulin-Rouge_(Paris)",
+      "en": null
+    }
   },
   {
     "id": 228226,
@@ -1752,7 +3750,17 @@
     "author": "Paul Signac",
     "imageUrl": "/paintings/228226.webp",
     "popularity": 4.06044301054642,
-    "source": "https://commons.wikimedia.org/wiki/File:Paul_Signac_La_bouee_rouge.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Signac_La_bouee_rouge.jpg",
+    "wikidata": "Q17491862",
+    "year": 1895,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 198974,
@@ -1760,7 +3768,17 @@
     "author": "Jacques-Louis David",
     "imageUrl": "/paintings/198974.webp",
     "popularity": 4.06044301054642,
-    "source": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Portrait_of_General_Bonaparte_-_WGA06077.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Portrait_of_General_Bonaparte_-_WGA06077.jpg",
+    "wikidata": "Q3387593",
+    "year": 1797,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_inachev%C3%A9_de_Bonaparte",
+      "en": "https://en.wikipedia.org/wiki/Unfinished_portrait_of_General_Bonaparte"
+    }
   },
   {
     "id": 204212,
@@ -1768,7 +3786,17 @@
     "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204212.webp",
     "popularity": 4.06044301054642,
-    "source": "https://commons.wikimedia.org/wiki/File:Lejeune_-_Bataille_de_Marengo.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Lejeune_-_Bataille_de_Marengo.jpg",
+    "wikidata": "Q131580388",
+    "year": 1801,
+    "museum": {
+      "fr": "château de Versailles",
+      "en": "Palace of Versailles"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": "https://en.wikipedia.org/wiki/The_Battle_of_Marengo_(painting)"
+    }
   },
   {
     "id": 74643,
@@ -1776,7 +3804,17 @@
     "author": "Paul Gauguin",
     "imageUrl": "/paintings/74643.webp",
     "popularity": 4.06044301054642,
-    "source": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_016.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_016.jpg",
+    "wikidata": "Q5745603",
+    "year": 1894,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Paysannes_bretonnes",
+      "en": "https://en.wikipedia.org/wiki/Breton_Peasant_Women"
+    }
   },
   {
     "id": 197751,
@@ -1784,7 +3822,17 @@
     "author": "Paul Cézanne",
     "imageUrl": "/paintings/197751.webp",
     "popularity": 4.04305126783455,
-    "source": "https://commons.wikimedia.org/wiki/File:Les_Baigneurs,_par_Paul_Cézanne,_musée_d'Orsay,_Yorck.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Les_Baigneurs,_par_Paul_Cézanne,_musée_d'Orsay,_Yorck.jpg",
+    "wikidata": "Q17491074",
+    "year": 1900,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 71909,
@@ -1792,7 +3840,17 @@
     "author": "Charles Le Brun",
     "imageUrl": "/paintings/71909.webp",
     "popularity": 4.02535169073515,
-    "source": "https://commons.wikimedia.org/wiki/File:Entrée_d'Alexandre_dans_Babylone_-_Charles_Lebrun_-_Musée_du_Louvre_Peintures_INV_2898_;_MR_1919.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Entrée_d'Alexandre_dans_Babylone_-_Charles_Lebrun_-_Musée_du_Louvre_Peintures_INV_2898_;_MR_1919.jpg",
+    "wikidata": "Q27097122",
+    "year": 1664,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Entr%C3%A9e_d'Alexandre_dans_Babylone",
+      "en": null
+    }
   },
   {
     "id": 198609,
@@ -1800,7 +3858,17 @@
     "author": "Antoine Coypel",
     "imageUrl": "/paintings/198609.webp",
     "popularity": 4.02535169073515,
-    "source": "https://commons.wikimedia.org/wiki/File:Antoine_Coypel_-_Przyjęcie_posłów_perskich_przez_Ludwika_XIV.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Antoine_Coypel_-_Przyjęcie_posłów_perskich_przez_Ludwika_XIV.jpg",
+    "wikidata": "Q116218995",
+    "year": null,
+    "museum": {
+      "fr": "château du Wawel",
+      "en": "Wawel Castle"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 205828,
@@ -1808,7 +3876,17 @@
     "author": "Gustave Moreau",
     "imageUrl": "/paintings/205828.webp",
     "popularity": 4.02535169073515,
-    "source": "https://commons.wikimedia.org/wiki/File:Prométhée_-_Gustave_Moreau.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Prométhée_-_Gustave_Moreau.jpg",
+    "wikidata": "Q19369292",
+    "year": null,
+    "museum": {
+      "fr": "musée Gustave-Moreau",
+      "en": "Musée Gustave Moreau"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 66007,
@@ -1816,7 +3894,17 @@
     "author": "Gustave Moreau",
     "imageUrl": "/paintings/66007.webp",
     "popularity": 4.02535169073515,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_A_aparição.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_A_aparição.jpg",
+    "wikidata": "Q19387870",
+    "year": null,
+    "museum": {
+      "fr": "musée Gustave-Moreau",
+      "en": "Musée Gustave Moreau"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/L'Apparition_(Moreau%2C_c.1875)",
+      "en": "https://en.wikipedia.org/wiki/The_Apparition_(Moreau%2C_Mus%C3%A9e_national_Gustave_Moreau)"
+    }
   },
   {
     "id": 204218,
@@ -1824,7 +3912,17 @@
     "author": "Louis-François Lejeune",
     "imageUrl": "/paintings/204218.webp",
     "popularity": 4.00733318523247,
-    "source": "https://commons.wikimedia.org/wiki/File:Bataille_d'Aboukir,_25_juillet_1799.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bataille_d'Aboukir,_25_juillet_1799.jpg",
+    "wikidata": "Q131688786",
+    "year": 1804,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": "https://en.wikipedia.org/wiki/Battle_of_Aboukir_(Lejeune)"
+    }
   },
   {
     "id": 132001,
@@ -1832,7 +3930,17 @@
     "author": "Gustave Courbet",
     "imageUrl": "/paintings/132001.webp",
     "popularity": 4.00733318523247,
-    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Le_Sommeil_(1866),_Paris,_Petit_Palais.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Le_Sommeil_(1866),_Paris,_Petit_Palais.jpg",
+    "wikidata": "Q326503",
+    "year": 1866,
+    "museum": {
+      "fr": "musée des Beaux-Arts de la ville de Paris",
+      "en": "Musée des Beaux-Arts de la ville de Paris"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Le_Sommeil_(Courbet)",
+      "en": "https://en.wikipedia.org/wiki/Le_Sommeil"
+    }
   },
   {
     "id": 211701,
@@ -1840,7 +3948,17 @@
     "author": "Horace Vernet",
     "imageUrl": "/paintings/211701.webp",
     "popularity": 4.00733318523247,
-    "source": "https://commons.wikimedia.org/wiki/File:Napoléon_à_Wagram_-_Horace_Vernet.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Napoléon_à_Wagram_-_Horace_Vernet.jpg",
+    "wikidata": "Q2890356",
+    "year": 1836,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Bataille_de_Wagram%2C_6_juillet_1809",
+      "en": "https://en.wikipedia.org/wiki/The_Battle_of_Wagram"
+    }
   },
   {
     "id": 209445,
@@ -1848,7 +3966,17 @@
     "author": "Rembrandt",
     "imageUrl": "/paintings/209445.webp",
     "popularity": 4.00733318523247,
-    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Philosopher_in_Meditation_(cleaned).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Philosopher_in_Meditation_(cleaned).jpg",
+    "wikidata": "Q3381192",
+    "year": 1632,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Philosophe_en_m%C3%A9ditation",
+      "en": "https://en.wikipedia.org/wiki/Philosopher_in_Meditation"
+    }
   },
   {
     "id": 204248,
@@ -1856,7 +3984,17 @@
     "author": "Louis Le Nain",
     "imageUrl": "/paintings/204248.webp",
     "popularity": 4.00733318523247,
-    "source": "https://commons.wikimedia.org/wiki/File:Famille_de_paysans_dans_un_interieur.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Famille_de_paysans_dans_un_interieur.jpg",
+    "wikidata": "Q3066077",
+    "year": 1642,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Famille_de_paysans_dans_un_int%C3%A9rieur",
+      "en": "https://en.wikipedia.org/wiki/Peasant_Family_in_an_Interior"
+    }
   },
   {
     "id": 75498,
@@ -1864,7 +4002,17 @@
     "author": "Joseph Vernet",
     "imageUrl": "/paintings/75498.webp",
     "popularity": 4.00733318523247,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude-Joseph_Verne_-_L'entrée_du_port_de_Marseille_(1754).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude-Joseph_Verne_-_L'entrée_du_port_de_Marseille_(1754).jpg",
+    "wikidata": "Q20019621",
+    "year": null,
+    "museum": {
+      "fr": "Musée du Louvre",
+      "en": "Louvre Museum"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 198902,
@@ -1872,7 +4020,17 @@
     "author": "Honoré Daumier",
     "imageUrl": "/paintings/198902.webp",
     "popularity": 4.00733318523247,
-    "source": "https://commons.wikimedia.org/wiki/File:Daumier_République.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Daumier_République.jpg",
+    "wikidata": "Q64491278",
+    "year": 1848,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": null,
+      "en": null
+    }
   },
   {
     "id": 119226,
@@ -1880,7 +4038,17 @@
     "author": "Jean-Auguste-Dominique Ingres",
     "imageUrl": "/paintings/119226.webp",
     "popularity": 3.98898404656427,
-    "source": "https://commons.wikimedia.org/wiki/File:Ingres,_Self-portrait.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ingres,_Self-portrait.jpg",
+    "wikidata": "Q15844756",
+    "year": 1804,
+    "museum": {
+      "fr": "musée Condé",
+      "en": "Condé Museum"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Autoportrait_%C3%A0_vingt-quatre_ans",
+      "en": "https://en.wikipedia.org/wiki/Self-Portrait_Aged_24"
+    }
   },
   {
     "id": 201952,
@@ -1888,7 +4056,17 @@
     "author": "Jean-Baptiste-André Gautier d'Agoty",
     "imageUrl": "/paintings/201952.webp",
     "popularity": 3.98898404656427,
-    "source": "https://commons.wikimedia.org/wiki/File:Gautier-Dagoty_-_Marie-Antoinette,_1775.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gautier-Dagoty_-_Marie-Antoinette,_1775.jpg",
+    "wikidata": "Q65097910",
+    "year": 1775,
+    "museum": {
+      "fr": "musée de l’Histoire de France",
+      "en": "Musée de l'Histoire de France"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/Portrait_de_Marie-Antoinette%2C_reine_de_France",
+      "en": "https://en.wikipedia.org/wiki/Portrait_of_Marie_Antoinette_(Gautier-Dagoty)"
+    }
   },
   {
     "id": 65959,
@@ -1896,6 +4074,16 @@
     "author": "Claude Monet",
     "imageUrl": "/paintings/65959.webp",
     "popularity": 3.98898404656427,
-    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Regattas_at_Argenteuil_-_Google_Art_Project.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Regattas_at_Argenteuil_-_Google_Art_Project.jpg",
+    "wikidata": "Q3454959",
+    "year": 1872,
+    "museum": {
+      "fr": "musée d'Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "wikipedia": {
+      "fr": "https://fr.wikipedia.org/wiki/R%C3%A9gates_%C3%A0_Argenteuil",
+      "en": "https://en.wikipedia.org/wiki/Regatta_at_Argenteuil"
+    }
   }
 ]

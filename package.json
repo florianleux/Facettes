@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "test": "npm run check:images && vitest run",
     "check:images": "node scripts/check-images.mjs",
-    "fetch:images": "node scripts/fetch-images.mjs"
+    "fetch:images": "node scripts/fetch-images.mjs",
+    "fetch:details": "node scripts/fetch-details.mjs"
   },
   "dependencies": {
     "vue": "^3.5.47",

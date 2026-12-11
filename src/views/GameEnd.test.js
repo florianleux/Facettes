@@ -1,4 +1,5 @@
 import { test, beforeEach, afterEach, vi } from "vitest";
+import { nextTick } from "vue";
 import assert from "node:assert/strict";
 import { createRouter, createMemoryHistory } from "vue-router";
 import { routes } from "../router/index.js";
@@ -14,7 +15,15 @@ beforeEach(() => vi.stubGlobal("localStorage", (storage = fakeStorage())));
 const mounted = [];
 afterEach(() => mounted.splice(0).forEach((app) => app.unmount()));
 
-const painting = (id) => ({ id, title: `Tableau ${id}`, imageUrl: `/${id}.jpg` });
+const painting = (id) => ({
+  id,
+  title: `Tableau ${id}`,
+  author: "Johannes Vermeer",
+  imageUrl: `/${id}.jpg`,
+  year: 1665,
+  museum: { fr: "Musée Mauritshuis", en: "Mauritshuis Museum" },
+  wikipedia: { fr: `https://fr.wikipedia.org/wiki/Tableau_${id}`, en: `https://en.wikipedia.org/wiki/Painting_${id}` },
+});
 
 // A Medium game of 4 rounds, one of each result: 90 + 40 + 0 + 0 points.
 const playGame = () => {
@@ -31,11 +40,18 @@ const playGame = () => {
   });
 };
 
-const mountGameEnd = () => {
-  i18n.global.locale.value = "fr";
+// The fact sheet is a modal dialog: the browser's showModal opens it.
+const dialogMembers = {
+  showModal() {
+    this.open = true;
+  },
+};
+
+const mountGameEnd = (locale = "fr") => {
+  i18n.global.locale.value = locale;
   const router = createRouter({ history: createMemoryHistory(), routes });
   const root = { children: [] };
-  const app = createTestApp(GameEnd).use(router).use(i18n);
+  const app = createTestApp(GameEnd, dialogMembers).use(router).use(i18n);
   app.mount(root);
   mounted.push(app);
   return { root, router };
@@ -116,4 +132,49 @@ test("Home goes back to the home screen", () => {
   const { root } = mountGameEnd();
   const links = findAll(root, ["a"]).map((node) => [textOf(node).trim(), node.props.href]);
   assert.deepEqual(links, [["Accueil", "/"]]);
+});
+
+// Clicks the painting of a round: its fact sheet opens.
+const openSheet = async (root, roundIndex) => {
+  findAll(root, ["li"])[roundIndex].children.find((node) => node.tag === "button").props.onClick();
+  await nextTick();
+  const [dialog] = findAll(root, ["dialog"]);
+  return { open: dialog.open, texts: textsOf(dialog, ["h2", "p"]), links: findAll(dialog, ["a"]).map((a) => a.props) };
+};
+
+test("clicking a painting opens its fact sheet, with its Wikipedia page", async () => {
+  playGame();
+  const { root } = mountGameEnd();
+
+  const sheet = await openSheet(root, 1);
+
+  assert.equal(sheet.open, true);
+  assert.deepEqual(sheet.texts, ["Tableau 2", "Johannes Vermeer, 1665", "Musée : Musée Mauritshuis"]);
+  assert.deepEqual(
+    sheet.links.map(({ href, target }) => ({ href, target })),
+    [{ href: "https://fr.wikipedia.org/wiki/Tableau_2", target: "_blank" }]
+  );
+  assert.equal(findAll(root, ["dialog"]).flatMap((d) => findAll(d, ["img"]))[0].props.src, "/2.jpg");
+});
+
+test("the fact sheet's museum and Wikipedia page are in the interface's language", async () => {
+  playGame();
+  const { root } = mountGameEnd("en");
+
+  const sheet = await openSheet(root, 0);
+
+  assert.equal(sheet.texts[2], "Museum: Mauritshuis Museum");
+  assert.equal(sheet.links[0].href, "https://en.wikipedia.org/wiki/Painting_1");
+});
+
+test("the fact sheet leaves out what is not known", async () => {
+  setDifficulty("easy");
+  addGameHistory({ ...painting(1), year: null, museum: null, wikipedia: { fr: null, en: null } });
+  scoreRound({ roundIndex: 0, result: "MISSED", points: 0, seconds: 30 });
+  const { root } = mountGameEnd();
+
+  const sheet = await openSheet(root, 0);
+
+  assert.deepEqual(sheet.texts, ["Tableau 1", "Johannes Vermeer"]);
+  assert.deepEqual(sheet.links, []);
 });

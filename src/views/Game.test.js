@@ -1,11 +1,12 @@
 import { test, afterEach, vi } from "vitest";
+import { nextTick } from "vue";
 import assert from "node:assert/strict";
 import { createRouter, createMemoryHistory } from "vue-router";
 import { routes } from "../router/index.js";
-import { state, setDifficulty } from "../store/index.js";
+import { state, setDifficulty, paintingList } from "../store/index.js";
 import i18n from "../i18n.js";
 import Game from "./Game.vue";
-import { createTestApp, findAll } from "./testRenderer.js";
+import { createTestApp, findAll, textOf } from "./testRenderer.js";
 
 // What Game asks of the browser, reduced to what a round needs to start.
 vi.stubGlobal("window", {
@@ -134,4 +135,20 @@ test("a round found is kept as found, with its points", async () => {
     { result: "FOUND", points: 100, seconds: 0 }
   );
   assert.equal(state.playerScore, 100);
+});
+
+test("the solution names the painter and the year", async () => {
+  const root = await startGame("easy");
+  const painting = paintingList.find(({ id }) => id === state.gameHistory[0].id);
+  const { author, year } = painting;
+  try {
+    painting.author = "Johannes Vermeer";
+    painting.year = 1665;
+    answer(root, ""); // skip: the solution shows
+    await nextTick();
+
+    assert.equal(textOf(findAll(root, ["h3"])[0]), "Johannes Vermeer, 1665");
+  } finally {
+    Object.assign(painting, { author, year });
+  }
 });

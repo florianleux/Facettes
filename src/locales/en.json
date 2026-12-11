@@ -41,6 +41,11 @@
       "PAINTER": "Painter only",
       "SKIPPED": "Skipped",
       "MISSED": "Missed"
+    },
+    "SHEET": {
+      "MUSEUM": "Museum: {museum}",
+      "WIKIPEDIA": "Read on Wikipedia",
+      "CLOSE": "Close"
     }
   }
 }

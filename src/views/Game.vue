@@ -37,7 +37,7 @@
           <div class="main-font">{{ $t("GAME.TIME_UP") }}</div>
         </div>
         <h1>{{ pickedPainting.title }}</h1>
-        <h3>{{ pickedPainting.author }}</h3>
+        <h3>{{ painterAndYear(pickedPainting) }}</h3>
         <button
           v-if="currentRound < settings.rounds && pool.length > 0"
           class="btn"
@@ -131,6 +131,7 @@ import {
   revealedRatio,
 } from "../utils/rules.js";
 import { createPool, loadNextPainting } from "../utils/paintingPool.js";
+import { painterAndYear } from "../utils/catalog.js";
 import { fitSize } from "../utils/layout.js";
 
 const VALIDATION_COLORS = {

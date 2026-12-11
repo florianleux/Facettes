@@ -46,3 +46,7 @@ Les images sont servies par le site (`public/paintings/<id>.webp`), récupérée
 Pour les récupérer à nouveau : installer `cwebp` (`brew install webp`), puis lancer `npm run fetch:images` (ajouter `-- --force` pour tout retélécharger). Une entrée sans `source` est cherchée sur Wikidata puis Commons : vérifier à la main les lignes `CHECK`.
 Vérifier que chaque tableau a son image, un titre unique et que chaque peintre a une seule orthographe : `npm run check:images`.
 Les pools Facile (40) et Moyen (80) sont les tableaux les plus populaires (champ `popularity`), quel que soit l'ordre du fichier.
+
+## Fiches des tableaux / Painting fact sheets
+
+L'année, le musée et les pages Wikipédia (fr, en) de chaque tableau viennent de Wikidata : `npm run fetch:details` les remet à jour dans `src/data/paintings.json`. Le tableau est retrouvé une fois, par son image puis par son titre, et son élément Wikidata gardé dans le champ `wikidata` : le corriger à la main pour fixer une correspondance (vérifier les lignes `CHECK`), ou relancer avec `-- --force` pour tout rechercher à nouveau. Ce qui n'est pas connu vaut `null`.

@@ -1,6 +1,6 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
-import { catalogProblems } from "./catalog.js";
+import { catalogProblems, painterAndYear } from "./catalog.js";
 
 const painting = (id, title, author) => ({
   id,
@@ -9,6 +9,10 @@ const painting = (id, title, author) => ({
   popularity: 5,
   imageUrl: `/paintings/${id}.webp`,
   source: `https://commons.wikimedia.org/wiki/File:${id}.jpg`,
+  wikidata: `Q${id}`,
+  year: 1900,
+  museum: { fr: "Musée d'Orsay", en: "Musée d'Orsay" },
+  wikipedia: { fr: `https://fr.wikipedia.org/wiki/${id}`, en: `https://en.wikipedia.org/wiki/${id}` },
 });
 const allImagesExist = () => true;
 
@@ -101,4 +105,49 @@ test("two paintings accepting the same alternative title are reported", () => {
     "1 La nuit étoilée: alternative title Starry Night accepts 2 Nuit étoilée sur le Rhône",
     "2 Nuit étoilée sur le Rhône: alternative title Starry Night accepts 1 La nuit étoilée",
   ]);
+});
+
+test("a fact sheet may leave out what is not known, explicitly", () => {
+  const catalog = [
+    { ...painting(1, "Le Baiser", "Gustav Klimt"), wikidata: null, year: null, museum: null, wikipedia: { fr: null, en: null } },
+    { ...painting(2, "Olympia", "Édouard Manet"), wikipedia: { fr: null, en: "https://en.wikipedia.org/wiki/Olympia_(Manet)" } },
+  ];
+
+  assert.deepEqual(catalogProblems(catalog, allImagesExist), []);
+});
+
+test("a fact sheet without its year, museum or Wikipedia links is reported", () => {
+  const noSheet = painting(1, "Le Baiser", "Gustav Klimt");
+  for (const key of ["wikidata", "year", "museum", "wikipedia"]) delete noSheet[key];
+  const catalog = [
+    noSheet,
+    {
+      ...painting(2, "Olympia", "Édouard Manet"),
+      wikidata: "Olympia",
+      year: "1863",
+      museum: { fr: "Musée d'Orsay" },
+      wikipedia: { fr: "https://en.wikipedia.org/wiki/Olympia", en: "Olympia" },
+    },
+    // An unknown museum is null; a known one has a name in every language.
+    { ...painting(3, "Le Cri", "Edvard Munch"), museum: { fr: null, en: null } },
+    { ...painting(4, "Le Bain turc", "Jean-Auguste-Dominique Ingres"), museum: { fr: null, en: "Louvre Museum" } },
+  ];
+
+  assert.deepEqual(catalogProblems(catalog, allImagesExist), [
+    "1 Le Baiser: wikidata is neither an item id nor null",
+    "1 Le Baiser: year is neither a year nor null",
+    "1 Le Baiser: museum is not a name per language, nor null",
+    "1 Le Baiser: wikipedia is not a link or null per language",
+    "2 Olympia: wikidata is neither an item id nor null",
+    "2 Olympia: year is neither a year nor null",
+    "2 Olympia: museum is not a name per language, nor null",
+    "2 Olympia: wikipedia is not a link or null per language",
+    "3 Le Cri: museum is not a name per language, nor null",
+    "4 Le Bain turc: museum is not a name per language, nor null",
+  ]);
+});
+
+test("a painting's painter, then its year when known", () => {
+  assert.equal(painterAndYear({ author: "Johannes Vermeer", year: 1665 }), "Johannes Vermeer, 1665");
+  assert.equal(painterAndYear({ author: "Johannes Vermeer", year: null }), "Johannes Vermeer");
 });
