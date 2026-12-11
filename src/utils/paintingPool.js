@@ -1,6 +1,20 @@
 /**
- * Shuffles the painting indexes of a difficulty once, at the start of a game
- * (Fisher-Yates). The pool never exceeds the catalog.
+ * Shuffles an array in place (Fisher-Yates).
+ * @param {Array} array
+ * @param {function} random - Returns a number in [0, 1)
+ * @returns {Array} - The same array, shuffled
+ */
+export function shuffle(array, random = Math.random) {
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [array[i], array[j]] = [array[j], array[i]];
+  }
+  return array;
+}
+
+/**
+ * Shuffles the painting indexes of a difficulty once, at the start of a game.
+ * The pool never exceeds the catalog.
  * @param {number} catalogLength - Number of paintings in the catalog
  * @param {number} poolSize - Size of the difficulty pool
  * @param {function} random - Returns a number in [0, 1)
@@ -11,13 +25,7 @@ export function createPool(catalogLength, poolSize, random = Math.random) {
     { length: Math.min(poolSize, catalogLength) },
     (_, index) => index
   );
-
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
-  }
-
-  return pool;
+  return shuffle(pool, random);
 }
 
 /**

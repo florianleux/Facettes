@@ -1,8 +1,13 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
-import { checkAnswer, roundPoints, nextPercent } from "./rules.js";
-import { IMAGE_RENDERING } from "./constants.js";
-import { normalizeString, compareTwoStrings } from "./stringHelpers.js";
+import { checkAnswer, roundPoints, nextPercent, revealedRatio } from "./rules.js";
+import { IMAGE_RENDERING, TITLE_HINT } from "./constants.js";
+import {
+  normalizeString,
+  compareTwoStrings,
+  titleHint,
+  letterRevealOrder,
+} from "./stringHelpers.js";
 
 test("an exact title is a success, whatever the case and accents", () => {
   assert.equal(checkAnswer("la joconde", "La Joconde"), "SUCCESS");
@@ -73,4 +78,24 @@ test("titles are compared without case, accents or spaces", () => {
   assert.equal(compareTwoStrings("healed", "sealed"), 0.8);
   assert.equal(compareTwoStrings("la joconde", "lajoconde"), 1);
   assert.equal(compareTwoStrings("a", "b"), 0);
+});
+
+test("no letter of the title shows when the painting appears", () => {
+  const title = "La Résistance de la mémoire";
+  const hint = titleHint(title, letterRevealOrder(title), revealedRatio(0));
+  assert.equal(hint, "__ __________ __ __ _______");
+});
+
+test("no letter shows in the first seconds, about a third at mid-round", () => {
+  assert.equal(revealedRatio(TITLE_HINT.HIDDEN_UNTIL), 0);
+  assert.ok(Math.abs(revealedRatio(0.5) - 1 / 3) < 0.01);
+});
+
+test("at the end of the round, the set share of letters is revealed", () => {
+  const title = "abcdefghij klmnopqrst"; // 20 letters
+  const hint = titleHint(title, letterRevealOrder(title), revealedRatio(1));
+  const revealedLetters = hint.replace(/[_ ]/g, "").length;
+  // Within one letter of the set share.
+  assert.ok(Math.abs(revealedLetters / 20 - TITLE_HINT.REVEALED_AT_END) < 1 / 20);
+  assert.equal(revealedRatio(2), TITLE_HINT.REVEALED_AT_END);
 });

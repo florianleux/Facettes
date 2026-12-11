@@ -1,3 +1,5 @@
+import { shuffle } from "./paintingPool.js";
+
 /**
  * Normalizes a string for comparison by removing accents and converting to lowercase
  * @param {string} str - The string to normalize
@@ -10,25 +12,47 @@ export function normalizeString(str) {
     .replace(/[\u0300-\u036f]/g, "");
 }
 
+// Marks a hidden letter in a title hint.
+export const HIDDEN_LETTER = "_";
+
 /**
- * Calculates a title hint by randomly replacing characters with underscores
- * @param {string} str - The original title
- * @param {number} probability - Probability of revealing each character (0-1)
- * @param {Array<string>} preservedChars - Characters that should never be hidden
- * @returns {string} - The title with characters replaced by underscores
+ * Letters and digits are hidden in a title hint; spaces and punctuation are not.
+ * @param {string} char - One character
+ * @returns {boolean}
  */
-export function createTitleHint(
-  str,
-  probability = 0.35,
-  preservedChars = [" ", ",", "!", ":", "'"]
-) {
-  return str
-    .split("")
-    .map((char) => {
-      return Math.random() > probability && !preservedChars.includes(char)
-        ? "_"
-        : char;
-    })
+export function isLetter(char) {
+  return /[\p{L}\p{N}]/u.test(char);
+}
+
+// One array cell per letter, an accented one included.
+function titleChars(title) {
+  return Array.from(title.normalize("NFC"));
+}
+
+/**
+ * The order in which a title's letters are revealed, drawn at random once per round.
+ * @param {string} title
+ * @returns {Array<number>} - Indexes of the letters, shuffled
+ */
+export function letterRevealOrder(title) {
+  return shuffle(
+    titleChars(title).flatMap((char, index) => (isLetter(char) ? [index] : []))
+  );
+}
+
+/**
+ * The title with its letters hidden, except the first ones of the reveal order.
+ * @param {string} title
+ * @param {Array<number>} order - From letterRevealOrder(title)
+ * @param {number} ratio - Share of the letters to reveal, from 0 to 1
+ * @returns {string}
+ */
+export function titleHint(title, order, ratio) {
+  const revealed = new Set(order.slice(0, Math.floor(ratio * order.length)));
+  return titleChars(title)
+    .map((char, index) =>
+      isLetter(char) && !revealed.has(index) ? HIDDEN_LETTER : char
+    )
     .join("");
 }
 

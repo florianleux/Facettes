@@ -17,3 +17,10 @@ export const IMAGE_RENDERING = {
   THRESHOLD: 0.1,
   TIMER_DIVISIONS: 11,
 };
+
+// Title hint: the one place that sets how fast letters are revealed.
+// Share of the round elapsed is from 0 (painting shown) to 1 (time up).
+export const TITLE_HINT = {
+  HIDDEN_UNTIL: 0.1, // no letter shows before this share of the round
+  REVEALED_AT_END: 0.75, // share of the letters shown when time is up
+};
