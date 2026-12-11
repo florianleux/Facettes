@@ -45,3 +45,12 @@ export const findAll = (node, tags) =>
   tags.includes(node.tag)
     ? [node]
     : (node.children ?? []).flatMap((child) => findAll(child, tags));
+
+// The browser's localStorage, for a test: it lasts as long as the object.
+export const fakeStorage = () => {
+  const items = new Map();
+  return {
+    getItem: (key) => items.get(key) ?? null,
+    setItem: (key, value) => items.set(key, String(value)),
+  };
+};

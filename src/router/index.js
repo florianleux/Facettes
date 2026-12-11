@@ -23,7 +23,9 @@ export const routes = [
     path: "/game-end",
     name: "GameEnd",
     component: () => import("../views/GameEnd.vue"),
+    // Its last round ended (rounds end in order): Back, in the middle of a
+    // round, does not end a game.
     beforeEnter: () =>
-      (state.gameStarted && state.gameHistory.length > 0) || home,
+      (state.gameStarted && Boolean(state.gameHistory.at(-1)?.result)) || home,
   },
 ];

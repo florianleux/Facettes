@@ -125,7 +125,7 @@ import {
   judgeGuess,
   guessAfter,
   isTimerUrgent,
-  roundScore,
+  roundOutcome,
   pixelSize,
   PIXELATION_STEPS,
   revealedRatio,
@@ -275,6 +275,12 @@ function startTimer() {
   }, 1000);
 }
 
+// How the current round ended, at this second.
+const roundEnd = (titleFound) => ({
+  roundIndex: currentRound.value - 1,
+  ...roundOutcome(settings.time, timer.value, titleFound, painterSecondsLeft),
+});
+
 // The message stays until the next guess, so the player can read it.
 function showValidation(verdict) {
   validation.text = t(`VALIDATION.${verdict}`, {
@@ -301,8 +307,8 @@ function submit() {
   if (verdict === "SUCCESS") {
     roundWon = true;
     cleanupTimers(); // the clock stops on a valid answer
-    points.value = roundScore(timer.value, painterSecondsLeft);
-    const round = { roundIndex: currentRound.value - 1, points: points.value };
+    const round = roundEnd(true);
+    points.value = round.points;
 
     setTimeout(() => scoreRound(round), 600);
     setTimeout(() => {
@@ -321,10 +327,10 @@ function showAnswer() {
   roundOver.value = true;
   render(1);
 
-  const kept = roundScore(null, painterSecondsLeft);
-  if (kept > 0) {
-    points.value = kept;
-    scoreRound({ roundIndex: currentRound.value - 1, points: kept });
+  const round = roundEnd(false);
+  scoreRound(round);
+  if (round.points > 0) {
+    points.value = round.points;
     setTimeout(() => (points.value = 0), 700);
   }
 }

@@ -30,8 +30,17 @@
     "ROUND": "Round"
   },
   "GAME_END": {
-    "SCORE": "Your score is {score} {points}!",
-    "NEW_GAME": "New Game!",
-    "GALLERY": "Your Game Gallery"
+    "SCORE": "Your score is {score} {points} out of {max}!",
+    "RECORD": "Record ({difficulty}): {score} {points}",
+    "NEW_RECORD": "New record!",
+    "REPLAY": "Play again",
+    "HOME": "Home",
+    "SECONDS": "{seconds} s",
+    "RESULT": {
+      "FOUND": "Found",
+      "PAINTER": "Painter only",
+      "SKIPPED": "Skipped",
+      "MISSED": "Missed"
+    }
   }
 }

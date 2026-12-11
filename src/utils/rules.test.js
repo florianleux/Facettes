@@ -7,6 +7,8 @@ import {
   isTimerUrgent,
   roundPoints,
   roundScore,
+  roundOutcome,
+  maxScore,
   pixelSize,
   PIXELATION_STEPS,
   revealedRatio,
@@ -199,6 +201,39 @@ test("the painter alone scores half the points of the moment it was given", () =
   assert.equal(roundScore(null, 1), 2);
   // Nothing found, nothing scored.
   assert.equal(roundScore(null, null), 0);
+});
+
+test("a round found keeps the title's points and the time it took", () => {
+  // Painter at 25 s left, title at 20 s left, in a 30 s round.
+  assert.deepEqual(roundOutcome(30, 20, true, 25), {
+    result: "FOUND",
+    points: roundPoints(20),
+    seconds: 10,
+  });
+});
+
+test("a round with the painter alone keeps half the points and the painter's time", () => {
+  // Painter at 24 s left, then skip at 15 s left or time up.
+  const painterOnly = { result: "PAINTER", points: 40, seconds: 6 };
+  assert.deepEqual(roundOutcome(30, 15, false, 24), painterOnly);
+  assert.deepEqual(roundOutcome(30, 0, false, 24), painterOnly);
+});
+
+test("a round skipped or missed scores nothing", () => {
+  assert.deepEqual(roundOutcome(30, 18, false, null), {
+    result: "SKIPPED",
+    points: 0,
+    seconds: 12,
+  });
+  assert.deepEqual(roundOutcome(30, 0, false, null), {
+    result: "MISSED",
+    points: 0,
+    seconds: 30,
+  });
+});
+
+test("the best possible score is every round found at once", () => {
+  assert.equal(maxScore({ rounds: 10, time: 30 }), 1000);
 });
 
 test("the timer is urgent only in the last 5 seconds", () => {

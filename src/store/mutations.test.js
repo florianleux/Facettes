@@ -60,3 +60,18 @@ test("the game history keeps copies, so the catalog never carries points", () =>
   assert.equal(secondGame.playerScore, 0);
   assert.equal(secondGame.gameHistory[0].points, null);
 });
+
+test("a round keeps how it ended: result, points and seconds", () => {
+  const state = newGame();
+  mutations.ADD_GAME_HISTORY(state, catalog()[0]);
+  assert.equal(state.gameHistory[0].result, null);
+
+  mutations.SCORE_ROUND(state, { roundIndex: 0, result: "SKIPPED", points: 0, seconds: 12 });
+  mutations.SCORE_ROUND(state, { roundIndex: 0, result: "FOUND", points: 50, seconds: 15 });
+
+  assert.equal(state.playerScore, 0);
+  assert.deepEqual(
+    { ...state.gameHistory[0] },
+    { ...catalog()[0], result: "SKIPPED", points: 0, seconds: 12 }
+  );
+});

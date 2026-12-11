@@ -2,7 +2,7 @@ import { test, afterEach, vi } from "vitest";
 import assert from "node:assert/strict";
 import { createRouter, createMemoryHistory } from "vue-router";
 import { routes } from "../router/index.js";
-import { setDifficulty } from "../store/index.js";
+import { state, setDifficulty } from "../store/index.js";
 import i18n from "../i18n.js";
 import Game from "./Game.vue";
 import { createTestApp, findAll } from "./testRenderer.js";
@@ -32,12 +32,18 @@ const elementMembers = {
   clientHeight: 300,
   getContext: () => ({ drawImage() {}, clearRect() {} }),
   focus() {},
-  addEventListener() {}, // v-model listens to the field
+  // v-model listens to the field: kept, so a test can type in it.
+  addEventListener(type, listener) {
+    this.listeners = { ...this.listeners, [type]: listener };
+  },
   removeEventListener() {},
 };
 
 const mounted = [];
-afterEach(() => mounted.splice(0).forEach((app) => app.unmount()));
+afterEach(() => {
+  mounted.splice(0).forEach((app) => app.unmount());
+  vi.useRealTimers();
+});
 
 // A game of this difficulty, once its first painting shows.
 const startGame = async (difficulty) => {
@@ -93,4 +99,39 @@ test("Easy and Medium show the title hint, Hard shows none", async () => {
   assert.equal(titleHints(await startGame("easy")).length, 1);
   assert.equal(titleHints(await startGame("medium")).length, 1);
   assert.equal(titleHints(await startGame("hard")).length, 0);
+});
+
+// What the player does in the field: types, then presses Enter.
+const answer = (root, guess) => {
+  const [field] = findAll(root, ["input"]);
+  field.value = guess;
+  field.listeners.input({ target: field });
+  findAll(root, ["form"])[0].props.onSubmit({ preventDefault() {} });
+};
+
+test("a skipped round is kept as skipped, with no points", async () => {
+  const root = await startGame("easy");
+
+  answer(root, "");
+
+  assert.deepEqual(
+    { result: state.gameHistory[0].result, points: state.gameHistory[0].points },
+    { result: "SKIPPED", points: 0 }
+  );
+  assert.equal(state.gameHistory[0].seconds, 0);
+});
+
+test("a round found is kept as found, with its points", async () => {
+  const root = await startGame("easy");
+  vi.useFakeTimers();
+
+  answer(root, state.gameHistory[0].title);
+  vi.advanceTimersByTime(700); // points count during the reveal
+
+  const [round] = state.gameHistory;
+  assert.deepEqual(
+    { result: round.result, points: round.points, seconds: round.seconds },
+    { result: "FOUND", points: 100, seconds: 0 }
+  );
+  assert.equal(state.playerScore, 100);
 });

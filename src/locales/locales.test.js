@@ -14,18 +14,22 @@ const messageIn = (locale, key, values) => {
 
 // Same call as GameEnd.vue.
 const endSentence = (locale, score) =>
-  messageIn(locale, "GAME_END.SCORE", { score, points: messageIn(locale, "POINTS", score) });
+  messageIn(locale, "GAME_END.SCORE", {
+    score,
+    max: 1000,
+    points: messageIn(locale, "POINTS", score),
+  });
 
 test("the end sentence agrees with the score in French", () => {
-  assert.equal(endSentence("fr", 0), "Ton score est de 0 point !");
-  assert.equal(endSentence("fr", 1), "Ton score est de 1 point !");
-  assert.equal(endSentence("fr", 12), "Ton score est de 12 points !");
+  assert.equal(endSentence("fr", 0), "Ton score est de 0 point sur 1000 !");
+  assert.equal(endSentence("fr", 1), "Ton score est de 1 point sur 1000 !");
+  assert.equal(endSentence("fr", 12), "Ton score est de 12 points sur 1000 !");
 });
 
 test("the end sentence agrees with the score in English", () => {
-  assert.equal(endSentence("en", 0), "Your score is 0 points!");
-  assert.equal(endSentence("en", 1), "Your score is 1 point!");
-  assert.equal(endSentence("en", 12), "Your score is 12 points!");
+  assert.equal(endSentence("en", 0), "Your score is 0 points out of 1000!");
+  assert.equal(endSentence("en", 1), "Your score is 1 point out of 1000!");
+  assert.equal(endSentence("en", 12), "Your score is 12 points out of 1000!");
 });
 
 test("the painter message names the painter, apostrophes included", () => {
