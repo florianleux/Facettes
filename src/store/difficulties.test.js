@@ -43,3 +43,9 @@ test("the Easy pool accepts the usual titles of its paintings", () => {
     .map((painting) => painting.title);
   assert.deepEqual(withoutAlternatives.sort(), ["American Gothic", "Olympia"]);
 });
+
+test("every difficulty plays 10 rounds", () => {
+  for (const settings of Object.values(DIFFICULTIES)) {
+    assert.equal(settings.rounds, 10);
+  }
+});

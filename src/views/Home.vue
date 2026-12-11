@@ -3,12 +3,12 @@
     <ol class="rules">
       <li v-for="(rule, index) in $tm('HOME.RULES')" :key="index">{{ $rt(rule) }}</li>
     </ol>
-    <template v-for="level in levels" :key="level">
+    <template v-for="(settings, level) in DIFFICULTIES" :key="level">
       <button class="btn" @click="startGame(level)">
         {{ $t(`DIFFICULTY.${level.toUpperCase()}`) }}
       </button>
       <p class="game-mode">
-        {{ $t(`DIFFICULTY.${level.toUpperCase()}_DESC`) }}
+        {{ $t(`DIFFICULTY.${level.toUpperCase()}_DESC`, settings) }}
       </p>
     </template>
   </div>
@@ -18,7 +18,6 @@
 import { useRouter } from "vue-router";
 import { DIFFICULTIES, setDifficulty } from "../store/index.js";
 
-const levels = Object.keys(DIFFICULTIES);
 const router = useRouter();
 
 function startGame(difficulty) {

@@ -2,7 +2,7 @@ import { normalizeString } from "./stringHelpers.js";
 import { checkAnswer } from "./rules.js";
 
 // The names a player can type for a painting; broken entries are reported elsewhere.
-const acceptedTitles = ({ title, alternativeTitles }) =>
+export const acceptedTitles = ({ title, alternativeTitles }) =>
   [title, ...(Array.isArray(alternativeTitles) ? alternativeTitles : [])].filter(
     (name) => typeof name === "string" && name.trim()
   );

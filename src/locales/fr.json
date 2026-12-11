@@ -9,11 +9,11 @@
   },
   "DIFFICULTY": {
     "EASY": "Facile",
-    "EASY_DESC": "10 oeuvres au hasard parmi les 40 tableaux plus populaires de la galerie : idéal pour se mettre en jambes !",
+    "EASY_DESC": "{rounds} tableaux au hasard parmi les {poolSize} plus populaires de la galerie, avec des titres proposés pendant que tu tapes : idéal pour se mettre en jambes !",
     "MEDIUM": "Moyen",
-    "MEDIUM_DESC": "15 oeuvres au hasard parmi les 80 tableaux plus populaires de la galerie : on ne rigole plus !",
+    "MEDIUM_DESC": "{rounds} tableaux au hasard parmi les {poolSize} plus populaires de la galerie, sans titres proposés. Le peintre seul rapporte la moitié des points : on ne rigole plus !",
     "HARD": "Difficile",
-    "HARD_DESC": "20 oeuvres au hasard parmi toute la galerie : le défi ultime !"
+    "HARD_DESC": "{rounds} tableaux au hasard parmi toute la galerie, sans indice de titre : le défi ultime !"
   },
   "VALIDATION": {
     "SUCCESS": "Bravo !",

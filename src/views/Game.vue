@@ -49,12 +49,8 @@
           {{ $t("GAME.SUMMARY") }}
         </RouterLink>
       </div>
-      <form
-        v-else
-        autocomplete="off"
-        @submit.prevent="submit"
-      >
-        <h1 class="title-hint" :aria-label="titleTip">
+      <form v-else @submit.prevent="submit">
+        <h1 v-if="settings.showTitleHint" class="title-hint" :aria-label="titleTip">
           <span v-for="(word, i) in hintWords" :key="i" class="hint-word">
             <span
               v-for="(char, j) in word"
@@ -82,6 +78,8 @@
             v-model="titleGuess"
             class="guess-input"
             enterkeyhint="send"
+            :autocomplete="settings.suggestions ? 'on' : 'off'"
+            list="catalog-titles"
             :aria-label="$t('GAME.GUESS')"
           />
           <button type="button" class="btn" @click="showAnswer">
@@ -90,6 +88,11 @@
         </div>
       </form>
     </div>
+
+    <!-- Built once per game, out of the round's form, which comes and goes. -->
+    <datalist v-if="settings.suggestions" id="catalog-titles" v-once>
+      <option v-for="title in catalogTitles" :key="title" :value="title" />
+    </datalist>
   </div>
 </template>
 
@@ -107,6 +110,7 @@ import { useI18n } from "vue-i18n";
 import {
   state,
   paintingList,
+  catalogTitles,
   DIFFICULTIES,
   scoreRound,
   addGameHistory,
