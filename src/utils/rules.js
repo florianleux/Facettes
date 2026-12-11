@@ -1,4 +1,8 @@
-import { SIMILARITY_THRESHOLDS, IMAGE_RENDERING } from "./constants.js";
+import {
+  SIMILARITY_THRESHOLDS,
+  IMAGE_RENDERING,
+  TITLE_HINT,
+} from "./constants.js";
 import { normalizeString, compareTwoStrings } from "./stringHelpers.js";
 
 /**
@@ -52,4 +56,16 @@ export function nextPercent(percent) {
       ? IMAGE_RENDERING.LARGE_INCREMENT
       : IMAGE_RENDERING.SMALL_INCREMENT)
   );
+}
+
+/**
+ * Share of the title's letters to reveal: none at first, then more and more,
+ * up to TITLE_HINT.REVEALED_AT_END when time is up.
+ * @param {number} elapsed - Share of the round elapsed, from 0 to 1
+ * @returns {number}
+ */
+export function revealedRatio(elapsed) {
+  const progress =
+    (elapsed - TITLE_HINT.HIDDEN_UNTIL) / (1 - TITLE_HINT.HIDDEN_UNTIL);
+  return TITLE_HINT.REVEALED_AT_END * Math.min(Math.max(progress, 0), 1);
 }

@@ -29,7 +29,16 @@
         class="game-form"
         @submit.prevent="submit"
       >
-        <h1 class="title-hint">{{ titleTip }}</h1>
+        <h1 class="title-hint" :aria-label="titleTip">
+          <span v-for="(word, i) in hintWords" :key="i" class="hint-word">
+            <span
+              v-for="(char, j) in word"
+              :key="j"
+              :class="{ 'hint-letter': char === HIDDEN_LETTER || isLetter(char) }"
+              >{{ char === HIDDEN_LETTER ? "\u00a0" : char }}</span
+            >
+          </span>
+        </h1>
         <input
           v-model="titleGuess"
           class="guess-input"
@@ -83,8 +92,18 @@ import {
   addGameHistory,
 } from "../store/index.js";
 import { IMAGE_RENDERING } from "../utils/constants.js";
-import { createTitleHint } from "../utils/stringHelpers.js";
-import { checkAnswer, roundPoints, nextPercent } from "../utils/rules.js";
+import {
+  HIDDEN_LETTER,
+  isLetter,
+  letterRevealOrder,
+  titleHint,
+} from "../utils/stringHelpers.js";
+import {
+  checkAnswer,
+  roundPoints,
+  nextPercent,
+  revealedRatio,
+} from "../utils/rules.js";
 import { createPool, loadNextPainting } from "../utils/paintingPool.js";
 
 const VALIDATION_COLORS = { SUCCESS: "success", CLOSE: "warning", WRONG: "error" };
@@ -96,6 +115,8 @@ const settings = DIFFICULTIES[state.difficulty];
 const stepDelay =
   Math.floor(settings.time / IMAGE_RENDERING.TIMER_DIVISIONS) * 1000;
 const pool = createPool(paintingList.length, settings.poolSize);
+// Pixelation steps that fire before time is up: the last one shows the end hint.
+const hintSteps = Math.ceil((settings.time * 1000) / stepDelay) - 1;
 
 const canvas = ref(null);
 const loading = ref(true);
@@ -105,6 +126,10 @@ const answerShown = ref(false);
 const currentRound = computed(() => state.gameHistory.length);
 const pickedPainting = ref(null);
 const titleTip = ref("");
+// One array of characters per word, so each letter gets its own slot.
+const hintWords = computed(() =>
+  titleTip.value.split(" ").map((word) => Array.from(word))
+);
 const titleGuess = ref("");
 const timer = ref(0);
 const points = ref(0);
@@ -114,6 +139,9 @@ let image = null;
 let width = 0;
 let height = 0;
 let percent = 0;
+// Letters of the hint are revealed at each pixelation step.
+let revealOrder = [];
+let renderStep = 0;
 // Set on the first valid answer, before the 700 ms reveal sets success.
 let roundWon = false;
 let renderTimer = null;
@@ -147,12 +175,23 @@ function render(sharpness) {
   element.getContext("2d").drawImage(image, 0, 0, element.width, element.height);
 }
 
+function showHint() {
+  const elapsed = renderStep / hintSteps;
+  titleTip.value = titleHint(
+    pickedPainting.value.title,
+    revealOrder,
+    revealedRatio(elapsed)
+  );
+}
+
 function startRender() {
   clearTimeout(renderTimer);
   if (percent < 1 && timer.value > 0) {
     renderTimer = setTimeout(() => {
       percent = nextPercent(percent);
       render(percent);
+      renderStep++;
+      showHint();
       if (percent < 0.99 && timer.value > 0) startRender();
     }, stepDelay);
   }
@@ -236,7 +275,9 @@ function loadNextRound() {
 
 function startRound(painting, loadedImage) {
   pickedPainting.value = painting;
-  titleTip.value = createTitleHint(painting.title);
+  revealOrder = letterRevealOrder(painting.title);
+  renderStep = 0;
+  showHint();
   percent = IMAGE_RENDERING.INITIAL_PERCENT;
   addGameHistory(painting);
 
@@ -341,7 +382,24 @@ h3 {
 }
 
 .title-hint {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 0.8em;
   margin-bottom: 24px;
+}
+
+.hint-word {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 0.2em;
+}
+
+.hint-letter {
+  min-width: 0.8em;
+  border-bottom: 3px solid currentColor;
+  text-align: center;
 }
 
 .guess-input {
