@@ -1,6 +1,8 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
 import app from "../i18n.js";
+import fr from "./fr.json";
+import en from "./en.json";
 
 // The app's own vue-i18n, not a lookalike: its plural syntax is what breaks.
 const i18n = app.global;
@@ -21,4 +23,41 @@ test("the end sentence agrees with the score in English", () => {
   assert.equal(endSentence("en", 0), "Your score is 0 points!");
   assert.equal(endSentence("en", 1), "Your score is 1 point!");
   assert.equal(endSentence("en", 12), "Your score is 12 points!");
+});
+
+// Every key path of a messages object, e.g. "GAME.NEXT".
+const keyPaths = (messages, prefix = "") =>
+  Object.entries(messages).flatMap(([key, value]) =>
+    typeof value === "object"
+      ? keyPaths(value, `${prefix}${key}.`)
+      : [`${prefix}${key}`]
+  );
+
+test("French and English have the same labels", () => {
+  assert.deepEqual(keyPaths(fr).sort(), keyPaths(en).sort());
+});
+
+// Words written straight in a template, outside {{ }}: they would not be translated.
+// "Facettes", the game's name, is the same in every language.
+// Same for the text of static attributes people read: alt, title, aria-label, placeholder.
+const untranslatedText = (source) =>
+  source
+    .match(/<template>([\s\S]*)<\/template>/)[1]
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/\s(?:alt|title|aria-label|placeholder)=(["'])(.*?)\1/g, ">$2<")
+    .replace(/<(?:"[^"]*"|'[^']*'|[^>"'])*>/g, "") // tags, quoted ">" included
+    .replace(/{{[\s\S]*?}}/g, "")
+    .replace(/Facettes/g, "")
+    .match(/\p{L}+/gu) ?? []; // punctuation such as "/" or "+" needs no translation
+
+test("no screen has a label written outside the translations", () => {
+  const screens = import.meta.glob("../**/*.vue", {
+    query: "?raw",
+    import: "default",
+    eager: true,
+  });
+  assert.ok(Object.keys(screens).length >= 5);
+  for (const [file, source] of Object.entries(screens)) {
+    assert.deepEqual(untranslatedText(source), [], file);
+  }
 });

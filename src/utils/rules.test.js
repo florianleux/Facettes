@@ -2,6 +2,9 @@ import { test } from "vitest";
 import assert from "node:assert/strict";
 import {
   checkAnswer,
+  judgeGuess,
+  guessAfter,
+  isTimerUrgent,
   roundPoints,
   pixelSize,
   PIXELATION_STEPS,
@@ -103,4 +106,23 @@ test("at the end of the round, the set share of letters is revealed", () => {
   // Within one letter of the set share.
   assert.ok(Math.abs(revealedLetters / 20 - TITLE_HINT.REVEALED_AT_END) < 1 / 20);
   assert.equal(revealedRatio(2), TITLE_HINT.REVEALED_AT_END);
+});
+
+test("Enter on an empty field skips the round", () => {
+  assert.equal(judgeGuess("", "La Joconde"), "SKIP");
+  assert.equal(judgeGuess("   ", "La Joconde"), "SKIP");
+  assert.equal(judgeGuess("la joconde", "La Joconde"), "SUCCESS");
+  assert.equal(judgeGuess("radeau", "La Joconde"), "WRONG");
+});
+
+test("the guess is kept after 'almost' and cleared after 'no'", () => {
+  assert.equal(guessAfter("CLOSE", "la nuit"), "la nuit");
+  assert.equal(guessAfter("WRONG", "radeau"), "");
+});
+
+test("the timer is urgent only in the last 5 seconds", () => {
+  assert.equal(isTimerUrgent(30), false);
+  assert.equal(isTimerUrgent(6), false);
+  assert.equal(isTimerUrgent(5), true);
+  assert.equal(isTimerUrgent(1), true);
 });

@@ -20,8 +20,9 @@
     "NEXT": "Next",
     "GUESS": "Painting title",
     "SUMMARY": "Game Summary",
-    "SOLUTION": "Solution",
-    "TIME_UP": "Oh no, time's up!"
+    "TIME_UP": "Oh no, time's up!",
+    "SKIP": "Skip",
+    "ROUND": "Round"
   },
   "GAME_END": {
     "SCORE": "Your score is {score} {points}!",
@@ -29,4 +30,3 @@
     "GALLERY": "Your Game Gallery"
   }
 }
-

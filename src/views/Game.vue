@@ -2,14 +2,26 @@
   <div class="game">
     <div class="board">
       <canvas ref="canvas"></canvas>
-      <div class="timer" :class="{ beating: timer > 0 }">
-        <template v-if="!success && timer > 0">{{ timer }}</template>
+      <div
+        class="timer"
+        :class="{ urgent: !roundOver && isTimerUrgent(timer) }"
+      >
+        <template v-if="!roundOver">{{ timer }}</template>
       </div>
     </div>
 
     <div class="panel">
       <div v-if="loading" />
-      <div v-else-if="success || answerShown">
+      <div v-else-if="roundOver">
+        <div v-if="timer === 0" class="time-up">
+          <svg class="frown" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <circle cx="8.5" cy="9.5" r="1.5" class="filled" />
+            <circle cx="15.5" cy="9.5" r="1.5" class="filled" />
+            <path d="M8 17a5 5 0 0 1 8 0" />
+          </svg>
+          <div class="main-font">{{ $t("GAME.TIME_UP") }}</div>
+        </div>
         <h1>{{ pickedPainting.title }}</h1>
         <h3>{{ pickedPainting.author }}</h3>
         <button
@@ -24,9 +36,8 @@
         </RouterLink>
       </div>
       <form
-        v-else-if="timer > 0"
+        v-else
         autocomplete="off"
-        class="game-form"
         @submit.prevent="submit"
       >
         <h1 class="title-hint" :aria-label="titleTip">
@@ -39,37 +50,31 @@
             >
           </span>
         </h1>
-        <input
-          v-model="titleGuess"
-          class="guess-input"
-          :aria-label="$t('GAME.GUESS')"
-        />
-        <div role="status">
+        <!-- Right above the field, so it shows wherever the field shows. -->
+        <div role="status" class="validation">
           <div
             v-if="validation.show"
+            :key="validation.count"
             class="snackbar"
             :class="validation.color"
           >
             {{ validation.text }}
           </div>
         </div>
-      </form>
-      <div v-else class="time-up">
-        <svg class="frown" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="10" />
-          <circle cx="8.5" cy="9.5" r="1.5" class="filled" />
-          <circle cx="15.5" cy="9.5" r="1.5" class="filled" />
-          <path d="M8 17a5 5 0 0 1 8 0" />
-        </svg>
-        <div class="main-font">{{ $t("GAME.TIME_UP") }}</div>
-        <button class="btn" @click="showAnswer">
-          {{ $t("GAME.SOLUTION") }}
+        <input
+          ref="guessInput"
+          v-model="titleGuess"
+          class="guess-input"
+          :aria-label="$t('GAME.GUESS')"
+        />
+        <button type="button" class="btn" @click="showAnswer">
+          {{ $t("GAME.SKIP") }}
         </button>
-      </div>
+      </form>
     </div>
 
     <div class="rounds">
-      <div>Round</div>
+      <div>{{ $t("GAME.ROUND") }}</div>
       <div class="value">{{ currentRound }}/{{ settings.rounds }}</div>
     </div>
     <div class="score">
@@ -81,7 +86,14 @@
 </template>
 
 <script setup>
-import { ref, reactive, computed, onMounted, onBeforeUnmount } from "vue";
+import {
+  ref,
+  reactive,
+  computed,
+  nextTick,
+  onMounted,
+  onBeforeUnmount,
+} from "vue";
 import { useRouter } from "vue-router";
 import { useI18n } from "vue-i18n";
 import {
@@ -98,7 +110,9 @@ import {
   titleHint,
 } from "../utils/stringHelpers.js";
 import {
-  checkAnswer,
+  judgeGuess,
+  guessAfter,
+  isTimerUrgent,
   roundPoints,
   pixelSize,
   PIXELATION_STEPS,
@@ -116,8 +130,9 @@ const pool = createPool(paintingList.length, settings.poolSize);
 
 const canvas = ref(null);
 const loading = ref(true);
-const success = ref(false);
-const answerShown = ref(false);
+// Won, skipped or time up: the solution shows.
+const roundOver = ref(false);
+const guessInput = ref(null);
 // Each round adds its painting to the history as it starts.
 const currentRound = computed(() => state.gameHistory.length);
 const pickedPainting = ref(null);
@@ -129,7 +144,9 @@ const hintWords = computed(() =>
 const titleGuess = ref("");
 const timer = ref(0);
 const points = ref(0);
-const validation = reactive({ text: "", color: "", show: false });
+// `count` redraws the message at each guess, so the same verdict twice
+// still shows and is read out again.
+const validation = reactive({ text: "", color: "", show: false, count: 0 });
 
 let image = null;
 let width = 0;
@@ -137,11 +154,10 @@ let height = 0;
 // Letters of the hint are revealed at each pixelation step.
 let revealOrder = [];
 let step = 0;
-// Set on the first valid answer, before the 700 ms reveal sets success.
+// Set on the first valid answer, before the 700 ms reveal ends the round.
 let roundWon = false;
 let stepTimer = null;
 let countdownTimer = null;
-let validationTimer = null;
 let unmounted = false;
 
 function loadImageElement(url) {
@@ -191,29 +207,34 @@ function startPixelation() {
   }, (settings.time * 1000) / PIXELATION_STEPS);
 }
 
+// When time is up, the solution shows at once.
 function startTimer() {
   clearTimeout(countdownTimer);
-  if (timer.value > 0 && !success.value) {
-    countdownTimer = setTimeout(() => {
-      timer.value--;
-      startTimer();
-    }, 1000);
-  }
+  countdownTimer = setTimeout(() => {
+    timer.value--;
+    if (timer.value > 0) startTimer();
+    else showAnswer();
+  }, 1000);
 }
 
+// The message stays until the next guess, so the player can read it.
 function showValidation(verdict) {
   validation.text = t(`VALIDATION.${verdict}`);
   validation.color = VALIDATION_COLORS[verdict];
   validation.show = true;
-  clearTimeout(validationTimer);
-  validationTimer = setTimeout(() => (validation.show = false), 1300);
+  validation.count++;
 }
 
 function submit() {
   if (roundWon) return;
 
-  const verdict = checkAnswer(titleGuess.value, pickedPainting.value.title);
+  const verdict = judgeGuess(titleGuess.value, pickedPainting.value.title);
+  if (verdict === "SKIP") {
+    showAnswer();
+    return;
+  }
   showValidation(verdict);
+  titleGuess.value = guessAfter(verdict, titleGuess.value);
 
   if (verdict === "SUCCESS") {
     roundWon = true;
@@ -225,17 +246,16 @@ function submit() {
     setTimeout(() => {
       points.value = 0;
       render(1);
-      success.value = true;
+      roundOver.value = true;
     }, 700);
   }
-
-  setTimeout(() => {
-    titleGuess.value = "";
-  }, 1000);
 }
 
+// Skip, or time up: the round scores nothing and the painting shows sharp.
 function showAnswer() {
-  answerShown.value = true;
+  if (roundWon) return;
+  cleanupTimers();
+  roundOver.value = true;
   render(1);
 }
 
@@ -243,9 +263,10 @@ function loadNextRound() {
   // The round (timer and pixelation) starts only once the image is shown.
   cleanupTimers();
   loading.value = true;
-  success.value = false;
   roundWon = false;
-  answerShown.value = false;
+  roundOver.value = false;
+  titleGuess.value = "";
+  validation.show = false;
   timer.value = settings.time;
 
   const element = canvas.value;
@@ -288,6 +309,8 @@ function startRound(painting, loadedImage) {
   loading.value = false;
   startTimer();
   startPixelation();
+  // The player can type at once, without clicking the field.
+  nextTick(() => guessInput.value?.focus());
 }
 
 onMounted(loadNextRound);
@@ -295,7 +318,6 @@ onMounted(loadNextRound);
 onBeforeUnmount(() => {
   unmounted = true;
   cleanupTimers();
-  clearTimeout(validationTimer);
 });
 </script>
 
@@ -307,7 +329,7 @@ onBeforeUnmount(() => {
 .board {
   position: relative;
   width: fit-content;
-  margin: 64px auto 16px;
+  margin: 24px auto 16px;
 }
 
 canvas {
@@ -328,7 +350,8 @@ canvas {
   text-align: center;
 }
 
-.beating {
+.urgent {
+  color: var(--error);
   animation: heart-beat 1.3s ease-in-out infinite;
 }
 
@@ -345,7 +368,7 @@ canvas {
 }
 
 .panel {
-  padding: 44px 12px;
+  padding: 16px 12px 44px;
   text-align: center;
 }
 
@@ -363,12 +386,8 @@ h3 {
   margin-top: 16px;
 }
 
-.time-up .btn {
-  margin-top: 24px;
-}
-
-.game-form {
-  position: relative;
+.time-up {
+  margin-bottom: 16px;
 }
 
 .title-hint {
@@ -376,7 +395,7 @@ h3 {
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px 0.8em;
-  margin-bottom: 24px;
+  margin-bottom: 8px;
 }
 
 .hint-word {
@@ -407,15 +426,18 @@ h3 {
   text-align: center;
 }
 
+/* Room kept for the message, so the field does not move when it shows. */
+.validation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  margin-bottom: 8px;
+}
+
 .snackbar {
-  position: absolute;
-  right: 0;
-  bottom: -70px;
-  left: 0;
-  width: fit-content;
   min-width: min(344px, 100%);
-  margin: 0 auto;
-  padding: 14px 16px;
+  padding: 8px 16px;
   border-radius: 4px;
   box-shadow: 0 3px 5px -1px rgba(0, 0, 0, 0.2),
     0 6px 10px 0 rgba(0, 0, 0, 0.14), 0 1px 18px 0 rgba(0, 0, 0, 0.12);
