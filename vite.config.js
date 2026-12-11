@@ -9,4 +9,5 @@ export default defineConfig({
     __VUE_I18N_FULL_INSTALL__: false,
     __INTLIFY_PROD_DEVTOOLS__: false,
   },
+  test: { environment: "./vitest.environment.js" },
 });

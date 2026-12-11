@@ -1,7 +1,11 @@
 {
   "POINTS": "points | point | points",
   "HOME": {
-    "NEW_GAME": "New Game"
+    "RULES": [
+      "A painting appears pixelated, then sharpens.",
+      "Type its title.",
+      "The faster you answer, the more you score."
+    ]
   },
   "DIFFICULTY": {
     "EASY": "Easy",
