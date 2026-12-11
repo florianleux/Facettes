@@ -128,12 +128,16 @@ export function roundScore(titleSecondsLeft, painterSecondsLeft) {
 export const PIXELATION_STEPS = Math.log2(PIXELATION.START_SIZE) + 1;
 
 /**
- * Size of a "pixel" at a step: it halves at each step, down to 1 px.
+ * Size of a "pixel" at a step: it halves at each step, in proportion to the
+ * painting's display height, never below 1 px. The last step is sharp.
  * @param {number} step - From 0 to PIXELATION_STEPS - 1
+ * @param {number} [height] - Display height of the painting, in pixels
  * @returns {number} - In display pixels
  */
-export function pixelSize(step) {
-  return PIXELATION.START_SIZE / 2 ** step;
+export function pixelSize(step, height = PIXELATION.REFERENCE_HEIGHT) {
+  if (step >= PIXELATION_STEPS - 1) return 1;
+  const size = PIXELATION.START_SIZE / 2 ** step;
+  return Math.max(1, (size * height) / PIXELATION.REFERENCE_HEIGHT);
 }
 
 /**

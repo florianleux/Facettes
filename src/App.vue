@@ -34,11 +34,23 @@
 }
 
 body {
-  min-height: 100vh;
   background: repeat url("./assets/bg.png");
   color: rgba(0, 0, 0, 0.87);
   font-family: system-ui, sans-serif;
   line-height: 1.5;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+/* The game screen fits the visible height, virtual keyboard open or not:
+   Game.vue sets --viewport-height to the height left above the keyboard. */
+main:has(> .game) {
+  height: var(--viewport-height, 100dvh);
+  min-height: 0;
 }
 
 h1.game-title {
@@ -46,6 +58,21 @@ h1.game-title {
   font-family: Made;
   font-size: 55px;
   text-align: center;
+}
+
+/* On a low computer screen, a smaller title leaves the painting more room. */
+@media (max-height: 700px) {
+  main:has(> .game) .game-title {
+    padding-top: 12px;
+    font-size: 36px;
+  }
+}
+
+/* On a phone, the painting needs the room more than the title does. */
+@media (max-width: 600px), (max-height: 500px) {
+  main:has(> .game) .game-title {
+    display: none;
+  }
 }
 
 .main-font {

@@ -28,7 +28,7 @@ import { state } from "../store/index.js";
 
 <style scoped>
 .game-end {
-  padding: 28px 56px;
+  padding: 28px clamp(12px, 5vw, 56px);
 }
 h1 {
   margin-bottom: 28px;
@@ -41,7 +41,8 @@ h2 {
   text-align: center;
 }
 .gallery {
-  columns: 4;
+  /* As many 200 px columns as fit, 4 at most: 1 on a phone. */
+  columns: 200px 4;
   column-gap: 24px;
 }
 figure {
