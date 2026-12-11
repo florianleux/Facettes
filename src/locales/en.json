@@ -9,11 +9,11 @@
   },
   "DIFFICULTY": {
     "EASY": "Easy",
-    "EASY_DESC": "10 random artworks from the 40 most popular paintings in the gallery: perfect for warming up!",
+    "EASY_DESC": "{rounds} random paintings from the {poolSize} most popular in the gallery, with titles suggested as you type: perfect for warming up!",
     "MEDIUM": "Medium",
-    "MEDIUM_DESC": "15 random artworks from the 80 most popular paintings in the gallery: now we're getting serious!",
+    "MEDIUM_DESC": "{rounds} random paintings from the {poolSize} most popular in the gallery, no titles suggested. The painter alone earns half the points: now we're getting serious!",
     "HARD": "Hard",
-    "HARD_DESC": "20 random artworks from the entire gallery: the ultimate challenge!"
+    "HARD_DESC": "{rounds} random paintings from the entire gallery, with no title hint: the ultimate challenge!"
   },
   "VALIDATION": {
     "SUCCESS": "Bravo!",
