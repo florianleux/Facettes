@@ -1,7 +1,11 @@
 {
   "POINTS": "point | point | points",
   "HOME": {
-    "NEW_GAME": "Nouvelle Partie"
+    "RULES": [
+      "Un tableau apparaît pixelisé, puis se précise.",
+      "Tape son titre.",
+      "Plus tu réponds vite, plus tu marques."
+    ]
   },
   "DIFFICULTY": {
     "EASY": "Facile",
@@ -26,8 +30,8 @@
     "ROUND": "Manche"
   },
   "GAME_END": {
-    "SCORE": "Votre score est de {score} {points} !",
+    "SCORE": "Ton score est de {score} {points} !",
     "NEW_GAME": "Nouvelle partie !",
-    "GALLERY": "Galerie de votre partie"
+    "GALLERY": "Galerie de ta partie"
   }
 }

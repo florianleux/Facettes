@@ -38,3 +38,7 @@ test("going back to the game after it ended goes home, not into a half-scored ga
   addGameHistory(paintingList[0]);
   assert.equal(await openAt("/game"), "Home");
 });
+
+test("the old difficulty choice address leads home", async () => {
+  assert.equal(await openAt("/start"), "Home");
+});

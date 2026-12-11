@@ -8,11 +8,8 @@ export const routes = [
     name: "Home",
     component: () => import("../views/Home.vue"),
   },
-  {
-    path: "/start",
-    name: "GameChoice",
-    component: () => import("../views/GameChoice.vue"),
-  },
+  // The former difficulty choice screen: Home offers the difficulties now.
+  { path: "/start", redirect: home },
   {
     path: "/game",
     name: "Game",

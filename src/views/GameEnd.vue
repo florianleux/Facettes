@@ -8,7 +8,7 @@
         })
       }}
     </h1>
-    <RouterLink :to="{ name: 'GameChoice' }" class="btn">
+    <RouterLink :to="{ name: 'Home' }" class="btn">
       {{ $t("GAME_END.NEW_GAME") }}
     </RouterLink>
 
