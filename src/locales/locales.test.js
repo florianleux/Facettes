@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import app from "../i18n.js";
 import fr from "./fr.json";
 import en from "./en.json";
+import { LANGUAGES } from "../utils/catalog.js";
 
 // The app's own vue-i18n, not a lookalike: its plural syntax is what breaks.
 const i18n = app.global;
@@ -47,6 +48,10 @@ const keyPaths = (messages, prefix = "") =>
       ? keyPaths(value, `${prefix}${key}.`)
       : [`${prefix}${key}`]
   );
+
+test("fact sheets cover every language of the interface", () => {
+  assert.deepEqual(Object.keys(i18n.messages.value).sort(), [...LANGUAGES].sort());
+});
 
 test("French and English have the same labels", () => {
   assert.deepEqual(keyPaths(fr).sort(), keyPaths(en).sort());

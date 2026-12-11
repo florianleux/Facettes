@@ -41,6 +41,11 @@
       "PAINTER": "Peintre seul",
       "SKIPPED": "Passé",
       "MISSED": "Raté"
+    },
+    "SHEET": {
+      "MUSEUM": "Musée : {museum}",
+      "WIKIPEDIA": "Lire sur Wikipédia",
+      "CLOSE": "Fermer"
     }
   }
 }
