@@ -76,8 +76,17 @@ const titleHints = (root) => {
 // "off" would let a browser hide the list.
 const autocomplete = (root) => findAll(root, ["input"])[0].props.autocomplete;
 
+// What the player types in the field, without sending it.
+const type = async (root, text) => {
+  const [field] = findAll(root, ["input"]);
+  field.value = text;
+  field.listeners.input({ target: field });
+  await nextTick();
+};
+
 test("Easy proposes catalog titles, official and alternative, as the player types", async () => {
   const root = await startGame("easy");
+  await type(root, "la");
   const titles = suggestedTitles(root);
 
   assert.equal(autocomplete(root), "on");
@@ -88,9 +97,17 @@ test("Easy proposes catalog titles, official and alternative, as the player type
   assert.ok(titles.includes("Marie-Antoinette, reine de France"));
 });
 
+test("Easy proposes nothing before two letters: the whole list would give titles away", async () => {
+  const root = await startGame("easy");
+  assert.deepEqual(suggestedTitles(root), []);
+  await type(root, "l");
+  assert.deepEqual(suggestedTitles(root), []);
+});
+
 test("Medium and Hard propose no title", async () => {
   for (const difficulty of ["medium", "hard"]) {
     const root = await startGame(difficulty);
+    await type(root, "la");
     assert.deepEqual(suggestedTitles(root), []);
     assert.equal(autocomplete(root), "off");
   }
